@@ -46,6 +46,17 @@ def create_app():
     counts = counter.Counter()
     posts = board.Board()
 
+    @app.before_request
+    def www_to_main_address():
+        # www.deardeadline.org served a second copy of every page, which search engines count as duplicates.
+        # Send it permanently to the main address, keeping the path and query.
+        host = (request.host or "").lower()
+        if host.startswith("www."):
+            site = os.environ.get("SITE_URL", "https://deardeadline.org").rstrip("/")
+            target = site + request.full_path.rstrip("?") if request.query_string else site + request.path
+            return Response(status=301, headers={"Location": target})
+        return None
+
     @app.after_request
     def no_store(response):
         # Nothing about a visit may be cached. The bundled PDF library is the same for everyone, so it may be.
