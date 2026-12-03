@@ -20,7 +20,7 @@ from pathlib import Path
 from flask import Flask, Response, abort, jsonify, request, send_from_directory
 
 import helper
-from helper import i18n, ssamore, ssalife, morehelp, benefitmath, es as spanish_tools, research, board, ai_reader, amount, bill, hearing, noticecheck, ssilimit, planappeal, diswait, fixes, utility, budget, cessation, counter, deadlines, denial, engine, letters, renewal, rent, reporting, rules, validate, work, workrules
+from helper import extras, helppages, i18n, visits, ssamore, ssalife, morehelp, benefitmath, es as spanish_tools, research, board, ai_reader, amount, bill, hearing, noticecheck, ssilimit, planappeal, diswait, fixes, utility, budget, cessation, counter, deadlines, denial, engine, letters, renewal, rent, reporting, rules, validate, work, workrules
 
 ROOT = Path(__file__).resolve().parents[1]
 FRONTEND = ROOT / "frontend"
@@ -62,7 +62,7 @@ def create_app():
         # Nothing about a visit may be cached. The bundled PDF library is the same for everyone, so it may be.
         # Research pages and papers are the same for everyone, so they may be cached too.
         response.headers["Cache-Control"] = ("public, max-age=86400" if request.path.startswith("/vendor/")
-                                             else "public, max-age=3600" if request.path.startswith("/research") and response.status_code == 200 else "no-store")
+                                             else "public, max-age=3600" if (request.path.startswith("/research") or request.path == "/help" or request.path.startswith("/help/")) and response.status_code == 200 else "no-store")
         response.headers["X-Content-Type-Options"] = "nosniff"
         response.headers["Referrer-Policy"] = "no-referrer"
         # Only the small deadline calculator at /embed may be shown inside another site's page.
@@ -92,7 +92,7 @@ def create_app():
         try:
             today = dt.date.today()
             tables = ("askedagain", "permission", "hearingnext", "medicaidend", "hearing")
-            return jsonify({"version": helper.__version__, "lang": "es", "rules_as_of": i18n.as_of(), "counting": counts.on,
+            return jsonify({"version": helper.__version__, "lang": "es", "rules_as_of": i18n.as_of(), "counting": counts.on, "counted": list(counter.MODULES),
                             "scam": i18n.deep(_scam()), "wic": i18n.deep(_wic()),
                             "letters": {"groups": letters.groups(), "list": letters.catalogue()},
                             "engines": dict({t: i18n.deep(rules.rows_as_of(t, today)) for t in tables}, rules_as_of=i18n.as_of())})
@@ -139,6 +139,7 @@ def create_app():
                             "medicaidend": rules.rows_as_of("medicaidend", dt.date.today()), "hearing": rules.rows_as_of("hearing", dt.date.today()), "rules_as_of": rules.rules_checked_as_of()},
                 "wic": _wic(),
                 "counting": counts.on,
+                "counted": list(counter.MODULES),
                 "contact": os.environ.get("HELPER_CONTACT", "").strip()[:120] or None,
                 "budget_fields": [{"id": "income", "label": "Monthly income, all sources"}]
                 + [{"id": k, "label": label} for k, label in budget.EXPENSES],
@@ -482,6 +483,26 @@ def create_app():
             abort(404)
         return _figures(fn, "details")
 
+    @app.post("/api/notice-code")
+    def notice_code():
+        """A form or notice number from a letter: what it is and which helper fits."""
+        return _figures(extras.codelookup, "details")
+
+    @app.post("/api/earn-more")
+    def earn_more():
+        """If my pay changes: estimated changes to SSI, SSDI, SNAP and rent."""
+        return _figures(extras.cliff, "details")
+
+    @app.post("/api/no-answer")
+    def no_answer():
+        """I sent something and nobody answered: when it is due, how to follow up and who can help."""
+        return _figures(extras.followup, "details")
+
+    @app.post("/api/other-programs")
+    def other_programs():
+        """Other programs a household may qualify for, by income and situation."""
+        return _figures(extras.screener, "details")
+
     @app.post("/api/benefit-math")
     def benefit_math():
         """Re-work a retired worker's first monthly benefit from the earnings record, inside the tested range only."""
@@ -537,6 +558,38 @@ def create_app():
     @app.get("/api/stats")
     def stats():
         return jsonify(counts.totals())
+
+    helped_limits = board.Limiter()
+
+    @app.after_request
+    def count_visit(response):
+        """Every page of this site that loads counts as one visit: people, search engines and other automated visits."""
+        kind = visits.page_kind(request.path) if request.method == "GET" and response.status_code == 200 else None
+        if kind and response.mimetype == "text/html":
+            where = visits.classify(request.headers.get("Referer"), request.host, request.query_string.decode("latin-1"))
+            counts.visit(kind, where["source"], where["campaign"], where["site"])
+        return response
+
+    @app.post("/api/helped")
+    def helped():
+        """An anonymous answer to "Did this help?" at the end of a helper."""
+        body = request.get_json(silent=True)
+        if not isinstance(body, dict):
+            return jsonify({"error": "Not something this tool counts."}), 400
+        if not helped_limits.allow(_visitor(), "helped", 30):
+            return "", 204
+        if not counts.outcome(body.get("module"), body.get("answer")):
+            return jsonify({"error": "Not something this tool counts."}), 400
+        return "", 204
+
+    @app.get("/api/traffic")
+    def traffic():
+        """Visits per day and in total, where they came from, and "Did this help?" answers."""
+        return jsonify(counts.traffic())
+
+    @app.get("/stats")
+    def stats_page():
+        return send_from_directory(FRONTEND, "stats.html")
 
     @app.get("/open/rules.csv")
     def rules_csv():
@@ -600,8 +653,23 @@ def create_app():
         day = rules.rules_checked_as_of()
         urls = "".join("  <url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n" % (SITE, p, day) for p in PAGES)
         urls += "".join("  <url><loc>%s/research/%s</loc><lastmod>%s</lastmod></url>\n" % (SITE, p["slug"], p["date"]) for p in research.load()["papers"])
+        urls += "  <url><loc>%s/help</loc><lastmod>%s</lastmod></url>\n" % (SITE, day)
+        urls += "".join("  <url><loc>%s/help/%s</loc><lastmod>%s</lastmod></url>\n" % (SITE, h["slug"], day) for h in helppages.load())
         body = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</urlset>\n' % urls
         return Response(body, mimetype="application/xml")
+
+    @app.get("/help")
+    def help_index():
+        """Every helper, each linking to its own page."""
+        return Response(helppages.index_page(SITE), mimetype="text/html")
+
+    @app.get("/help/<slug>")
+    def help_page(slug):
+        """One helper's own page, for search engines and for sharing: what it does, and a link that starts it."""
+        h = helppages.find(slug)
+        if h is None:
+            abort(404)
+        return Response(helppages.help_page(h, SITE), mimetype="text/html")
 
     @app.get("/research")
     def research_index():

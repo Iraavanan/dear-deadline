@@ -77,7 +77,9 @@
     "snap-overpayment": "The state says I was paid too much SNAP", "va-debt": "I got a VA debt letter", "disability-review": "Social Security sent me a disability review form",
     "ra-overpayment": "Florida says I was overpaid unemployment", "voucher-ending": "My housing voucher is being ended", "estate-recovery": "Medicaid wants repayment from an estate",
     "partb-late": "I missed signing up for Medicare Part B", "fairness-act": "I have a public pension. Did my Social Security change?",
-    "benefit-math": "Check how my retirement benefit was worked out"
+    "benefit-math": "Check how my retirement benefit was worked out",
+    "notice-code": "Look up the number on my letter", "earn-more": "If I earn more, what happens to my benefits?",
+    "no-answer": "I sent something and nobody answered", "other-programs": "Other help I may qualify for"
   };
   var RELATED = {
     "overpayment": ["withholding", "check-amount", "notice-check"], "check-amount": ["overpayment", "notice-check"], "notice-check": ["overpayment", "check-amount"],
@@ -96,7 +98,9 @@
     "snap-overpayment": ["benefit-hearing", "hearing-prep", "filed"], "va-debt": ["benefit-offset", "filed"], "disability-review": ["disability-ended", "ssa-call"],
     "ra-overpayment": ["filed", "benefit-offset"], "voucher-ending": ["rent-check", "hearing-prep"], "estate-recovery": ["after-death", "filed"],
     "partb-late": ["medicare-costs", "medicare-irmaa"], "fairness-act": ["amount-changed", "ssa-call"],
-    "benefit-math": ["earnings-record", "amount-changed"]
+    "benefit-math": ["earnings-record", "amount-changed"],
+    "notice-code": ["find-letter", "medicare-letter"], "earn-more": ["work-check", "report-change", "other-programs"],
+    "no-answer": ["filed", "ssa-call", "helper-permission"], "other-programs": ["medicare-costs", "earn-more"]
   };
   function related() {
     var where = (location.hash || "").replace(/^#/, "").split("/")[0], list = RELATED[where === "letter" ? "medicare-letter" : where];
@@ -107,6 +111,30 @@
       h("ul", {}, list.map(function (k) { return h("li", {}, h("a", { href: ES && ES.elsewhere[k] ? ES.home + "#" + ES.elsewhere[k] : "#" + k, text: NAMES[k] })); }),
         BOARD_FOR[where] && window.Modules && window.Modules.community ? h("li", { class: "community-link" }, h("a", { href: "#community/" + BOARD_FOR[where], text: "Talk with others about this" })) : null,
         h("li", {}, h("a", { href: ES ? ES.home : "/", text: "All helpers", on: { click: function (ev) { ev.preventDefault(); location.hash = ""; } } })))));
+  }
+
+  /* "Did this help?" under a finished kit: one tap, counted with the helper's name and nothing else. */
+  var answered = {};
+  function helpedBox() {
+    var where = partNow();
+    if (!where || answered[where] || !state.meta || !state.meta.counting) return;
+    var kit = Array.prototype.some.call(screen.querySelectorAll("button"), function (b) { return /^Print\b/.test(b.textContent); });
+    if (!kit) return;
+    var box = h("section", { class: "helped", "aria-labelledby": "helped-title" });
+    function answer(value) {
+      return function () {
+        answered[where] = true;
+        try { fetch("/api/helped", { method: "POST", keepalive: true, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ module: where, answer: value }) }).catch(function () {}); } catch (e) { /* never in the way */ }
+        fill(box, [h("p", { class: "helped-thanks", role: "status", text: "Thank you. Your answer was counted, and nothing else was sent." })]);
+      };
+    }
+    fill(box, [h("h2", { id: "helped-title", text: "Did this help?" }),
+      h("p", { class: "small", text: "One tap. Only your answer is counted, with the name of this helper. You can come back and answer after you hear from the agency." }),
+      h("div", { class: "helped-row" },
+        [["yes", "Yes"], ["partly", "Partly"], ["no", "No"], ["waiting", "Still waiting to hear"]].map(function (o) {
+          return h("button", { type: "button", class: "quiet", text: o[1], on: { click: answer(o[0]) } });
+        }))]);
+    screen.appendChild(box);
   }
 
   /* The thin line under the card: how far through the whole helper this screen is. */
@@ -123,7 +151,7 @@
   function show() {
     document.body.classList.remove("landing");            // only the home page is wide
     fill(screen, Array.prototype.slice.call(arguments));
-    goBackOnTop(); overall(); related();
+    goBackOnTop(); overall(); related(); helpedBox();
     screen.classList.remove("in"); void screen.offsetWidth; screen.classList.add("in");   // restart the settle-in
     document.getElementById("main").focus({ preventScroll: true });
     window.scrollTo(0, 0);
@@ -232,7 +260,17 @@
       row(go("Start again", start)));
   }
 
+  /* The helper on screen now, by its counter name: used to count a kit that was printed or downloaded. */
+  var COUNT_AS = { filed: "filed-log", "utility-shutoff": "utility" };
+  function partNow() {
+    var where = (location.hash || "").replace(/^#/, "").split("/")[0], part = COUNT_AS[where] || where;
+    var known = state.meta && state.meta.counted;
+    return part && known && known.indexOf(part) >= 0 ? part : "";      // only parts the counter knows, so nothing is refused
+  }
+  window.addEventListener("beforeprint", function () { var p = partNow(); if (p) count(p, "saved"); });
+
   function download(name, type, text) {
+    var p = partNow(); if (p && type !== "application/json") count(p, "saved");     // a saved-progress file is not a finished kit
     var url = URL.createObjectURL(new Blob([text], { type: type }));
     var a = h("a", { href: url, download: name });
     document.body.appendChild(a); a.click(); a.remove();
@@ -318,6 +356,7 @@
         h("h2", { id: "help-with", tabindex: "-1", text: "What do you need help with?" }),
         h("p", { class: "help-lead", text: "Search with a word from your letter, or pick the card that matches your situation. Where a letter gives you a set time to act, the time is marked on its card." }),
         finder(),
+        h("p", { class: "code-find" }, "Have a form or notice number, like SSA-632 or CMS-10003? ", h("a", { href: "#notice-code", text: "Look up the number on my letter" })),
         h("div", { class: "bands" },
           band("ssa", "I have a letter from Social Security", [
               way("It says I was paid too much", "An overpayment notice asking for money back.", go("overpayment"), "30 and 60 days", null, "overpayment overpaid owe repay money back waiver reconsideration"),
@@ -382,7 +421,10 @@
           band("none", "No letter, or not sure", [
               way("I work while getting benefits", "Check whether your pay could lead to an overpayment, before a letter comes.", go("work-check"), null, null, "work earnings job ssdi ssi income pay stubs paycheck"),
               way("I already sent something and I'm waiting", "Keep a record of what you sent, and get questions for your next call.", go("filed"), null, null, "record log sent waiting proof"),
-              way("I'm not sure a letter, call or message is real", "Social Security, Medicare, SNAP, Medicaid or housing: check it against the agencies' own warning signs.", go("is-it-real"), null, null, "scam fraud text call real fake")
+              way("I'm not sure a letter, call or message is real", "Social Security, Medicare, SNAP, Medicaid or housing: check it against the agencies' own warning signs.", go("is-it-real"), null, null, "scam fraud text call real fake"),
+              way("If I earn more, what happens to my benefits?", "A raise or more hours: the estimated change to SSI, SSDI, SNAP and rent, and the limits to watch.", go("earn-more"), null, null, "raise job work hours earn more cliff lose benefits ssi ssdi snap rent sga 1619b"),
+              way("I sent something and nobody answered", "When an answer was due, a follow-up letter, and who can step in, such as your member of Congress.", go("no-answer"), null, null, "no answer no response waiting late follow up status congress ombudsman"),
+              way("Other help I may qualify for", "Food, phone, energy and Medicare help: compare your income with each program's limit.", go("other-programs"), null, null, "other programs qualify eligible lifeline liheap wic snap extra help screener")
             ], [
               way("Am I under SSI's $2,000 limit?", "What may count on the 1st of each month, and what the rules let you leave out.", go("ssi-limit"), null, null, "ssi resources savings bank 2000 able account"),
               way("Something in my life changed", "See what to report to Social Security and by when, and get the words to report it.", go("report-change"), null, null, "report change move address married income"),
@@ -532,6 +574,7 @@
     else if (SSALIFE[where] && window.Modules && window.Modules.ssalife) window.Modules.ssalife[SSALIFE[where]].start();
     else if (MOREHELP[where] && window.Modules && window.Modules.morehelp) window.Modules.morehelp[MOREHELP[where]].start();
     else if (where === "benefit-math" && window.Modules && window.Modules.benefitmath) window.Modules.benefitmath.start();
+    else if (EXTRAS[where] && window.Modules && window.Modules.extras) window.Modules.extras[EXTRAS[where]].start();
     else if (where === "wic-practice" && window.Modules && window.Modules.wic) window.Modules.wic.start();
     else if (where === "helper-board" && window.Modules && window.Modules.board) window.Modules.board.start();
     else if (where === "ssi-wages" && window.Modules && window.Modules.worksheets) window.Modules.worksheets.start("wages");
@@ -555,8 +598,10 @@
     "missed-interview": "snap", "stolen-snap": "snap", "work-rules": "snap", "renewal": "medicaid", "medicaid-ending": "medicaid", "paperwork": "medicaid", "asked-again": "medicaid",
     "rent-check": "housing", "utility-shutoff": "housing", "benefit-hearing": "hearings", "hearing-prep": "hearings", "hearing-decision": "hearings",
     "after-death": "after-death", "helper-permission": "helping", "helper-board": "helping", "fema-proof": "disaster",
-    "snap-overpayment": "snap", "voucher-ending": "housing", "estate-recovery": "after-death", "disability-review": "disability", "partb-late": "medicare", "fairness-act": "payments", "benefit-math": "payments"
+    "snap-overpayment": "snap", "voucher-ending": "housing", "estate-recovery": "after-death", "disability-review": "disability", "partb-late": "medicare", "fairness-act": "payments", "benefit-math": "payments",
+    "earn-more": "disability", "no-answer": "reaching-ssa"
   };
+  var EXTRAS = { "notice-code": "code", "earn-more": "cliff", "no-answer": "followup", "other-programs": "screener" };
   var SSALIFE = { "after-death": "died", "work-restart": "restart", "ssi-help": "ssihelp", "amount-changed": "changed" };
   var MOREHELP = { "snap-overpayment": "snap", "va-debt": "va", "disability-review": "review", "ra-overpayment": "ra", "voucher-ending": "voucher", "estate-recovery": "estate",
     "partb-late": "partb", "fairness-act": "fairness" };

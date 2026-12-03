@@ -1,0 +1,51 @@
+{
+ "table": "followup",
+ "about": "When to expect an answer after sending something to an agency, how to follow up, and who can help when there is no answer.",
+ "rows": [
+  {
+   "id": "snap_app",
+   "plain": "A state must decide a SNAP application and, if you qualify, give benefits no later than 30 days after the day you applied.",
+   "source": "https://www.law.cornell.edu/cfr/text/7/273.2",
+   "effective_from": null,
+   "checked_on": "2026-12-02",
+   "days": 30
+  },
+  {
+   "id": "medicaid_app",
+   "plain": "A state must decide a Medicaid application within 45 days, or within 90 days when you applied on the basis of disability.",
+   "source": "https://www.law.cornell.edu/cfr/text/42/435.912",
+   "effective_from": null,
+   "checked_on": "2026-12-02",
+   "days": 45,
+   "days_disability": 90
+  },
+  {
+   "id": "medicare_mbo",
+   "plain": "If 1-800-MEDICARE or your plan has not solved the problem, ask a 1-800-MEDICARE representative (1-800-633-4227, TTY 1-877-486-2048) to send your concern to the Medicare Beneficiary Ombudsman.",
+   "source": "https://www.medicare.gov/basics/your-medicare-rights/get-help-with-your-rights-protections",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "ship",
+   "plain": "Your State Health Insurance Assistance Program (SHIP) gives free help with Medicare problems. In Florida it is called SHINE.",
+   "source": "https://www.shiphelp.org/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "senators",
+   "plain": "Your two U.S. senators also have caseworkers who can ask a federal agency about your case.",
+   "source": "https://www.senate.gov/senators/senators-contact.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "fl_find",
+   "plain": "Florida's Senate site finds, from your address, your state senator and representatives and your U.S. senators and representative. State legislators' offices may be able to ask a state agency, such as DCF, about your case.",
+   "source": "https://www.flsenate.gov/Senators/Find",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  }
+ ]
+}

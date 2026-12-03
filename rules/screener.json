@@ -1,0 +1,78 @@
+{
+ "table": "screener",
+ "about": "Other programs a household may qualify for, by income and situation, with where to apply.",
+ "rows": [
+  {
+   "id": "fpg",
+   "plain": "The 2026 federal poverty guideline is $15,960 a year for 1 person, plus $5,680 for each additional person (48 states and DC).",
+   "source": "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines",
+   "effective_from": "2026-01-01",
+   "checked_on": "2026-12-02",
+   "base": 15960,
+   "each": 5680
+  },
+  {
+   "id": "snap_fl",
+   "plain": "In Florida, most households can get SNAP with gross income at or below 200% of the federal poverty level. Other states set their own limit, at 130% or higher; households with someone 60 or older or disabled have different rules.",
+   "source": "https://www.myflfamilies.com/services/public-assistance/supplemental-nutrition-assistance-program-snap/snap-eligibility/",
+   "effective_from": null,
+   "checked_on": "2026-12-02",
+   "percent": 200,
+   "percent_other": 130
+  },
+  {
+   "id": "snap_apply_fl",
+   "plain": "In Florida, apply for SNAP (food assistance) through MyACCESS.",
+   "source": "https://myaccess.myflfamilies.com",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "lifeline",
+   "plain": "Lifeline takes up to $9.25 a month off phone or internet service. You can qualify with income at or below 135% of the federal poverty guidelines, or if anyone in your household gets SNAP, Medicaid, SSI, Federal Public Housing Assistance or the Veterans and Survivors Pension.",
+   "source": "https://www.fcc.gov/lifeline-consumers",
+   "effective_from": null,
+   "checked_on": "2026-12-02",
+   "percent": 135,
+   "discount": 9.25
+  },
+  {
+   "id": "liheap",
+   "plain": "LIHEAP helps with heating and cooling bills. Federal law lets states help households where someone gets SNAP, SSI or TANF, or whose income is up to the higher of 150% of the poverty guideline or 60% of the state's median income. Each state sets its own limit within those rules.",
+   "source": "https://www.law.cornell.edu/uscode/text/42/8624",
+   "effective_from": null,
+   "checked_on": "2026-12-02",
+   "percent": 150
+  },
+  {
+   "id": "liheap_fl",
+   "plain": "Florida's 2026 LIHEAP benefit chart uses 60% of the state median income as its income limit. In Florida, apply through the community action agency for your county.",
+   "source": "https://liheapch.ncat.org/docs/2026/benefits-matricies/FL_BenefitMatrix_Heat-Cool_2026.pdf",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "wic",
+   "plain": "WIC gives healthy food and support to pregnant women, new mothers, babies and children under 5. From July 1, 2026 to June 30, 2027 the income limit is 185% of the poverty guideline: $29,526 a year for 1 person, plus $10,508 for each additional person.",
+   "source": "https://www.fna.usda.gov/wic/faqs",
+   "effective_from": "2026-07-01",
+   "checked_on": "2026-12-02",
+   "base": 29526,
+   "each": 10508
+  },
+  {
+   "id": "wic_auto",
+   "plain": "People who get SNAP, Medicaid or TANF meet WIC's income rule automatically.",
+   "source": "https://www.law.cornell.edu/cfr/text/7/246.7",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "ssi_pointer",
+   "plain": "SSI pays a monthly amount to people who are 65 or older, blind or disabled and have little income and few resources: generally $2,000 or less for one person and $3,000 for a couple.",
+   "source": "https://www.ssa.gov/ssi",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  }
+ ]
+}

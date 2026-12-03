@@ -2,7 +2,7 @@
 
 Each paper page is a real address (/research/<slug>) with the tags Google Scholar reads, a plain-
 language summary, the PDF hosted on this site and a citation. Pages are plain HTML from this file:
-no script, nothing loaded from other sites.
+nothing loaded from other sites. The only script is the read-aloud button (/readaloud.js).
 """
 
 import datetime as dt
@@ -37,6 +37,12 @@ def _e(s):
     return escape(str(s), quote=True)
 
 
+def _origin(url):
+    """https://site.example/research/x -> https://site.example"""
+    parts = url.split("/")
+    return "/".join(parts[:3])
+
+
 def _page(title, description, canonical, head_extra, body):
     return """<!DOCTYPE html>
 <html lang="en">
@@ -47,9 +53,19 @@ def _page(title, description, canonical, head_extra, body):
   <title>%s</title>
   <meta name="description" content="%s">
   <link rel="canonical" href="%s">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dear Deadline">
+  <meta property="og:title" content="%s">
+  <meta property="og:description" content="%s">
+  <meta property="og:url" content="%s">
+  <meta property="og:image" content="%s/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="%s">
   <link rel="stylesheet" href="/styles.css">
-%s</head>
+%s  <script src="/readaloud.js" defer></script>
+</head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="mast">
@@ -74,7 +90,7 @@ def _page(title, description, canonical, head_extra, body):
   </footer>
 </body>
 </html>
-""" % (_e(title), _e(description), _e(canonical), ICON, head_extra, body,
+""" % (_e(title), _e(description), _e(canonical), _e(title), _e(description), _e(canonical), _e(_origin(canonical)), ICON, head_extra, body,
        '<a class="community-link" href="/#community">Community</a> &nbsp; ' if board.is_on() else "")
 
 

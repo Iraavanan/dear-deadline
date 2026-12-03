@@ -442,6 +442,117 @@
           h("h2", { text: "Qué hacer" }), pasos(r.steps), cierreEn(r, volver, "fairness-act"));
       }
     }),
+    "numero-de-formulario": herramienta({
+      api: "notice-code", boton: "Buscar", titulo: "Buscar el número de mi carta",
+      entrada: "La mayoría de las cartas y formularios del Seguro Social, de Medicare y del VA tienen un número de formulario o de aviso, muchas veces en una esquina de abajo: por ejemplo SSA-632-BK, SSA-L8155-U2 o CMS-10003. Escríbalo para ver qué es y qué herramienta le sirve.",
+      dibujar: function (s, p) { return [campo("code", "Número del formulario o del aviso", "Bastan las letras y los números. Puede omitir los guiones.", "text", s.code, p)]; },
+      leer: function () { return { code: valor("code") }; },
+      ejemplo: function () { return { code: "SSA-632-BK" }; },
+      resultado: function (r, volver) {
+        if (!r.found) {
+          mostrar(h("h1", { class: "long", text: r.headline }),
+            h("p", { class: "lead", text: "\"" + r.code + "\" no es uno de los números que este sitio conoce todavía. Busque la herramienta por el título de la carta." }),
+            h("p", { class: "small", text: "Números que este sitio conoce: " + r.known.join(", ") + "." }),
+            h("div", { class: "row" }, h("button", { class: "go", type: "button", text: "Buscar otro número", on: { click: volver } }),
+              h("button", { class: "quiet", type: "button", text: "Volver al inicio", on: { click: function () { location.hash = ""; } } })));
+          return;
+        }
+        mostrar(h("h1", { class: "long", text: r.headline }), h("p", { class: "lead", text: r.what }),
+          h("h2", { text: "Herramientas que le sirven (en inglés)" }),
+          h("ul", {}, r.helpers.map(function (k) { return h("li", {}, h("a", { href: "/#" + k, lang: "en", text: k })); })),
+          cierreEn(r, volver, "notice-code"));
+      }
+    }),
+    "si-gano-mas": herramienta({
+      api: "earn-more", boton: "Ver qué podría cambiar", titulo: "Si gano más, ¿qué pasa con mis beneficios?",
+      entrada: "Un aumento o más horas pueden bajar el SSI, SNAP y la renta, y por encima de cierto nivel pueden detener el SSDI. Vea el cambio aproximado en cada uno, y lo que podría quedarle, antes de decidir.",
+      dibujar: function (s, p) {
+        return [campo("earn_now", "Lo que gana ahora cada mes, antes de impuestos", "Escriba 0 si no trabaja.", "dinero", s.earn_now, p),
+          campo("earn_after", "Lo que ganaría cada mes después del cambio", null, "dinero", s.earn_after, p),
+          campo("size", "Personas en su hogar", "Todas las que viven con usted y compran y preparan comida con usted.", "number", s.size || "1", p),
+          opciones("state", "¿Dónde vive?", [["FL", "Florida"], ["other", "Otro estado"]], s.state || "FL", p),
+          marcas("gets", "¿Cuáles de estos recibe?", [["ssi", "SSI"], ["ssdi", "Seguro Social por incapacidad (SSDI)"], ["snap", "SNAP (asistencia de alimentos)"], ["housing", "Un vale de vivienda o vivienda pública con renta según los ingresos"]], s.gets, p, "Marque todos los que correspondan. Déjelos en blanco si no recibe ninguno."),
+          campo("ssi_amount", "SSI que recibe ahora cada mes", "Solo si recibe SSI. Escriba 0 si su SSI está suspendido.", "dinero", s.ssi_amount, p),
+          campo("ssdi_amount", "SSDI que recibe ahora cada mes", "Solo si recibe SSDI. La cantidad antes de descontar Medicare.", "dinero", s.ssdi_amount, p),
+          opciones("twp", "Período de trabajo de prueba del SSDI (solo si recibe SSDI)", [["not_used", "No he usado ningún mes de trabajo de prueba"], ["using", "He usado algunos de los 9"], ["used", "Ya usé los 9 meses de trabajo de prueba"], ["unsure", "No estoy seguro"]], s.twp, p),
+          opciones("blind", "¿Recibe SSDI por ceguera?", SN, s.blind || "no", p),
+          campo("snap_amount", "SNAP que recibe ahora cada mes", "Solo si recibe SNAP.", "dinero", s.snap_amount, p),
+          opciones("older_or_disabled", "¿Hay alguien en su hogar de SNAP de 60 años o más, o con una discapacidad?", SN, s.older_or_disabled || "no", p),
+          campo("other_income", "Otros ingresos cada mes", "Opcional: una pensión, manutención de hijos u otro dinero que no sea sueldo. No incluya el SSI ni el SSDI.", "dinero", s.other_income, p)];
+      },
+      leer: function () {
+        return { earn_now: valor("earn_now"), earn_after: valor("earn_after"), size: valor("size"), state: elegido("state"), gets: marcados("gets"), ssi_amount: valor("ssi_amount"),
+          ssdi_amount: valor("ssdi_amount"), twp: elegido("twp"), blind: elegido("blind"), snap_amount: valor("snap_amount"), older_or_disabled: elegido("older_or_disabled"), other_income: valor("other_income") };
+      },
+      ejemplo: function () { return { earn_now: "0", earn_after: "800", size: "1", state: "FL", gets: ["ssi", "snap"], ssi_amount: "994", snap_amount: "306" }; },
+      resultado: function (r, volver) {
+        function rango(a, b) { return a === b ? dinero(a) : dinero(a) + " a " + dinero(b); }
+        var filas = [["Sueldo", dinero(r.now) + " → " + dinero(r.after)]];
+        r.lines.forEach(function (l) {
+          if (l.id === "rent") filas.push(["Renta que paga", (r.change > 0 ? "sube unos " : "baja unos ") + rango(Math.abs(l.rent_low), Math.abs(l.rent_high))]);
+          else filas.push([l.name, dinero(l.now) + " → " + rango(l.low, l.high)]);
+        });
+        var total = r.net_low < 0 && r.net_high <= 0 ? "unos " + rango(-r.net_high, -r.net_low) + " menos al mes" :
+          (r.net_low < 0 ? "entre " + dinero(-r.net_low) + " menos y " + dinero(r.net_high) + " más al mes" : "unos " + rango(r.net_low, r.net_high) + " más al mes");
+        mostrar(h("h1", { class: "long", text: r.headline }),
+          h("p", { class: "lead", text: "Cada mes, después del cambio, comparado con ahora. Un rango quiere decir que depende de cosas que esta revisión no pregunta, como sus gastos de vivienda o si ya usó sus meses de trabajo de prueba." }),
+          tabla(filas), h("p", {}, h("b", { text: "En total: " + total })),
+          r.flags.length ? [h("h2", { text: "Límites que debe vigilar" }), h("ul", {}, r.flags.map(function (f) { return h("li", { text: f.text }); }))] : null,
+          h("h2", { text: "Cuándo cambia cada uno" }), h("ul", {}, r.lines.map(function (l) { return h("li", {}, h("b", { text: l.name + ": " }), l.note); })),
+          h("h2", { text: "Antes de decidir" }),
+          pasos(["Informe el nuevo sueldo a cada agencia como lo piden sus reglas. No informarlo puede causar un pago de más.",
+            "Pregunte por los incentivos de trabajo que le permiten quedarse con más de sus beneficios.",
+            "Asesoría gratis sobre beneficios para personas con SSI o SSDI: la línea de ayuda de Ticket to Work, 1-866-968-7842 (TTY 1-866-833-2967)."]),
+          cierreEn(r, volver, "earn-more"));
+      }
+    }),
+    "sin-respuesta": herramienta({
+      api: "no-answer", boton: "Ver qué hacer", titulo: "Envié algo y nadie me contestó",
+      entrada: "Algunas respuestas tienen una fecha límite en las reglas; otras no. Vea cuándo debía llegar la suya, cómo hacer seguimiento, una carta para enviar y quién puede intervenir si todavía no hay respuesta.",
+      dibujar: function (s, p) {
+        return [opciones("agency", "¿A quién se lo envió?", [["ssa", "Al Seguro Social"], ["medicare_plan", "A mi plan Medicare Advantage o de medicamentos"], ["medicare", "A Medicare (1-800-MEDICARE)"],
+            ["snap", "A la oficina de SNAP"], ["medicaid", "A la oficina de Medicaid"], ["va", "Al VA"], ["housing", "A una autoridad de vivienda"], ["other", "A otra agencia"]], s.agency, p),
+          opciones("sent", "¿Qué envió?", [["appeal", "Una apelación"], ["hearing", "Una solicitud de audiencia"], ["waiver", "Una solicitud de exención (waiver)"], ["application", "Una solicitud de beneficios"],
+            ["proof", "Papeles que me pidieron"], ["report", "Un informe de un cambio"], ["other", "Otra cosa"]], s.sent, p),
+          campo("sent_on", "Fecha en que lo envió", null, "date", s.sent_on, p),
+          opciones("plan_kind", "Si fue una apelación a un plan de Medicare, ¿de qué se trataba?", [["care", "Atención o un servicio que todavía no he recibido"], ["bill", "Una factura de atención que ya recibí"], ["drug", "Un medicamento"]], s.plan_kind, p),
+          opciones("disability", "Si fue una solicitud de Medicaid, ¿la presentó por una discapacidad?", SN, s.disability || "no", p),
+          opciones("state", "¿Dónde vive?", [["FL", "Florida"], ["other", "Otro estado"]], s.state || "FL", p)];
+      },
+      leer: function () { return { agency: elegido("agency"), sent: elegido("sent"), sent_on: valor("sent_on"), plan_kind: elegido("plan_kind"), disability: elegido("disability"), state: elegido("state") }; },
+      ejemplo: function () { return { agency: "snap", sent: "application", sent_on: hace(40), state: "FL", disability: "no" }; },
+      resultado: function (r, volver) {
+        mostrar(h("h1", { class: "long", text: r.headline }),
+          tabla([["Lo envió", r.sent_long], r.due_long ? ["La respuesta debía llegar a más tardar", r.due_long] : ["Pregunte cómo va a más tardar", r.check_long], ["Días desde que lo envió", String(r.days_since)]]),
+          h("h2", { text: "Qué hacer" }), pasos(r.steps),
+          borrador("Carta de seguimiento (en inglés)", "Está en inglés porque así la lee la agencia. Complete su nombre, número de caso, teléfono y firma.", r.letter),
+          r.who.length ? [h("h2", { text: "Quién puede ayudar si todavía no hay respuesta" }), h("ul", {}, r.who.map(function (w) { return h("li", {}, w.text + " ", enlace(w.source, "Más información (en inglés)")); }))] : null,
+          cierreEn(r, volver, "no-answer"));
+      }
+    }),
+    "otros-programas": herramienta({
+      api: "other-programs", boton: "Ver programas", titulo: "Otras ayudas para las que podría calificar",
+      entrada: "Muchos hogares que reciben un beneficio califican para otros y nunca los solicitan. Compare sus ingresos con los límites de las ayudas para comida, teléfono, energía y Medicare.",
+      dibujar: function (s, p) {
+        return [campo("size", "Personas en su casa", null, "number", s.size || "1", p),
+          campo("income", "Ingresos de su hogar cada mes, antes de impuestos", "Sueldos, Seguro Social, SSI, pensiones y manutención de hijos de todas las personas de la casa.", "dinero", s.income, p),
+          opciones("state", "¿Dónde vive?", [["FL", "Florida"], ["other", "Otro estado"]], s.state || "FL", p),
+          marcas("has", "¿Alguien en su casa ya recibe alguno de estos?", [["snap", "SNAP"], ["medicaid", "Medicaid"], ["ssi", "SSI"], ["tanf", "TANF (asistencia en efectivo)"], ["public_housing", "Vivienda pública"], ["va_pension", "Pensión del VA"]], s.has, p, "Marque todos los que correspondan."),
+          marcas("who", "¿En su casa hay alguna de estas personas?", [["medicare", "Alguien con Medicare"], ["older", "Alguien de 65 años o más"], ["disabled", "Alguien con una discapacidad"], ["pregnant", "Alguien embarazada o que acaba de tener un bebé"], ["child_under_5", "Un niño menor de 5 años"]], s.who, p, "Marque todos los que correspondan.")];
+      },
+      leer: function () { return { size: valor("size"), income: valor("income"), state: elegido("state"), has: marcados("has"), who: marcados("who") }; },
+      ejemplo: function () { return { size: "3", income: "2500", state: "FL", has: [], who: ["child_under_5"] }; },
+      resultado: function (r, volver) {
+        var AJUSTE = { may: "Podría corresponder", check: "Vale la pena revisar", above: "Ingresos por encima del límite" };
+        mostrar(h("h1", { class: "long", text: r.headline }),
+          h("p", { class: "lead", text: "Solo por ingresos. Cada programa tiene también otras reglas, y solo la agencia puede decidir." }),
+          r.programs.map(function (x) {
+            return h("section", { class: "program fit-" + x.fit }, h("h2", { text: x.name }), h("p", {}, h("b", { text: AJUSTE[x.fit] + ". " }), x.why), h("p", { class: "small", text: x.plain }),
+              h("p", {}, x.link.charAt(0) === "#" ? h("a", { href: "/" + x.link, lang: "en", text: "Abrir la herramienta (en inglés)" }) : enlace(x.link, "Cómo solicitar (en inglés)")));
+          }),
+          cierreEn(r, volver, "other-programs"));
+      }
+    }),
     "costos-medicare": herramienta({
       api: "medicare-costs", boton: "Comparar con los límites", titulo: "¿Podría un programa pagar mis costos de Medicare?",
       entrada: "Los Programas de Ahorros de Medicare pueden pagar su prima de la Parte B, y a veces mucho más. La Ayuda Adicional (Extra Help) reduce el costo de los medicamentos. Muchas personas que califican nunca solicitan. Compare sus cifras con los límites de 2026.",

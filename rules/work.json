@@ -95,6 +95,21 @@
    "checked_on": "2026-11-22"
   },
   {
+   "id": "disability_work",
+   "year": 2027,
+   "twp": 1270,
+   "sga": 1770,
+   "sga_blind": 2950,
+   "plain": "In 2027, a month with earnings over $1,270 counts as a trial work month, and earnings over $1,770 a month ($2,950 if blind) count as substantial work.",
+   "source": "https://www.ssa.gov/oact/cola/sga.html",
+   "effective_from": "2027-01-01",
+   "checked_on": "2026-12-02",
+   "sources": [
+    "https://www.ssa.gov/oact/cola/sga.html",
+    "https://www.ssa.gov/oact/cola/twp.html"
+   ]
+  },
+  {
    "id": "disability_twp",
    "months": 9,
    "window": 60,

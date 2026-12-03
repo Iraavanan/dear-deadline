@@ -195,7 +195,13 @@ def _first():
     from . import morehelp
     return {"va-debt": spanish(morehelp.vadebt), "disability-review": spanish(morehelp.cdr), "ra-overpayment": spanish(morehelp.raover),
             "voucher-ending": spanish(morehelp.voucher), "estate-recovery": spanish(morehelp.estate), "partb-late": spanish(morehelp.partb),
-            "fairness-act": spanish(morehelp.fairness)}
+            "fairness-act": spanish(morehelp.fairness), **_extras()}
+
+
+def _extras():
+    from . import extras
+    return {"notice-code": spanish(extras.codelookup), "earn-more": spanish(extras.cliff), "no-answer": spanish(extras.followup),
+            "other-programs": spanish(extras.screener)}
 
 
 class _Lazy(dict):

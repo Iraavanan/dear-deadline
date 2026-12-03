@@ -1763,6 +1763,10 @@
   "en": "In 2026, a month with earnings over $1,210 counts as a trial work month, and earnings over $1,690 a month ($2,830 if blind) count as substantial work.",
   "es": "En 2026, un mes con ganancias de más de $1,210 cuenta como un mes de trabajo de prueba, y las ganancias de más de $1,690 al mes ($2,830 si es ciego) cuentan como trabajo sustancial."
  },
+ "work/disability_work/plain@2027-01-01": {
+  "en": "In 2027, a month with earnings over $1,270 counts as a trial work month, and earnings over $1,770 a month ($2,950 if blind) count as substantial work.",
+  "es": "En 2027, un mes con ganancias de más de $1,270 cuenta como un mes de trabajo de prueba, y las ganancias de más de $1,770 al mes ($2,950 si es ciego) cuentan como trabajo sustancial."
+ },
  "work/disability_twp/plain": {
   "en": "The trial work period is 9 months, not necessarily in a row, within a 60-month window. Full disability benefits are paid during it whatever you earn, if you report your work and still have a disabling condition.",
   "es": "El período de trabajo de prueba es de 9 meses, no necesariamente seguidos, dentro de un plazo de 60 meses. Durante ese período se pagan los beneficios completos por incapacidad gane lo que gane, si usted informa su trabajo y sigue teniendo una condición incapacitante."
@@ -3498,5 +3502,233 @@
  "letters/anoc/forms/0/name": {
   "en": "Compare plans on Medicare.gov",
   "es": "Comparar planes en Medicare.gov"
+ },
+ "noticecodes/SSA-632/plain": {
+  "en": "Form SSA-632-BK is Social Security's Request for Waiver of Overpayment Recovery. It comes with an overpayment notice and is how you ask not to pay the money back.",
+  "es": "El formulario SSA-632-BK es la Solicitud de Exención de la Recuperación de un Pago de Más del Seguro Social (Request for Waiver of Overpayment Recovery). Viene con un aviso de pago de más y sirve para pedir no tener que devolver el dinero."
+ },
+ "noticecodes/SSA-634/plain": {
+  "en": "Form SSA-634 is Social Security's Request for Change in Overpayment Recovery Rate: how you ask for less to be taken from each payment.",
+  "es": "El formulario SSA-634 es la Solicitud de Cambio en la Tasa de Recuperación de un Pago de Más (Request for Change in Overpayment Recovery Rate): sirve para pedir que le descuenten menos de cada pago."
+ },
+ "noticecodes/SSA-561/plain": {
+  "en": "Form SSA-561 is Social Security's Request for Reconsideration: the first step to appeal most decisions.",
+  "es": "El formulario SSA-561 es la Solicitud de Reconsideración del Seguro Social (Request for Reconsideration): el primer paso para apelar la mayoría de las decisiones."
+ },
+ "noticecodes/SSA-3441/plain": {
+  "en": "Form SSA-3441-BK is the Disability Report for an appeal. It goes with a disability appeal.",
+  "es": "El formulario SSA-3441-BK es el Informe de Incapacidad para una apelación (Disability Report - Appeal). Acompaña una apelación de incapacidad."
+ },
+ "noticecodes/HA-501/plain": {
+  "en": "Form HA-501 is the Request for Hearing by an Administrative Law Judge: the appeal step after reconsideration.",
+  "es": "El formulario HA-501 es la Solicitud de Audiencia ante un Juez de Derecho Administrativo (Request for Hearing by Administrative Law Judge): el paso de apelación después de la reconsideración."
+ },
+ "noticecodes/HA-520/plain": {
+  "en": "Form HA-520 is the Request for Review of Hearing Decision/Order, sent to the Appeals Council.",
+  "es": "El formulario HA-520 es la Solicitud de Revisión de la Decisión de la Audiencia (Request for Review of Hearing Decision/Order), que se envía al Consejo de Apelaciones."
+ },
+ "noticecodes/SSA-454/plain": {
+  "en": "Form SSA-454-BK is the Continuing Disability Review Report: the long disability review form.",
+  "es": "El formulario SSA-454-BK es el Informe de Revisión Continua de Incapacidad (Continuing Disability Review Report): el formulario largo de revisión de incapacidad."
+ },
+ "noticecodes/SSA-455/plain": {
+  "en": "Form SSA-455 is the Disability Update Report: the short disability review form.",
+  "es": "El formulario SSA-455 es el Informe de Actualización de Incapacidad (Disability Update Report): el formulario corto de revisión de incapacidad."
+ },
+ "noticecodes/SSA-44/plain": {
+  "en": "Form SSA-44 asks Social Security to lower the income-related Medicare premium (IRMAA) after a life-changing event.",
+  "es": "El formulario SSA-44 pide al Seguro Social que baje la prima de Medicare relacionada con los ingresos (IRMAA) después de un cambio importante en su vida."
+ },
+ "noticecodes/SSA-1696/plain": {
+  "en": "Form SSA-1696 is the Claimant's Appointment of Representative: how you name someone to act for you.",
+  "es": "El formulario SSA-1696 es el Nombramiento de Representante (Claimant's Appointment of Representative): sirve para nombrar a alguien que actúe por usted."
+ },
+ "noticecodes/SSA-3288/plain": {
+  "en": "Form SSA-3288 is the Consent for Release of Information: it lets Social Security share your information with someone you name.",
+  "es": "El formulario SSA-3288 es el Consentimiento para Divulgar Información (Consent for Release of Information): permite que el Seguro Social comparta su información con alguien que usted nombre."
+ },
+ "noticecodes/SSA-1724/plain": {
+  "en": "Form SSA-1724-F4 is the Claim for Amounts Due in Case of a Deceased Beneficiary.",
+  "es": "El formulario SSA-1724-F4 es la Reclamación de Cantidades Debidas a un Beneficiario Fallecido (Claim for Amounts Due in Case of a Deceased Beneficiary)."
+ },
+ "noticecodes/SSA-7008/plain": {
+  "en": "Form SSA-7008 is the Request for Correction of Earnings Record.",
+  "es": "El formulario SSA-7008 es la Solicitud de Corrección del Registro de Ganancias (Request for Correction of Earnings Record)."
+ },
+ "noticecodes/SSA-7050/plain": {
+  "en": "Form SSA-7050-F4 is the Request for Social Security Earnings Information.",
+  "es": "El formulario SSA-7050-F4 es la Solicitud de Información sobre Ganancias del Seguro Social (Request for Social Security Earnings Information)."
+ },
+ "noticecodes/SSA-821/plain": {
+  "en": "Form SSA-821-BK is the Work Activity Report, used when you work while getting disability benefits.",
+  "es": "El formulario SSA-821-BK es el Informe de Actividad de Trabajo (Work Activity Report), que se usa cuando trabaja mientras recibe beneficios por incapacidad."
+ },
+ "noticecodes/SSA-8011/plain": {
+  "en": "Form SSA-8011-F3 is the Statement of Household Expenses and Contributions, used to see whether help with shelter lowers SSI.",
+  "es": "El formulario SSA-8011-F3 es la Declaración de Gastos y Aportes del Hogar (Statement of Household Expenses and Contributions), que sirve para ver si la ayuda con la vivienda baja el SSI."
+ },
+ "noticecodes/SSA-1945/plain": {
+  "en": "Form SSA-1945 is the Statement Concerning Your Employment in a Job Not Covered by Social Security.",
+  "es": "El formulario SSA-1945 es la Declaración sobre su Empleo en un Trabajo no Cubierto por el Seguro Social (Statement Concerning Your Employment in a Job Not Covered by Social Security)."
+ },
+ "noticecodes/SSA-1020/plain": {
+  "en": "Form SSA-1020 is the Application for Help with Medicare Prescription Drug Plan Costs (Extra Help).",
+  "es": "El formulario SSA-1020 es la Solicitud de Ayuda con los Costos del Plan de Medicamentos de Medicare (Ayuda Adicional, Extra Help)."
+ },
+ "noticecodes/SSA-L8155/plain": {
+  "en": "SSA-L8155-U2 is an SSI Notice of Planned Action: SSI is going to be lowered, stopped or ended. It explains how to appeal and how to keep your payment the same while you appeal.",
+  "es": "El SSA-L8155-U2 es un Aviso de Acción Planeada del SSI (SSI Notice of Planned Action): el SSI va a bajar, a suspenderse o a terminar. Explica cómo apelar y cómo mantener el mismo pago mientras apela."
+ },
+ "noticecodes/SSA-L8151/plain": {
+  "en": "SSA-L8151-U2 is an SSI Notice of Change in Payment.",
+  "es": "El SSA-L8151-U2 es un Aviso de Cambio en el Pago del SSI (SSI Notice of Change in Payment)."
+ },
+ "noticecodes/SSA-L8100/plain": {
+  "en": "SSA-L8100-U2 is an SSI Notice of Revised Determination.",
+  "es": "El SSA-L8100-U2 es un Aviso de Determinación Revisada del SSI (SSI Notice of Revised Determination)."
+ },
+ "noticecodes/SSA-L8455/plain": {
+  "en": "SSA-L8455-U2, SSA-L8456-U2 and SSA-L8457-U2 are SSI Notices of Reconsideration: the decision on an SSI appeal. The next step, if you disagree, is a hearing.",
+  "es": "El SSA-L8455-U2, el SSA-L8456-U2 y el SSA-L8457-U2 son Avisos de Reconsideración del SSI: la decisión sobre una apelación del SSI. Si no está de acuerdo, el próximo paso es una audiencia."
+ },
+ "noticecodes/CMS-10003/plain": {
+  "en": "Form CMS-10003 is the Notice of Denial of Medical Coverage (or Payment), also called the Integrated Denial Notice. A Medicare health plan sends it when it refuses or stops care.",
+  "es": "El formulario CMS-10003 es el Aviso de Denegación de Cobertura (o Pago) Médica, también llamado Aviso Integrado de Denegación (Integrated Denial Notice). Un plan de salud de Medicare lo envía cuando niega o suspende atención."
+ },
+ "noticecodes/CMS-10146/plain": {
+  "en": "Form CMS-10146 is the Notice of Denial of Medicare Part D Prescription Drug Coverage, sent by a drug plan.",
+  "es": "El formulario CMS-10146 es el Aviso de Denegación de Cobertura de Medicamentos Recetados de la Parte D de Medicare, que envía un plan de medicamentos."
+ },
+ "noticecodes/CMS-10123/plain": {
+  "en": "Form CMS-10123 is the Notice of Medicare Non-Coverage: nursing facility, home health or similar care is ending. It explains a fast appeal.",
+  "es": "El formulario CMS-10123 es el Aviso de No Cobertura de Medicare (Notice of Medicare Non-Coverage): termina la atención en un centro de enfermería, de salud en el hogar o parecida. Explica una apelación rápida."
+ },
+ "noticecodes/CMS-R-193/plain": {
+  "en": "Form CMS-R-193 is An Important Message From Medicare About Your Rights, given in a hospital about discharge.",
+  "es": "El formulario CMS-R-193 es Un Mensaje Importante de Medicare sobre sus Derechos (An Important Message From Medicare About Your Rights), que se da en un hospital sobre el alta."
+ },
+ "noticecodes/CMS-40B/plain": {
+  "en": "Form CMS-40B is the application for Medicare Part B when you already have Part A.",
+  "es": "El formulario CMS-40B es la solicitud de la Parte B de Medicare cuando ya tiene la Parte A."
+ },
+ "noticecodes/CMS-L564/plain": {
+  "en": "Form CMS-L564 is the Request for Employment Information, filled in by an employer to show work coverage when you sign up for Part B late.",
+  "es": "El formulario CMS-L564 es la Solicitud de Información de Empleo (Request for Employment Information), que llena un empleador para mostrar la cobertura del trabajo cuando se inscribe tarde en la Parte B."
+ },
+ "noticecodes/VA-5655/plain": {
+  "en": "VA Form 5655 is the Financial Status Report, used to ask VA for a waiver, a compromise or a long repayment plan for a VA debt.",
+  "es": "El Formulario 5655 del VA es el Informe de Situación Financiera (Financial Status Report), que se usa para pedir al VA una exención, un arreglo o un plan de pagos largo para una deuda con el VA."
+ },
+ "cliff/ssi_earned/plain": {
+  "en": "SSI does not count the first $65 of earnings each month, plus any part of the $20 general exclusion not used by other income, and then counts only half of the rest. So each extra $1 earned lowers SSI by about 50 cents.",
+  "es": "El SSI no cuenta los primeros $65 de ganancias de cada mes, más la parte de la exclusión general de $20 que no usen otros ingresos, y después cuenta solo la mitad del resto. Así, cada $1 más que gane baja el SSI unos 50 centavos."
+ },
+ "cliff/ssi_timing/plain": {
+  "en": "SSI for a month is usually figured from your income two months earlier, so a change in pay shows up in SSI about two months later.",
+  "es": "El SSI de un mes por lo general se calcula con sus ingresos de dos meses antes, así que un cambio de sueldo se nota en el SSI unos dos meses después."
+ },
+ "cliff/ssi_1619b/plain": {
+  "en": "If your earnings end your SSI cash payment, Medicaid can usually continue under section 1619(b) while your yearly earnings stay under your state's threshold and you still meet the other SSI rules. In Florida the 2026 threshold is $42,946 a year. Social Security can set a higher one for you if you have high medical costs.",
+  "es": "Si sus ganancias terminan su pago de SSI en efectivo, por lo general Medicaid puede continuar bajo la sección 1619(b) mientras sus ganancias del año sigan por debajo del límite de su estado y usted siga cumpliendo las otras reglas del SSI. En Florida el límite de 2026 es $42,946 al año. El Seguro Social puede fijarle uno más alto si tiene gastos médicos altos."
+ },
+ "cliff/snap_earned/plain": {
+  "en": "SNAP takes 20% off earnings before counting them, and the monthly amount is the maximum for your household size minus 30% of your net income. So each extra $1 earned can lower SNAP by about 24 cents.",
+  "es": "SNAP descuenta el 20% de las ganancias antes de contarlas, y la cantidad del mes es el máximo para el tamaño de su hogar menos el 30% de su ingreso neto. Así, cada $1 más que gane puede bajar SNAP unos 24 centavos."
+ },
+ "cliff/snap_shelter/plain": {
+  "en": "SNAP's shelter deduction is the part of your shelter costs above half of your income after other deductions. When your household gets that deduction and it is below its limit, each extra dollar of income also shrinks the deduction by 50 cents, so SNAP can drop by about 36 cents for each extra dollar earned instead of 24.",
+  "es": "La deducción de vivienda de SNAP es la parte de sus gastos de vivienda que pasa de la mitad de sus ingresos después de las otras deducciones. Cuando su hogar recibe esa deducción y está por debajo de su límite, cada dólar más de ingresos también achica la deducción en 50 centavos, así que SNAP puede bajar unos 36 centavos por cada dólar más que gane, en lugar de 24."
+ },
+ "cliff/snap_max/plain": {
+  "en": "Maximum SNAP from October 1, 2026 to September 30, 2027 (48 states and DC): 1 person $306, 2 $562, 3 $808, 4 $1,023, 5 $1,217, 6 $1,463, 7 $1,616, 8 $1,841, and $225 for each person after 8. The smallest payment for 1 or 2 people is $25.",
+  "es": "SNAP máximo del 1 de octubre de 2026 al 30 de septiembre de 2027 (48 estados y DC): 1 persona $306, 2 $562, 3 $808, 4 $1,023, 5 $1,217, 6 $1,463, 7 $1,616, 8 $1,841, y $225 por cada persona después de 8. El pago más pequeño para 1 o 2 personas es $25."
+ },
+ "cliff/fpg/plain": {
+  "en": "The 2026 federal poverty guideline is $15,960 a year for 1 person, plus $5,680 for each additional person (48 states and DC).",
+  "es": "La guía federal de pobreza de 2026 es $15,960 al año para 1 persona, más $5,680 por cada persona adicional (48 estados y DC)."
+ },
+ "cliff/snap_fl_gross/plain": {
+  "en": "In Florida, most households must have gross income at or below 200% of the federal poverty level to get SNAP.",
+  "es": "En Florida, la mayoría de los hogares deben tener ingresos brutos iguales o menores que el 200% del nivel federal de pobreza para recibir SNAP."
+ },
+ "cliff/snap_elderly/plain": {
+  "en": "A household with someone 60 or older or disabled does not have to pass the gross income test; it must pass the net income test instead.",
+  "es": "Un hogar con alguien de 60 años o más o con una discapacidad no tiene que pasar la prueba de ingresos brutos; en su lugar debe pasar la prueba de ingreso neto."
+ },
+ "cliff/snap_fl_report/plain": {
+  "en": "In Florida, SNAP households must report when their total monthly gross income goes over 130% of the federal poverty level for their household size.",
+  "es": "En Florida, los hogares con SNAP deben avisar cuando su ingreso bruto total del mes pasa del 130% del nivel federal de pobreza para el tamaño de su hogar."
+ },
+ "cliff/rent_share/plain": {
+  "en": "With a housing voucher or in public housing with income-based rent, rent is generally 30% of adjusted monthly income, so each extra $1 earned a month can raise rent by about 30 cents.",
+  "es": "Con un vale de vivienda o en vivienda pública con renta según los ingresos, la renta por lo general es el 30% del ingreso mensual ajustado, así que cada $1 más que gane al mes puede subir la renta unos 30 centavos."
+ },
+ "cliff/rent_timing/plain": {
+  "en": "A housing authority generally may not count a rise in earned income until your next yearly review, unless it lowered your rent in an interim review earlier in the same year.",
+  "es": "Por lo general, una autoridad de vivienda no puede contar un aumento de las ganancias del trabajo hasta su próxima revisión anual, a menos que le haya bajado la renta en una revisión intermedia antes, en el mismo año."
+ },
+ "cliff/rent_timing_ph/plain": {
+  "en": "Public housing follows the same rule: an increase in earned income is generally not counted until the next yearly review.",
+  "es": "La vivienda pública sigue la misma regla: por lo general un aumento de las ganancias del trabajo no se cuenta hasta la próxima revisión anual."
+ },
+ "followup/snap_app/plain": {
+  "en": "A state must decide a SNAP application and, if you qualify, give benefits no later than 30 days after the day you applied.",
+  "es": "Un estado debe decidir una solicitud de SNAP y, si usted califica, darle los beneficios a más tardar 30 días después del día en que la presentó."
+ },
+ "followup/medicaid_app/plain": {
+  "en": "A state must decide a Medicaid application within 45 days, or within 90 days when you applied on the basis of disability.",
+  "es": "Un estado debe decidir una solicitud de Medicaid dentro de 45 días, o dentro de 90 días cuando la presentó por una discapacidad."
+ },
+ "followup/medicare_mbo/plain": {
+  "en": "If 1-800-MEDICARE or your plan has not solved the problem, ask a 1-800-MEDICARE representative (1-800-633-4227, TTY 1-877-486-2048) to send your concern to the Medicare Beneficiary Ombudsman.",
+  "es": "Si 1-800-MEDICARE o su plan no han resuelto el problema, pida a un representante de 1-800-MEDICARE (1-800-633-4227, TTY 1-877-486-2048) que envíe su problema al Defensor de los Beneficiarios de Medicare (Medicare Beneficiary Ombudsman)."
+ },
+ "followup/ship/plain": {
+  "en": "Your State Health Insurance Assistance Program (SHIP) gives free help with Medicare problems. In Florida it is called SHINE.",
+  "es": "Su Programa Estatal de Asistencia sobre Seguros de Salud (SHIP) da ayuda gratis con problemas de Medicare. En Florida se llama SHINE."
+ },
+ "followup/senators/plain": {
+  "en": "Your two U.S. senators also have caseworkers who can ask a federal agency about your case.",
+  "es": "Sus dos senadores federales también tienen trabajadores de casos que pueden preguntar a una agencia federal sobre su caso."
+ },
+ "followup/fl_find/plain": {
+  "en": "Florida's Senate site finds, from your address, your state senator and representatives and your U.S. senators and representative. State legislators' offices may be able to ask a state agency, such as DCF, about your case.",
+  "es": "El sitio del Senado de Florida encuentra, con su dirección, a su senador y representantes estatales y a sus senadores y representante federales. Las oficinas de los legisladores estatales podrían preguntar a una agencia del estado, como el DCF, sobre su caso."
+ },
+ "screener/fpg/plain": {
+  "en": "The 2026 federal poverty guideline is $15,960 a year for 1 person, plus $5,680 for each additional person (48 states and DC).",
+  "es": "La guía federal de pobreza de 2026 es $15,960 al año para 1 persona, más $5,680 por cada persona adicional (48 estados y DC)."
+ },
+ "screener/snap_fl/plain": {
+  "en": "In Florida, most households can get SNAP with gross income at or below 200% of the federal poverty level. Other states set their own limit, at 130% or higher; households with someone 60 or older or disabled have different rules.",
+  "es": "En Florida, la mayoría de los hogares pueden recibir SNAP con ingresos brutos iguales o menores que el 200% del nivel federal de pobreza. Otros estados fijan su propio límite, del 130% o más; los hogares con alguien de 60 años o más o con una discapacidad tienen otras reglas."
+ },
+ "screener/snap_apply_fl/plain": {
+  "en": "In Florida, apply for SNAP (food assistance) through MyACCESS.",
+  "es": "En Florida, solicite SNAP (asistencia de alimentos) por medio de MyACCESS."
+ },
+ "screener/lifeline/plain": {
+  "en": "Lifeline takes up to $9.25 a month off phone or internet service. You can qualify with income at or below 135% of the federal poverty guidelines, or if anyone in your household gets SNAP, Medicaid, SSI, Federal Public Housing Assistance or the Veterans and Survivors Pension.",
+  "es": "Lifeline descuenta hasta $9.25 al mes del servicio de teléfono o internet. Puede calificar con ingresos iguales o menores que el 135% de las guías federales de pobreza, o si alguien en su hogar recibe SNAP, Medicaid, SSI, Asistencia Federal de Vivienda Pública o la Pensión para Veteranos y Sobrevivientes."
+ },
+ "screener/liheap/plain": {
+  "en": "LIHEAP helps with heating and cooling bills. Federal law lets states help households where someone gets SNAP, SSI or TANF, or whose income is up to the higher of 150% of the poverty guideline or 60% of the state's median income. Each state sets its own limit within those rules.",
+  "es": "LIHEAP ayuda con las facturas de calefacción y aire acondicionado. La ley federal permite que los estados ayuden a hogares donde alguien recibe SNAP, SSI o TANF, o cuyos ingresos lleguen hasta el más alto de estos: el 150% de la guía de pobreza o el 60% del ingreso medio del estado. Cada estado fija su propio límite dentro de esas reglas."
+ },
+ "screener/liheap_fl/plain": {
+  "en": "Florida's 2026 LIHEAP benefit chart uses 60% of the state median income as its income limit. In Florida, apply through the community action agency for your county.",
+  "es": "La tabla de beneficios de LIHEAP de Florida de 2026 usa el 60% del ingreso medio del estado como límite de ingresos. En Florida, solicítelo en la agencia de acción comunitaria de su condado."
+ },
+ "screener/wic/plain": {
+  "en": "WIC gives healthy food and support to pregnant women, new mothers, babies and children under 5. From July 1, 2026 to June 30, 2027 the income limit is 185% of the poverty guideline: $29,526 a year for 1 person, plus $10,508 for each additional person.",
+  "es": "WIC da alimentos saludables y apoyo a mujeres embarazadas, madres recientes, bebés y niños menores de 5 años. Del 1 de julio de 2026 al 30 de junio de 2027 el límite de ingresos es el 185% de la guía de pobreza: $29,526 al año para 1 persona, más $10,508 por cada persona adicional."
+ },
+ "screener/wic_auto/plain": {
+  "en": "People who get SNAP, Medicaid or TANF meet WIC's income rule automatically.",
+  "es": "Las personas que reciben SNAP, Medicaid o TANF cumplen automáticamente la regla de ingresos de WIC."
+ },
+ "screener/ssi_pointer/plain": {
+  "en": "SSI pays a monthly amount to people who are 65 or older, blind or disabled and have little income and few resources: generally $2,000 or less for one person and $3,000 for a couple.",
+  "es": "El SSI paga una cantidad mensual a personas de 65 años o más, ciegas o con una discapacidad, que tienen pocos ingresos y pocos recursos: por lo general $2,000 o menos para una persona y $3,000 para una pareja."
  }
 }

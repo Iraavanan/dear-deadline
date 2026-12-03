@@ -14,7 +14,7 @@
     home: "/es",
     here: here,
     /* Helpers that live on the main Spanish page: the English name of each, and its place there. */
-    elsewhere: {
+    elsewhere: { "notice-code": "numero-de-formulario", "earn-more": "si-gano-mas", "no-answer": "sin-respuesta", "other-programs": "otros-programas",
       "overpayment": "sobrepago", "decision-appeal": "negado", "disability-ended": "incapacidad", "benefit-hearing": "audiencia", "snap-overpayment": "snap",
       "va-debt": "deuda-va", "disability-review": "revision-incapacidad", "ra-overpayment": "desempleo-florida", "voucher-ending": "vale-vivienda",
       "estate-recovery": "sucesion-medicaid", "partb-late": "parte-b", "fairness-act": "ley-equidad", "late-appeal": "apelacion-tarde", "withholding": "descuento-alto",

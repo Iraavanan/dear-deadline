@@ -551,3 +551,40 @@ table.plain th[scope="row"] { font-weight: 600; border-bottom: 1px solid var(--l
 button.linkish { background: none; border: 0; padding: 0; font: inherit; color: var(--teal-dark); text-decoration: underline; cursor: pointer; margin-right: var(--s2); min-height: 0; }
 .help-community { margin: var(--s2) 0 var(--s3); }
 .no-community .community-link { display: none !important; }
+
+/* Visits and use page (/stats) */
+.visit-totals { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: var(--s2); margin: var(--s3) 0; }
+.visit-totals div { border: 1px solid var(--line); border-radius: 8px; padding: var(--s2) var(--s3); }
+.visit-totals dt { font-size: var(--small); color: var(--soft); }
+.visit-totals dd { margin: 0; font-size: 1.75rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.visit-figure { margin: var(--s3) 0 var(--s4); }
+.visit-chart { width: 100%; height: auto; display: block; }
+.visit-chart rect { fill: var(--teal); }
+.visit-chart text { font-size: 11px; fill: var(--soft); font-family: var(--font); }
+table.plain caption { text-align: left; font-weight: 700; padding: 0 0 var(--s1); }
+
+/* Read aloud (every page) */
+.readaloud { grid-column: 1 / -1; justify-self: start; min-height: 44px; margin-top: var(--s2); font: inherit; font-size: var(--small); font-weight: 700; color: var(--ink); background: var(--card); border: 2px solid var(--ink); border-bottom-width: 4px; border-radius: 5px; padding: 5px var(--s3); cursor: pointer; }
+@media (min-width: 600px) {
+  .mast { grid-template-columns: 1fr auto auto; }
+  .mast .readaloud { grid-row: 1; grid-column: 2; margin-top: 0; }
+  .mast .lang { grid-row: 1; grid-column: 3; }
+}
+.readaloud:hover, .readaloud[aria-pressed="true"] { background: var(--teal-tint); }
+.readaloud:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+
+/* "Did this help?" under a finished kit */
+.helped { margin-top: var(--s4); padding-top: var(--s3); border-top: 1px solid var(--line); }
+.helped h2 { margin-top: 0; }
+.helped-row { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.helped-thanks { font-weight: 700; color: var(--teal-dark); }
+@media print { .helped, .readaloud { display: none; } }
+
+/* Form-number lookup link on the home page, and the other-programs results */
+.code-find { font-size: var(--small); margin: var(--s2) 0 var(--s3); }
+.program { border-left: 4px solid var(--line); padding-left: var(--s3); margin: var(--s3) 0; }
+.program.fit-may { border-left-color: var(--teal); }
+.program.fit-check { border-left-color: var(--yellow); }
+.program h2 { margin-top: 0; }
+.help-chip { font-size: var(--small); }
+#stats-out table.plain th { overflow-wrap: normal; }

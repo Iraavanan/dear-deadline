@@ -1,0 +1,381 @@
+{
+ "table": "noticecodes",
+ "about": "Form and notice numbers printed on letters and the forms sent with them, and the helper that fits each one.",
+ "rows": [
+  {
+   "id": "SSA-632",
+   "plain": "Form SSA-632-BK is Social Security's Request for Waiver of Overpayment Recovery. It comes with an overpayment notice and is how you ask not to pay the money back.",
+   "helpers": [
+    "overpayment",
+    "withholding"
+   ],
+   "aliases": [
+    "SSA-632-BK"
+   ],
+   "source": "https://www.ssa.gov/forms/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-634",
+   "plain": "Form SSA-634 is Social Security's Request for Change in Overpayment Recovery Rate: how you ask for less to be taken from each payment.",
+   "helpers": [
+    "withholding",
+    "overpayment"
+   ],
+   "aliases": [],
+   "source": "https://www.ssa.gov/forms/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-561",
+   "plain": "Form SSA-561 is Social Security's Request for Reconsideration: the first step to appeal most decisions.",
+   "helpers": [
+    "decision-appeal",
+    "overpayment",
+    "disability-ended"
+   ],
+   "aliases": [
+    "SSA-561-U2"
+   ],
+   "source": "https://www.ssa.gov/forms/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-3441",
+   "plain": "Form SSA-3441-BK is the Disability Report for an appeal. It goes with a disability appeal.",
+   "helpers": [
+    "decision-appeal",
+    "disability-ended"
+   ],
+   "aliases": [
+    "SSA-3441-BK"
+   ],
+   "source": "https://www.ssa.gov/forms/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "HA-501",
+   "plain": "Form HA-501 is the Request for Hearing by an Administrative Law Judge: the appeal step after reconsideration.",
+   "helpers": [
+    "decision-appeal",
+    "disability-wait"
+   ],
+   "aliases": [
+    "HA-501-U5"
+   ],
+   "source": "https://www.ssa.gov/forms/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "HA-520",
+   "plain": "Form HA-520 is the Request for Review of Hearing Decision/Order, sent to the Appeals Council.",
+   "helpers": [
+    "decision-appeal"
+   ],
+   "aliases": [
+    "HA-520-U5"
+   ],
+   "source": "https://www.ssa.gov/forms/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-454",
+   "plain": "Form SSA-454-BK is the Continuing Disability Review Report: the long disability review form.",
+   "helpers": [
+    "disability-review"
+   ],
+   "aliases": [
+    "SSA-454-BK"
+   ],
+   "source": "https://www.ssa.gov/forms/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-455",
+   "plain": "Form SSA-455 is the Disability Update Report: the short disability review form.",
+   "helpers": [
+    "disability-review"
+   ],
+   "aliases": [],
+   "source": "https://www.ssa.gov/forms/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-44",
+   "plain": "Form SSA-44 asks Social Security to lower the income-related Medicare premium (IRMAA) after a life-changing event.",
+   "helpers": [
+    "medicare-irmaa"
+   ],
+   "aliases": [],
+   "source": "https://www.ssa.gov/forms/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-1696",
+   "plain": "Form SSA-1696 is the Claimant's Appointment of Representative: how you name someone to act for you.",
+   "helpers": [
+    "helper-permission"
+   ],
+   "aliases": [],
+   "source": "https://www.ssa.gov/forms/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-3288",
+   "plain": "Form SSA-3288 is the Consent for Release of Information: it lets Social Security share your information with someone you name.",
+   "helpers": [
+    "helper-permission"
+   ],
+   "aliases": [],
+   "source": "https://www.ssa.gov/forms/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-1724",
+   "plain": "Form SSA-1724-F4 is the Claim for Amounts Due in Case of a Deceased Beneficiary.",
+   "helpers": [
+    "after-death"
+   ],
+   "aliases": [
+    "SSA-1724-F4"
+   ],
+   "source": "https://www.ssa.gov/forms/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-7008",
+   "plain": "Form SSA-7008 is the Request for Correction of Earnings Record.",
+   "helpers": [
+    "earnings-record"
+   ],
+   "aliases": [],
+   "source": "https://www.ssa.gov/forms/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-7050",
+   "plain": "Form SSA-7050-F4 is the Request for Social Security Earnings Information.",
+   "helpers": [
+    "earnings-record"
+   ],
+   "aliases": [
+    "SSA-7050-F4"
+   ],
+   "source": "https://www.ssa.gov/forms/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-821",
+   "plain": "Form SSA-821-BK is the Work Activity Report, used when you work while getting disability benefits.",
+   "helpers": [
+    "work-check",
+    "work-restart"
+   ],
+   "aliases": [
+    "SSA-821-BK"
+   ],
+   "source": "https://www.ssa.gov/forms/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-8011",
+   "plain": "Form SSA-8011-F3 is the Statement of Household Expenses and Contributions, used to see whether help with shelter lowers SSI.",
+   "helpers": [
+    "ssi-help"
+   ],
+   "aliases": [
+    "SSA-8011-F3"
+   ],
+   "source": "https://www.ssa.gov/forms/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-1945",
+   "plain": "Form SSA-1945 is the Statement Concerning Your Employment in a Job Not Covered by Social Security.",
+   "helpers": [
+    "fairness-act"
+   ],
+   "aliases": [],
+   "source": "https://www.ssa.gov/forms/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-1020",
+   "plain": "Form SSA-1020 is the Application for Help with Medicare Prescription Drug Plan Costs (Extra Help).",
+   "helpers": [
+    "medicare-costs"
+   ],
+   "aliases": [
+    "SSA-1020-B-INST",
+    "SSA-1020-INST"
+   ],
+   "source": "https://www.ssa.gov/forms/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-L8155",
+   "plain": "SSA-L8155-U2 is an SSI Notice of Planned Action: SSI is going to be lowered, stopped or ended. It explains how to appeal and how to keep your payment the same while you appeal.",
+   "helpers": [
+    "amount-changed",
+    "ssi-help",
+    "report-change"
+   ],
+   "aliases": [
+    "SSA-L8155-U2"
+   ],
+   "source": "https://secure.ssa.gov/poms.nsf/lnx/0900803015",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-L8151",
+   "plain": "SSA-L8151-U2 is an SSI Notice of Change in Payment.",
+   "helpers": [
+    "amount-changed",
+    "ssi-help"
+   ],
+   "aliases": [
+    "SSA-L8151-U2"
+   ],
+   "source": "https://secure.ssa.gov/poms.nsf/lnx/0900803000",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-L8100",
+   "plain": "SSA-L8100-U2 is an SSI Notice of Revised Determination.",
+   "helpers": [
+    "amount-changed",
+    "overpayment"
+   ],
+   "aliases": [
+    "SSA-L8100-U2"
+   ],
+   "source": "https://secure.ssa.gov/poms.nsf/lnx/0900803000",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "SSA-L8455",
+   "plain": "SSA-L8455-U2, SSA-L8456-U2 and SSA-L8457-U2 are SSI Notices of Reconsideration: the decision on an SSI appeal. The next step, if you disagree, is a hearing.",
+   "helpers": [
+    "decision-appeal"
+   ],
+   "aliases": [
+    "SSA-L8455-U2",
+    "SSA-L8456",
+    "SSA-L8456-U2",
+    "SSA-L8457",
+    "SSA-L8457-U2"
+   ],
+   "source": "https://secure.ssa.gov/POMS.nsf/lnx/0900801010",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "CMS-10003",
+   "plain": "Form CMS-10003 is the Notice of Denial of Medical Coverage (or Payment), also called the Integrated Denial Notice. A Medicare health plan sends it when it refuses or stops care.",
+   "helpers": [
+    "plan-appeal"
+   ],
+   "aliases": [
+    "CMS-10003-NDMCP"
+   ],
+   "source": "https://www.cms.gov/Medicare/Medicare-General-Information/BNI/MADenialNotices",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "CMS-10146",
+   "plain": "Form CMS-10146 is the Notice of Denial of Medicare Part D Prescription Drug Coverage, sent by a drug plan.",
+   "helpers": [
+    "plan-appeal"
+   ],
+   "aliases": [],
+   "source": "https://www.cms.gov/medicare/appeals-grievances/prescription-drug/plan-sponsor-notices-documents",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "CMS-10123",
+   "plain": "Form CMS-10123 is the Notice of Medicare Non-Coverage: nursing facility, home health or similar care is ending. It explains a fast appeal.",
+   "helpers": [
+    "plan-appeal",
+    "medicare-letter"
+   ],
+   "aliases": [
+    "CMS-10123-NOMNC"
+   ],
+   "source": "https://www.cms.gov/medicare/appeals-and-grievances/mmcag/notices-and-forms",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "CMS-R-193",
+   "plain": "Form CMS-R-193 is An Important Message From Medicare About Your Rights, given in a hospital about discharge.",
+   "helpers": [
+    "medicare-letter"
+   ],
+   "aliases": [],
+   "source": "https://www.cms.gov/medicare/appeals-and-grievances/mmcag/notices-and-forms",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "CMS-40B",
+   "plain": "Form CMS-40B is the application for Medicare Part B when you already have Part A.",
+   "helpers": [
+    "partb-late"
+   ],
+   "aliases": [],
+   "source": "https://medicare.gov/basics/forms-publications-mailings/forms/enrollment",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "CMS-L564",
+   "plain": "Form CMS-L564 is the Request for Employment Information, filled in by an employer to show work coverage when you sign up for Part B late.",
+   "helpers": [
+    "partb-late"
+   ],
+   "aliases": [
+    "CMS-R-297"
+   ],
+   "source": "https://medicare.gov/basics/forms-publications-mailings/forms/enrollment",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "VA-5655",
+   "plain": "VA Form 5655 is the Financial Status Report, used to ask VA for a waiver, a compromise or a long repayment plan for a VA debt.",
+   "helpers": [
+    "va-debt"
+   ],
+   "aliases": [
+    "VA FORM 5655",
+    "5655"
+   ],
+   "source": "https://www.va.gov/resources/submitting-a-financial-status-report-va-form-5655/",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  }
+ ]
+}

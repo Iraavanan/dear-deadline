@@ -1,0 +1,123 @@
+{
+ "table": "cliff",
+ "about": "How a change in earnings may change SSI, SNAP, housing rent, SSDI and Medicaid: the rates, the limits and when each change happens.",
+ "rows": [
+  {
+   "id": "ssi_earned",
+   "plain": "SSI does not count the first $65 of earnings each month, plus any part of the $20 general exclusion not used by other income, and then counts only half of the rest. So each extra $1 earned lowers SSI by about 50 cents.",
+   "source": "https://www.ssa.gov/ssi/text-income-ussi.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-02",
+   "general": 20,
+   "earned": 65,
+   "share": 0.5
+  },
+  {
+   "id": "ssi_timing",
+   "plain": "SSI for a month is usually figured from your income two months earlier, so a change in pay shows up in SSI about two months later.",
+   "source": "https://secure.ssa.gov/poms.nsf/lnx/0502005001",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "ssi_1619b",
+   "plain": "If your earnings end your SSI cash payment, Medicaid can usually continue under section 1619(b) while your yearly earnings stay under your state's threshold and you still meet the other SSI rules. In Florida the 2026 threshold is $42,946 a year. Social Security can set a higher one for you if you have high medical costs.",
+   "source": "https://www.ssa.gov/disabilityresearch/wi/1619b.htm",
+   "effective_from": "2026-01-01",
+   "checked_on": "2026-12-02",
+   "threshold": 42946,
+   "state": "FL"
+  },
+  {
+   "id": "snap_earned",
+   "plain": "SNAP takes 20% off earnings before counting them, and the monthly amount is the maximum for your household size minus 30% of your net income. So each extra $1 earned can lower SNAP by about 24 cents.",
+   "source": "https://www.law.cornell.edu/cfr/text/7/273.10",
+   "effective_from": null,
+   "checked_on": "2026-12-02",
+   "earned_share": 0.8,
+   "benefit_rate": 0.3
+  },
+  {
+   "id": "snap_shelter",
+   "plain": "SNAP's shelter deduction is the part of your shelter costs above half of your income after other deductions. When your household gets that deduction and it is below its limit, each extra dollar of income also shrinks the deduction by 50 cents, so SNAP can drop by about 36 cents for each extra dollar earned instead of 24.",
+   "source": "https://www.law.cornell.edu/cfr/text/7/273.9",
+   "effective_from": null,
+   "checked_on": "2026-12-02",
+   "low": 0.24,
+   "high": 0.36
+  },
+  {
+   "id": "snap_max",
+   "plain": "Maximum SNAP from October 1, 2026 to September 30, 2027 (48 states and DC): 1 person $306, 2 $562, 3 $808, 4 $1,023, 5 $1,217, 6 $1,463, 7 $1,616, 8 $1,841, and $225 for each person after 8. The smallest payment for 1 or 2 people is $25.",
+   "source": "https://www.usda.gov/sites/default/files/guidance-documents/fna.snap-cola2027.pdf",
+   "effective_from": "2026-10-01",
+   "checked_on": "2026-12-02",
+   "max": {
+    "1": 306,
+    "2": 562,
+    "3": 808,
+    "4": 1023,
+    "5": 1217,
+    "6": 1463,
+    "7": 1616,
+    "8": 1841
+   },
+   "each": 225,
+   "minimum": 25
+  },
+  {
+   "id": "fpg",
+   "plain": "The 2026 federal poverty guideline is $15,960 a year for 1 person, plus $5,680 for each additional person (48 states and DC).",
+   "source": "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines",
+   "effective_from": "2026-01-01",
+   "checked_on": "2026-12-02",
+   "base": 15960,
+   "each": 5680
+  },
+  {
+   "id": "snap_fl_gross",
+   "plain": "In Florida, most households must have gross income at or below 200% of the federal poverty level to get SNAP.",
+   "source": "https://www.myflfamilies.com/services/public-assistance/supplemental-nutrition-assistance-program-snap/snap-eligibility/",
+   "effective_from": null,
+   "checked_on": "2026-12-02",
+   "percent": 200
+  },
+  {
+   "id": "snap_elderly",
+   "plain": "A household with someone 60 or older or disabled does not have to pass the gross income test; it must pass the net income test instead.",
+   "source": "https://www.law.cornell.edu/cfr/text/7/273.9",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "snap_fl_report",
+   "plain": "In Florida, SNAP households must report when their total monthly gross income goes over 130% of the federal poverty level for their household size.",
+   "source": "https://www.myflfamilies.com/services/public-assistance/supplemental-nutrition-assistance-program-snap/snap-eligibility/",
+   "effective_from": null,
+   "checked_on": "2026-12-02",
+   "percent": 130
+  },
+  {
+   "id": "rent_share",
+   "plain": "With a housing voucher or in public housing with income-based rent, rent is generally 30% of adjusted monthly income, so each extra $1 earned a month can raise rent by about 30 cents.",
+   "source": "https://www.law.cornell.edu/cfr/text/24/5.628",
+   "effective_from": null,
+   "checked_on": "2026-12-02",
+   "share": 0.3
+  },
+  {
+   "id": "rent_timing",
+   "plain": "A housing authority generally may not count a rise in earned income until your next yearly review, unless it lowered your rent in an interim review earlier in the same year.",
+   "source": "https://www.law.cornell.edu/cfr/text/24/982.516",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  },
+  {
+   "id": "rent_timing_ph",
+   "plain": "Public housing follows the same rule: an increase in earned income is generally not counted until the next yearly review.",
+   "source": "https://www.law.cornell.edu/cfr/text/24/960.257",
+   "effective_from": null,
+   "checked_on": "2026-12-02"
+  }
+ ]
+}
