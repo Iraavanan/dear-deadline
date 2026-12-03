@@ -9,7 +9,19 @@
       "plain": "If you ask for an appeal or a waiver within 30 days, Social Security says it will not collect until it decides.",
       "source": "https://www.ssa.gov/manage-benefits/resolve-overpayment",
       "effective_from": null,
-      "checked_on": "2026-11-22"
+      "checked_on": "2026-11-22",
+      "law": [
+        {
+          "cite": "20 CFR 404.502a(h)",
+          "url": "https://www.ecfr.gov/current/title-20/section-404.502a#p-404.502a(h)",
+          "program": "t2"
+        },
+        {
+          "cite": "20 CFR 404.506(c)",
+          "url": "https://www.ecfr.gov/current/title-20/section-404.506#p-404.506(c)",
+          "program": "t2"
+        }
+      ]
     },
     {
       "id": "appeal",
@@ -18,7 +30,19 @@
       "plain": "An appeal (request for reconsideration) is due within 60 days of the date you received the notice.",
       "source": "https://www.ssa.gov/pubs/EN-05-10098.pdf",
       "effective_from": null,
-      "checked_on": "2026-11-22"
+      "checked_on": "2026-11-22",
+      "law": [
+        {
+          "cite": "20 CFR 404.909(a)(1)",
+          "url": "https://www.ecfr.gov/current/title-20/section-404.909#p-404.909(a)(1)",
+          "program": "t2"
+        },
+        {
+          "cite": "20 CFR 416.1409(a)",
+          "url": "https://www.ecfr.gov/current/title-20/section-416.1409#p-416.1409(a)",
+          "program": "ssi"
+        }
+      ]
     },
     {
       "id": "mail_presumption",
@@ -27,14 +51,38 @@
       "plain": "Social Security assumes you received the notice 5 days after the date printed on it, unless you show otherwise.",
       "source": "https://www.ssa.gov/pubs/EN-05-10098.pdf",
       "effective_from": null,
-      "checked_on": "2026-11-22"
+      "checked_on": "2026-11-22",
+      "law": [
+        {
+          "cite": "20 CFR 404.901",
+          "url": "https://www.ecfr.gov/current/title-20/section-404.901",
+          "program": "t2"
+        },
+        {
+          "cite": "20 CFR 416.1401",
+          "url": "https://www.ecfr.gov/current/title-20/section-416.1401",
+          "program": "ssi"
+        }
+      ]
     },
     {
       "id": "weekend",
       "plain": "If the last day falls on a weekend or national holiday, the deadline moves to the next workday.",
       "source": "https://www.ssa.gov/pubs/EN-05-10058.pdf",
       "effective_from": null,
-      "checked_on": "2026-11-22"
+      "checked_on": "2026-11-22",
+      "law": [
+        {
+          "cite": "20 CFR 404.3(b)",
+          "url": "https://www.ecfr.gov/current/title-20/section-404.3#p-404.3(b)",
+          "program": "t2"
+        },
+        {
+          "cite": "20 CFR 416.120(d)",
+          "url": "https://www.ecfr.gov/current/title-20/section-416.120#p-416.120(d)",
+          "program": "ssi"
+        }
+      ]
     }
   ]
 }

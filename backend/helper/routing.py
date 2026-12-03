@@ -109,6 +109,7 @@ def evaluate(answers, notice_date, rules_dir=None):
                 "reason": reason,
                 "answers_used": [{"question": q, "answer": v} for q, v in used],
                 "source": row["source"],
+                "law": row.get("law", []),
             }
         )
 

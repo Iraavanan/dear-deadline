@@ -157,7 +157,7 @@ def create_app():
                 "about": table.get("about", ""),
                 "rows": [
                     {"id": r["id"], "plain": r.get("plain") or r.get("when") or "", "source": r["source"],
-                     "effective_from": r["effective_from"], "checked_on": r["checked_on"]}
+                     "effective_from": r["effective_from"], "checked_on": r["checked_on"], "law": r.get("law", [])}
                     for r in table["rows"]
                 ],
             })

@@ -14,7 +14,19 @@
       "source": "https://www.ssa.gov/pubs/EN-05-10098.pdf",
       "effective_from": null,
       "checked_on": "2026-11-22",
-      "links_verified": true
+      "links_verified": true,
+      "law": [
+        {
+          "cite": "20 CFR 404.909(a)(1)",
+          "url": "https://www.ecfr.gov/current/title-20/section-404.909#p-404.909(a)(1)",
+          "program": "t2"
+        },
+        {
+          "cite": "20 CFR 416.1409(a)",
+          "url": "https://www.ecfr.gov/current/title-20/section-416.1409#p-416.1409(a)",
+          "program": "ssi"
+        }
+      ]
     },
     {
       "id": "waiver",
@@ -29,7 +41,29 @@
       "source": "https://www.ssa.gov/forms/ssa-632-bk.pdf",
       "effective_from": null,
       "checked_on": "2026-11-22",
-      "links_verified": true
+      "links_verified": true,
+      "law": [
+        {
+          "cite": "Social Security Act, section 204(b) (42 U.S.C. 404(b))",
+          "url": "https://www.ssa.gov/OP_Home/ssact/title02/0204.htm",
+          "program": "t2"
+        },
+        {
+          "cite": "20 CFR 404.506",
+          "url": "https://www.ecfr.gov/current/title-20/section-404.506",
+          "program": "t2"
+        },
+        {
+          "cite": "Social Security Act, section 1631(b)(1)(B) (42 U.S.C. 1383(b)(1)(B))",
+          "url": "https://www.ssa.gov/OP_Home/ssact/title16b/1631.htm",
+          "program": "ssi"
+        },
+        {
+          "cite": "20 CFR 416.550",
+          "url": "https://www.ecfr.gov/current/title-20/section-416.550",
+          "program": "ssi"
+        }
+      ]
     },
     {
       "id": "lower_rate",
@@ -43,7 +77,19 @@
       "source": "https://www.ssa.gov/forms/ssa-634.pdf",
       "effective_from": null,
       "checked_on": "2026-11-22",
-      "links_verified": true
+      "links_verified": true,
+      "law": [
+        {
+          "cite": "20 CFR 404.502(c)(1)",
+          "url": "https://www.ecfr.gov/current/title-20/section-404.502#p-404.502(c)(1)",
+          "program": "t2"
+        },
+        {
+          "cite": "20 CFR 416.571",
+          "url": "https://www.ecfr.gov/current/title-20/section-416.571",
+          "program": "ssi"
+        }
+      ]
     }
   ]
 }
