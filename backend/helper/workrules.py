@@ -15,7 +15,7 @@ import datetime as dt
 from . import rules
 from .amount import _amount, _month, _say_month, money
 from .i18n import _, as_of as _asof, listed as _listed, long_date as _long, month_name as _month_name, note as _note, rows as _rows, tr as _tr
-from .validate import InputError, _parse_date, as_mapping
+from .validate import InputError, _parse_date, as_mapping, number
 
 PROGRAMS = ("snap", "medicaid")
 PACKS = ("CA", "NY", "PA", "OH", "MI")       # states that expanded Medicaid, with their own details added
@@ -28,7 +28,7 @@ def _hours(value, key, problems):
     if value in (None, ""):
         return 0.0
     try:
-        v = float(str(value).strip())
+        v = number(str(value).strip())
     except ValueError:
         problems[key] = _("Enter a number of hours, like 20.")
         return 0.0
@@ -235,7 +235,7 @@ def interview(raw, today=None, rules_dir=None):
         applied = _parse_date(body.get("applied"))
         if applied > today or applied < today - dt.timedelta(days=400):
             problems["applied"] = _("Check the date you applied.")
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         problems["applied"] = _("Enter the date you applied, as month, day and year.")
         applied = None
     state = body.get("state") or "other"

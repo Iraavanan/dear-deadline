@@ -46,7 +46,7 @@ def clean(raw, today):
                 problems["change_date"] = _("That date is more than a year away. Check the year.")
             elif out["change_date"].year < 2000:
                 problems["change_date"] = _("That date looks too old. Check the year.")
-        except (TypeError, ValueError):
+        except (TypeError, ValueError, OverflowError):
             problems["change_date"] = _("Enter the date as month, day and year, or leave it empty.")
     said = body.get("statements") or {}
     out["statements"] = {}

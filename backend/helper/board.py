@@ -279,7 +279,7 @@ class Board:
         if reply_to not in (None, ""):
             try:
                 reply_to = int(reply_to)
-            except (TypeError, ValueError):
+            except (TypeError, ValueError, OverflowError):
                 raise InputError({"body": "That conversation could not be found."})
             parent = self._find(reply_to)
             if not parent or parent["topic"] != topic or parent["reply_to"] or parent["reports"] >= HIDE_AT:
@@ -296,7 +296,7 @@ class Board:
     def report(self, post_id, who):
         try:
             post_id = int(post_id)
-        except (TypeError, ValueError):
+        except (TypeError, ValueError, OverflowError):
             raise InputError({"post": "That post could not be found."})
         if not self._find(post_id):
             raise InputError({"post": "That post could not be found."})

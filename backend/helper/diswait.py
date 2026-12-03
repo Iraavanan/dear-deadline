@@ -43,7 +43,7 @@ def clean(raw, today):
             filed = _parse_date(body.get("filed"))
             if filed > today or filed < today - dt.timedelta(days=10 * 365):
                 problems["filed"] = _("Check the date you filed or appealed.")
-        except (TypeError, ValueError):
+        except (TypeError, ValueError, OverflowError):
             problems["filed"] = _("Enter the date as month, day and year.")
     ssi = body.get("ssi")
     if ssi not in (True, False, None):

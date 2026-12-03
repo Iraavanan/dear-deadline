@@ -1,7 +1,16 @@
 """Checks what the person entered before anything is calculated."""
 
 import datetime as dt
+import math
 import re
+
+
+def number(text):
+    """float() for a typed number, refusing NaN and infinity, which float() would otherwise accept."""
+    x = float(text)
+    if not math.isfinite(x):
+        raise ValueError("not a finite number")
+    return x
 
 BENEFIT_TYPES = ("retirement", "disability", "survivor", "ssi", "unknown")
 ANSWERS = ("yes", "no", "unknown")
@@ -79,7 +88,7 @@ def clean_facts(raw, today):
             problems["notice_date"] = "The notice date is in the future. Check the date printed on the notice."
         elif facts["notice_date"].year < 2000:
             problems["notice_date"] = "The notice date looks too old. Check the year."
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         problems["notice_date"] = "Enter the date printed on the notice."
 
     amount = raw.get("overpaid_amount")
@@ -90,10 +99,10 @@ def clean_facts(raw, today):
         facts["overpaid_amount"] = None
     else:
         try:
-            facts["overpaid_amount"] = round(float(str(amount).replace(",", "").replace("$", "")), 2)
+            facts["overpaid_amount"] = round(number(str(amount).replace(",", "").replace("$", "")), 2)
             if facts["overpaid_amount"] <= 0:
                 problems["overpaid_amount"] = "The amount must be more than zero."
-        except (TypeError, ValueError):
+        except (TypeError, ValueError, OverflowError):
             problems["overpaid_amount"] = "Enter the amount as a number, like 4200."
 
     benefit = raw.get("benefit_type") or "unknown"
@@ -143,7 +152,7 @@ def arrival(raw_value, notice_date, today, problems, key="arrived_date"):
         return None
     try:
         day = _parse_date(raw_value)
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         problems[key] = "Enter the day it arrived as month, day and year, or leave it empty."
         return None
     if isinstance(notice_date, dt.date) and day < notice_date:

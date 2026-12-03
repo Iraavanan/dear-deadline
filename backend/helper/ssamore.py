@@ -138,7 +138,7 @@ def payday(raw, today=None, rules_dir=None):
             birth = int(body.get("birth_day"))
             if not 1 <= birth <= 31:
                 raise ValueError
-        except (TypeError, ValueError):
+        except (TypeError, ValueError, OverflowError):
             p["birth_day"] = _("Enter the birth day (1 to 31) of the worker whose record you are paid on.")
     month = body.get("month") or today.strftime("%Y-%m")
     try:
@@ -146,7 +146,7 @@ def payday(raw, today=None, rules_dir=None):
         first = dt.date(year, mon, 1)
         if abs((first - today.replace(day=1)).days) > 400:
             raise ValueError
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         p["month"] = _("Choose the month of the payment.")
     if p:
         raise InputError(p)
@@ -279,7 +279,7 @@ def irmaa(raw, today=None, rules_dir=None):
         year = int(body.get("year") or today.year)
         if year not in years:
             raise ValueError
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         p["year"] = _("Choose %s.") % _(" or ").join(str(y) for y in years)
         year = today.year
     t = _rows("irmaa", dt.date(year, 1, 1), rules_dir)

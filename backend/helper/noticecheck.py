@@ -48,7 +48,7 @@ def clean(raw, today, t):
             notice_date = _parse_date(body.get("notice_date"))
             if notice_date > today or notice_date < today - dt.timedelta(days=3650):
                 problems["notice_date"] = _("Check the date printed on the notice.")
-        except (TypeError, ValueError):
+        except (TypeError, ValueError, OverflowError):
             problems["notice_date"] = _("Enter the date as month, day and year.")
     if problems:
         raise InputError(problems)

@@ -20,7 +20,7 @@ from .fixes import _done, _money, _pick
 from .ssalife import _month_name, _yes
 from .ssamore import _fmt
 from .i18n import _, rows as _rows
-from .validate import InputError, as_mapping
+from .validate import InputError, as_mapping, number
 
 START_FROM, START_TO = (2026, 1), (2026, 11)             # the months the 1,231 test workers started benefits
 MIN_YEARS = 10                                           # fewer years of earnings usually means too few work credits
@@ -51,8 +51,8 @@ def _earnings(body, p, last_year):
                 return {}
     for y, v in pairs:
         try:
-            year, amount = int(str(y).strip()), float(str(v).replace(",", "").replace("$", "").strip())
-        except (TypeError, ValueError):
+            year, amount = int(str(y).strip()), number(str(v).replace(",", "").replace("$", "").strip())
+        except (TypeError, ValueError, OverflowError):
             p["earnings"] = _("Each line needs a year and an amount, such as: 1998 31,250.")
             return {}
         if not 1951 <= year <= last_year or amount < 0 or amount > 10_000_000:
@@ -92,7 +92,7 @@ def run(raw, today=None, rules_dir=None):
     try:
         sy, sm = (int(x) for x in str(body.get("start")).split("-")[:2])
         dt.date(sy, sm, 1)
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         sy = sm = None
         p["start"] = _("Choose the month your retirement benefit started.")
     own = _pick(body, "kind", ("own", "other"), p, _("Choose the kind of benefit."))

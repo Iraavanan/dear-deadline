@@ -54,7 +54,7 @@ def clean(raw_facts, raw_answers, raw_statements, today):
             problems["notice_date"] = "The letter's date is in the future. Check the date printed on it."
         elif facts["notice_date"].year < 2000:
             problems["notice_date"] = "The letter's date looks too old. Check the year."
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         problems["notice_date"] = "Enter the date printed on the letter."
     facts["arrived_date"] = arrival(facts_in.get("arrived_date"), facts.get("notice_date"), today, problems)
     for field, allowed in (("stage", _keys(STAGES)), ("about", _keys(ABOUT))):

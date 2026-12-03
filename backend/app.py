@@ -532,7 +532,7 @@ def create_app():
         today, letter = dt.date.today(), body.get("letter")
         try:
             day = validate._parse_date(body.get("notice_date"))
-        except (TypeError, ValueError):
+        except (TypeError, ValueError, OverflowError):
             return jsonify({"error": "Some details need fixing.", "problems": {"notice_date": "Enter the date printed on the letter."}}), 422
         if day > today or day.year < 2000:
             return jsonify({"error": "Some details need fixing.", "problems": {"notice_date": "Check the date printed on the letter."}}), 422

@@ -34,7 +34,7 @@ def _date(body, key, problems, today, past_ok=True, future_ok=True):
         return None
     try:
         d = _parse_date(v)
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         problems[key] = _("Enter the date as month, day and year, or leave it empty.")
         return None
     if d.year < 2000 or d > today + dt.timedelta(days=400) or (not past_ok and d < today - dt.timedelta(days=400)):

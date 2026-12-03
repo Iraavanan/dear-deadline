@@ -4,7 +4,7 @@ It reports what is left after basic expenses. It never suggests how much to
 offer Social Security; that choice stays with the person.
 """
 
-from .validate import InputError, as_mapping
+from .validate import InputError, as_mapping, number
 
 EXPENSES = (
     ("housing", "Rent or mortgage"),
@@ -33,7 +33,7 @@ def clean(raw):
             out[f] = 0.0
             continue
         try:
-            amount = round(float(str(value).replace(",", "").replace("$", "")), 2)
+            amount = round(number(str(value).replace(",", "").replace("$", "")), 2)
         except ValueError:
             problems["budget_" + f] = "Enter a number, like 850."
             continue

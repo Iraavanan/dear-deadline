@@ -42,7 +42,7 @@ def run(raw, today=None, rules_dir=None):
             continue
         try:
             dates[key] = _parse_date(v)
-        except (TypeError, ValueError):
+        except (TypeError, ValueError, OverflowError):
             problems[key] = _("Enter the date as month, day and year, or leave it empty.")
     if dates["notice_date"] and dates["shutoff_date"] and dates["shutoff_date"] < dates["notice_date"]:
         problems["shutoff_date"] = _("This is before the notice date. Check both dates.")

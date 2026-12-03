@@ -15,7 +15,7 @@ import re
 
 from . import rules
 from .i18n import _, as_of as _asof, month_name as _month_name, note as _note, rows as _rows
-from .validate import InputError, _parse_date, as_mapping
+from .validate import InputError, _parse_date, as_mapping, number
 
 MAX_ROWS = 36
 LETTERS = ("a", "b")
@@ -77,7 +77,7 @@ def _amount(value, key, problems):
         problems[key] = _("Enter an amount, like 1500.")
         return None
     try:
-        v = round(float(str(value).replace(",", "").replace("$", "").strip()), 2)
+        v = round(number(str(value).replace(",", "").replace("$", "").strip()), 2)
     except ValueError:
         problems[key] = _("Enter an amount, like 1500.")
         return None
@@ -102,7 +102,7 @@ def clean(raw, today):
                 clean_letter["date"] = _parse_date(letter.get("date"))
                 if clean_letter["date"] > today or clean_letter["date"].year < 2000:
                     problems[tag + "_date"] = _("Check the date printed on the letter.")
-            except (TypeError, ValueError):
+            except (TypeError, ValueError, OverflowError):
                 problems[tag + "_date"] = _("Enter the date as month, day and year, or leave it empty.")
         clean_letter["stated"] = _amount(letter.get("stated_total"), tag + "_total", problems)
         clean_letter["repaid"] = _amount(letter.get("repaid"), tag + "_repaid", problems)

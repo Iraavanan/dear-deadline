@@ -43,7 +43,7 @@ def clean(raw, today):
             continue
         try:
             d = _parse_date(v)
-        except (TypeError, ValueError):
+        except (TypeError, ValueError, OverflowError):
             problems[key] = _("Enter the date as month, day and year, or leave it empty.")
             continue
         if d > today or d.year < 2000:

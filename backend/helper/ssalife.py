@@ -34,7 +34,7 @@ def _month(v, field, p, today, back=120, ahead=2, message="Choose the month."):
         if d < _add_months(first, -back) or d > _add_months(first, ahead):
             p[field] = _("Check the month.")
         return d
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         p[field] = message
         return None
 
@@ -159,7 +159,7 @@ def ssihelp(raw, today=None, rules_dir=None):
             people = int(body.get("people"))
             if not 2 <= people <= 30:
                 raise ValueError
-        except (TypeError, ValueError):
+        except (TypeError, ValueError, OverflowError):
             p["people"] = _("Enter how many people live there, counting you (2 or more).")
         if total is None:
             p["shelter_total"] = _("Enter the household's monthly rent or mortgage and utilities.")

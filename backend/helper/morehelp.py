@@ -360,7 +360,7 @@ def partb(raw, today=None, rules_dir=None):
         years = int(str(body.get("years")).strip())
         if not 0 <= years <= 40:
             raise ValueError
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         years = None
         p["years"] = _("Enter the number of full years, from 0 to 40.")
     why = _pick(body, "why", SEPS, p, _("Choose the answer that fits best."))

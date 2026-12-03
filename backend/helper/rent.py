@@ -35,7 +35,7 @@ def clean(raw):
         f["dependents"] = int(dep) if dep not in (None, "") else 0
         if not 0 <= f["dependents"] <= 20:
             raise ValueError
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         problems["dependents"] = _("Enter how many dependents, like 2.")
         f["dependents"] = 0
     f["elderly_disabled"] = body.get("elderly_disabled") is True

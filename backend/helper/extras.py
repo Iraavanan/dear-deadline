@@ -28,7 +28,7 @@ def _whole(v, field, problems, low, high, message):
         if n < low or n > high:
             raise ValueError
         return n
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         problems[field] = message
         return None
 
@@ -86,7 +86,8 @@ def codelookup(raw, today=None, rules_dir=None):
             found = index[k]
             break
     if found is None:
-        out = {"found": False, "code": code.strip()[:60], "headline": _("This number is not in the list yet"),
+        shown = re.sub(r"[^A-Za-z0-9 ()./-]+", "", code).strip()[:60]      # the number as typed, without stray symbols
+        out = {"found": False, "code": shown, "headline": _("This number is not in the list yet"),
                "helpers": [], "known": sorted(r["id"] for r in t.values())}
         return _done(out, [], rules_dir, _("This is an estimate from the rules shown, not a decision. The agency decides."))
     out = {"found": True, "code": found["id"], "headline": found["id"], "what": found["plain"], "helpers": list(found["helpers"])}
@@ -185,7 +186,9 @@ def cliff(raw, today=None, rules_dir=None):
             before_c = _ssi_countable(now, other + (ssdi or 0.0), r_ssi)
             after_c = _ssi_countable(after, other + sd, r_ssi)
             if ssi_now > 0:
-                ssi_after = max(0.0, min(max(ssi_now, fbr["single"]), ssi_now - (after_c - before_c)))
+                # SSI never pays more than the federal amount: a couple's when the payment now is more than one person's.
+                cap = fbr["couple"] if ssi_now > fbr["single"] else fbr["single"]
+                ssi_after = max(0.0, min(cap, ssi_now - (after_c - before_c)))
             else:                                         # no SSI cash now: worked out from the federal amount
                 ssi_after = max(0.0, fbr["single"] - after_c)
         ssi_delta = (ssi_after - ssi_now) if ssi_after is not None else 0.0

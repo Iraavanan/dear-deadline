@@ -113,7 +113,7 @@ def run(raw, today=None, rules_dir=None):
         raise InputError({"date": _("This letter has no date to work out. Follow the date printed on it.")})
     try:
         day = _parse_date(given)
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         raise InputError({"date": _("Enter the date as month, day and year.")})
     if row["date"]["future"]:
         ahead = row["date"].get("max_ahead", 120)

@@ -41,7 +41,7 @@ def clean(raw, today):
             continue
         try:
             f[key] = _parse_date(v)
-        except (TypeError, ValueError):
+        except (TypeError, ValueError, OverflowError):
             problems[key] = "Enter the date as month, day and year."
             continue
     if f["notice_date"] and (f["notice_date"] > today or f["notice_date"] < today - dt.timedelta(days=730)):

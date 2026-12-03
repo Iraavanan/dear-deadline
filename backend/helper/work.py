@@ -21,7 +21,7 @@ import re
 
 from . import rules
 from .i18n import _, as_of as _asof, month_name as _month_name, note as _note, rows as _rows
-from .validate import InputError, as_mapping
+from .validate import InputError, as_mapping, number as _finite
 
 TRACKS = ("retirement", "disability", "ssi")
 YEARS = (2025, 2026)
@@ -42,7 +42,7 @@ def _amount(value, field, problems, required=True, top=10000000):
             problems[field] = _("Enter an amount, like 2400.")
         return None
     try:
-        number = round(float(str(value).replace(",", "").replace("$", "")), 2)
+        number = round(_finite(str(value).replace(",", "").replace("$", "")), 2)
     except ValueError:
         problems[field] = _("Enter an amount, like 2400.")
         return None
@@ -71,7 +71,7 @@ def _retirement(raw, rules_dir):
     problems = {}
     try:
         year = int(raw.get("year") or YEARS[-1])
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         year = None
     if year not in YEARS:
         problems["year"] = _("This check covers %s.") % _(" and ").join(str(y) for y in YEARS)
@@ -156,7 +156,7 @@ def _disability(raw, rules_dir):
             prior = int(prior)
             if not 0 <= prior <= 9:
                 raise ValueError
-        except (TypeError, ValueError):
+        except (TypeError, ValueError, OverflowError):
             problems["prior_trial_months"] = _("Enter a number from 0 to 9, or leave it as not sure.")
             prior = "unknown"
 

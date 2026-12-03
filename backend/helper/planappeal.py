@@ -36,7 +36,7 @@ def clean(raw, today):
         notice = _parse_date(body.get("notice_date"))
         if notice > today or notice < today - dt.timedelta(days=3 * 365):
             problems["notice_date"] = _("Check the date printed on the plan's notice.")
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         problems["notice_date"] = _("Enter the date printed on the plan's notice.")
     urgent = body.get("urgent")
     if urgent not in (True, False, None):

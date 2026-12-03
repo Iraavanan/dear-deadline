@@ -46,7 +46,7 @@ def regla(tabla, rid, today, rules_dir=None, campo="plain"):
 def _fecha_carta(body, campo, p, today, falta="Escriba la fecha impresa en la carta.", atras=None):
     try:
         d = _parse_date(body.get(campo))
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         p[campo] = falta
         return None
     if d > today:

@@ -10,7 +10,7 @@ import datetime as dt
 
 from . import rules
 from .i18n import _, as_of as _asof, english_date as _eng, listed as _listed, long_date as _long, note as _note, rows as _rows, tr as _tr
-from .validate import InputError, as_mapping
+from .validate import InputError, as_mapping, number
 
 HOUSEHOLDS = ("single", "couple")
 SET_ASIDE = ("tax_refund", "retro", "burial")
@@ -40,7 +40,7 @@ def _name(ym):
 def _money(v):
     if isinstance(v, bool) or not isinstance(v, (int, float, str)):
         raise ValueError
-    x = float(str(v).replace(",", "").replace("$", "").strip())
+    x = number(str(v).replace(",", "").replace("$", "").strip())
     if x < 0 or x > 10_000_000:
         raise ValueError
     return round(x, 2)
@@ -74,7 +74,11 @@ def clean(raw, today):
         except (ValueError, TypeError):
             problems["months.%d.on_the_1st" % i] = _("Enter what you had on the 1st, in dollars.")
     items = []
-    for i, it in enumerate(body.get("set_aside") or []):
+    set_aside = body.get("set_aside") or []
+    if not isinstance(set_aside, list):
+        problems["set_aside"] = _("Enter each amount set aside on its own line.")
+        set_aside = []
+    for i, it in enumerate(set_aside):
         if not isinstance(it, dict) or it.get("kind") not in SET_ASIDE:
             problems["set_aside.%d.kind" % i] = _("Choose what kind of money this is.")
             continue

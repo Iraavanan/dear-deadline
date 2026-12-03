@@ -16,7 +16,7 @@ import math
 
 from . import rules
 from .i18n import _, english_date as _eng, finish as _done, long_date as _long, rows as _rows, weekday as _weekday
-from .validate import InputError, _parse_date, as_mapping
+from .validate import InputError, _parse_date, as_mapping, number
 
 MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
 DAYS = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
@@ -31,11 +31,11 @@ def _money(v, field, problems, required=True, top=10_000_000):
     try:
         if isinstance(v, bool):
             raise ValueError
-        x = float(str(v).replace(",", "").replace("$", "").strip())
+        x = number(str(v).replace(",", "").replace("$", "").strip())
         if x < 0 or x > top:
             raise ValueError
         return round(x, 2)
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         problems[field] = _("Enter an amount in dollars.")
         return None
 
@@ -48,7 +48,7 @@ def _date(v, field, problems, today, back_days, required=True, message="Enter th
         if d > today or d < today - dt.timedelta(days=back_days):
             problems[field] = _("Check the date.")
         return d
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         problems[field] = message
         return None
 
@@ -344,7 +344,7 @@ def procedural(raw, today=None, rules_dir=None):
                   message=_("Enter the date coverage or benefits ended."))
     state = body.get("state") or "other"
     states = _rows("medicaid_states", today, rules_dir)
-    if state != "FL" and state != "other" and state not in states:
+    if not isinstance(state, str) or (state != "FL" and state != "other" and state not in states):
         p["state"] = _("Choose your state.")
     if p:
         raise InputError(p)
