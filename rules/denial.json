@@ -9,7 +9,19 @@
       "plain": "You generally have 60 days from the date you received the letter to ask for an appeal.",
       "source": "https://www.ssa.gov/pubs/EN-05-10058.pdf",
       "effective_from": null,
-      "checked_on": "2026-11-22"
+      "checked_on": "2026-11-22",
+      "law": [
+        {
+          "cite": "20 CFR 404.909(a)(1)",
+          "url": "https://www.ecfr.gov/current/title-20/section-404.909#p-404.909(a)(1)",
+          "program": "t2"
+        },
+        {
+          "cite": "20 CFR 416.1409(a)",
+          "url": "https://www.ecfr.gov/current/title-20/section-416.1409#p-416.1409(a)",
+          "program": "ssi"
+        }
+      ]
     },
     {
       "id": "mail_presumption",
@@ -18,21 +30,57 @@
       "plain": "Social Security assumes you received the letter 5 days after the date on it, unless you show otherwise.",
       "source": "https://www.ssa.gov/pubs/EN-05-10058.pdf",
       "effective_from": null,
-      "checked_on": "2026-11-22"
+      "checked_on": "2026-11-22",
+      "law": [
+        {
+          "cite": "20 CFR 404.901",
+          "url": "https://www.ecfr.gov/current/title-20/section-404.901",
+          "program": "t2"
+        },
+        {
+          "cite": "20 CFR 416.1401",
+          "url": "https://www.ecfr.gov/current/title-20/section-416.1401",
+          "program": "ssi"
+        }
+      ]
     },
     {
       "id": "weekend",
       "plain": "If the last day falls on a weekend or national holiday, the deadline moves to the next workday.",
       "source": "https://www.ssa.gov/pubs/EN-05-10058.pdf",
       "effective_from": null,
-      "checked_on": "2026-11-22"
+      "checked_on": "2026-11-22",
+      "law": [
+        {
+          "cite": "20 CFR 404.3(b)",
+          "url": "https://www.ecfr.gov/current/title-20/section-404.3#p-404.3(b)",
+          "program": "t2"
+        },
+        {
+          "cite": "20 CFR 416.120(d)",
+          "url": "https://www.ecfr.gov/current/title-20/section-416.120#p-416.120(d)",
+          "program": "ssi"
+        }
+      ]
     },
     {
       "id": "late",
       "plain": "If you do not appeal within 60 days you may lose the right to appeal. If you had a good reason for the delay, Social Security may give you more time, but you must ask in writing and give the reason.",
       "source": "https://www.ssa.gov/pubs/EN-05-10058.pdf",
       "effective_from": null,
-      "checked_on": "2026-11-22"
+      "checked_on": "2026-11-22",
+      "law": [
+        {
+          "cite": "20 CFR 404.911",
+          "url": "https://www.ecfr.gov/current/title-20/section-404.911",
+          "program": "t2"
+        },
+        {
+          "cite": "20 CFR 416.1411",
+          "url": "https://www.ecfr.gov/current/title-20/section-416.1411",
+          "program": "ssi"
+        }
+      ]
     },
     {
       "id": "level_reconsideration",
@@ -43,7 +91,19 @@
       "plain": "Reconsideration is a fresh look by someone who took no part in the first decision. It reviews the evidence from the first decision plus anything new.",
       "source": "https://www.ssa.gov/pubs/EN-05-10058.pdf",
       "effective_from": null,
-      "checked_on": "2026-11-22"
+      "checked_on": "2026-11-22",
+      "law": [
+        {
+          "cite": "20 CFR 404.909(a)(1)",
+          "url": "https://www.ecfr.gov/current/title-20/section-404.909#p-404.909(a)(1)",
+          "program": "t2"
+        },
+        {
+          "cite": "20 CFR 416.1409(a)",
+          "url": "https://www.ecfr.gov/current/title-20/section-416.1409#p-416.1409(a)",
+          "program": "ssi"
+        }
+      ]
     },
     {
       "id": "level_hearing",
@@ -54,7 +114,19 @@
       "plain": "A hearing is held by an administrative law judge who took no part in the earlier decisions. The hearing office tells you when it is scheduled.",
       "source": "https://www.ssa.gov/pubs/EN-05-10058.pdf",
       "effective_from": null,
-      "checked_on": "2026-11-22"
+      "checked_on": "2026-11-22",
+      "law": [
+        {
+          "cite": "20 CFR 404.933(b)(1)",
+          "url": "https://www.ecfr.gov/current/title-20/section-404.933#p-404.933(b)(1)",
+          "program": "t2"
+        },
+        {
+          "cite": "20 CFR 416.1433(b)",
+          "url": "https://www.ecfr.gov/current/title-20/section-416.1433#p-416.1433(b)",
+          "program": "ssi"
+        }
+      ]
     },
     {
       "id": "level_appeals_council",
@@ -65,7 +137,19 @@
       "plain": "The Appeals Council can deny, dismiss or grant review. If it grants review it issues a new decision or sends the case back to a judge.",
       "source": "https://www.ssa.gov/pubs/EN-05-10058.pdf",
       "effective_from": null,
-      "checked_on": "2026-11-22"
+      "checked_on": "2026-11-22",
+      "law": [
+        {
+          "cite": "20 CFR 404.968(a)(1)",
+          "url": "https://www.ecfr.gov/current/title-20/section-404.968#p-404.968(a)(1)",
+          "program": "t2"
+        },
+        {
+          "cite": "20 CFR 416.1468(a)",
+          "url": "https://www.ecfr.gov/current/title-20/section-416.1468#p-416.1468(a)",
+          "program": "ssi"
+        }
+      ]
     },
     {
       "id": "level_federal_court",
@@ -76,7 +160,19 @@
       "plain": "After an Appeals Council decision or denial of review, the next step is a civil action in a federal district court.",
       "source": "https://www.ssa.gov/pubs/EN-05-10058.pdf",
       "effective_from": null,
-      "checked_on": "2026-11-22"
+      "checked_on": "2026-11-22",
+      "law": [
+        {
+          "cite": "20 CFR 404.981",
+          "url": "https://www.ecfr.gov/current/title-20/section-404.981",
+          "program": "t2"
+        },
+        {
+          "cite": "20 CFR 416.1481",
+          "url": "https://www.ecfr.gov/current/title-20/section-416.1481",
+          "program": "ssi"
+        }
+      ]
     },
     {
       "id": "medical_extra",
@@ -90,7 +186,29 @@
       "plain": "You may have a representative, such as a lawyer or another qualified person. You appoint one in writing with Form SSA-1696, and a representative cannot charge a fee without Social Security's written approval.",
       "source": "https://www.ssa.gov/pubs/EN-05-10058.pdf",
       "effective_from": null,
-      "checked_on": "2026-11-22"
+      "checked_on": "2026-11-22",
+      "law": [
+        {
+          "cite": "20 CFR 404.1705",
+          "url": "https://www.ecfr.gov/current/title-20/section-404.1705",
+          "program": "t2"
+        },
+        {
+          "cite": "20 CFR 404.1720",
+          "url": "https://www.ecfr.gov/current/title-20/section-404.1720",
+          "program": "t2"
+        },
+        {
+          "cite": "20 CFR 416.1505",
+          "url": "https://www.ecfr.gov/current/title-20/section-416.1505",
+          "program": "ssi"
+        },
+        {
+          "cite": "20 CFR 416.1520",
+          "url": "https://www.ecfr.gov/current/title-20/section-416.1520",
+          "program": "ssi"
+        }
+      ]
     },
     {
       "id": "paper",

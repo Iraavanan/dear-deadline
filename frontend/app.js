@@ -1165,7 +1165,7 @@
 
   window.UI = {
     trying: trying, sentButton: sentButton, timelineButton: timelineButton, saveProgress: saveProgress, takeResume: takeResume, choice: choice, picked: picked, ticks: ticks, ticked: ticked, draftBox: draftBox, sources: sources, firstProblem: firstProblem, money: money,
-    h: h, fill: fill, show: show, api: api, niceDate: niceDate, daysText: daysText, link: link, go: go, quiet: quiet, row: row,
+    h: h, fill: fill, show: show, api: api, niceDate: niceDate, daysText: daysText, link: link, lawLinks: lawLinks, lawText: lawText, go: go, quiet: quiet, row: row,
     progress: progress, failed: failed, download: download, timeline: timeline, field: field, way: way, count: count, isLate: isLate, otherLetter: otherLetter, setDatebar: setDatebar,
     home: home, meta: function () { return state.meta; }
   };
