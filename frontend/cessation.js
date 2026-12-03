@@ -159,7 +159,7 @@
         h("div", {},
           h("p", { class: "when" }, h("span", { class: strong && i.status !== "passed" ? "hl" : null, text: U.niceDate(i.date) })),
           h("p", { class: "left " + i.status, text: U.daysText(i) })),
-        h("div", {}, h("h3", { text: i.label }), h("p", { class: "small" }, i.rule + " " + i.note + " ", U.link(i.source, "Source"))));
+        h("div", {}, h("h3", { text: i.label }), h("p", { class: "small" }, i.rule + " " + i.note + " ", U.link(i.source, "Source"), U.lawLinks(i.law))));
     }));
   }
 
@@ -275,7 +275,7 @@
 
   function kitText(k) {
     var out = [k.title.toUpperCase(), "", k.summary, "", "YOUR DATES"];
-    k.dates.forEach(function (d) { out.push("- " + d.label + ": " + U.niceDate(d.date) + " (" + U.daysText(d) + ")"); });
+    k.dates.forEach(function (d) { out.push("- " + d.label + ": " + U.niceDate(d.date) + " (" + U.daysText(d) + ")" + (d.law && d.law.length ? ". The law: " + U.lawText(d.law) : "")); });
     k.advice.forEach(function (a) { out.push(a); });
     out.push("", "FORM " + k.election.form + ": " + k.election.title, k.election.url);
     if (k.election.chosen) out.push("Your choice: " + k.election.chosen, "Where on the form: " + k.election.where_on_form);

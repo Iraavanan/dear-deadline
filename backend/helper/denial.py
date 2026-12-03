@@ -10,7 +10,7 @@ import datetime as dt
 
 from . import rules
 from .deadlines import _moved, late_arrival
-from .cessation import _item, _long            # same date item shape and date wording as module 2
+from .cessation import _item, _long, later_appeal_law   # same date item shape and date wording as module 2
 from .validate import InputError, _parse_date, as_mapping, arrival
 
 STAGES = (
@@ -87,6 +87,7 @@ def _dates(notice_date, today, table, arrived=None):
     extra, extra_advice = late_arrival(notice_date, arrived, today, table["mail_presumption"], table["appeal"]["days"])
     if extra:
         items.append(extra)
+    later_appeal_law(table, items, moved_note)
     status = {i["id"]: i["status"] for i in items}
     if status["appeal_latest"] == "passed":
         advice = ["The appeal dates have passed. " + table["late"]["plain"]]
@@ -103,7 +104,7 @@ def _dates(notice_date, today, table, arrived=None):
 
 def _level(row):
     return {"id": row["id"].replace("level_", ""), "order": row["order"], "name": row["name"], "form": row["form"], "online": row["online"],
-            "about": row["plain"], "source": row["source"]}
+            "about": row["plain"], "source": row["source"], "law": row.get("law", [])}
 
 
 def run(raw_facts, raw_answers=None, raw_statements=None, today=None, rules_dir=None):
@@ -162,7 +163,7 @@ def run(raw_facts, raw_answers=None, raw_statements=None, today=None, rules_dir=
         kit={
             "title": "Your appeal kit",
             "summary": None,
-            "dates": [{"label": i["label"], "date": i["date"], "days_left": i["days_left"], "status": i["status"]} for i in dates["items"]],
+            "dates": [{"label": i["label"], "date": i["date"], "days_left": i["days_left"], "status": i["status"], "law": i.get("law", [])} for i in dates["items"]],
             "advice": dates["advice"],
             "next": nxt,
             "levels": levels if nxt is None else [],

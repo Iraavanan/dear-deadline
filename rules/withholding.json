@@ -36,7 +36,19 @@
    "plain": "For SSI, Social Security withholds 10% of the monthly payment by default. The 2025 change to 50% did not apply to SSI.",
    "source": "https://secure.ssa.gov/apps10/reference.nsf/links/08282025031929PM",
    "effective_from": null,
-   "checked_on": "2026-11-22"
+   "checked_on": "2026-11-22",
+   "law": [
+    {
+     "cite": "Social Security Act, section 1631(b)(1)(B) (42 U.S.C. 1383(b)(1)(B))",
+     "url": "https://www.ssa.gov/OP_Home/ssact/title16b/1631.htm",
+     "program": "ssi"
+    },
+    {
+     "cite": "20 CFR 416.571",
+     "url": "https://www.ecfr.gov/current/title-20/section-416.571",
+     "program": "ssi"
+    }
+   ]
   }
  ]
 }

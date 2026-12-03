@@ -237,6 +237,15 @@
   }
   function money(n) { return "$" + Number(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
   function link(url, text) { return h("a", { href: url, target: "_blank", rel: "noopener noreferrer", text: text || url }); }
+  // The statute or regulation behind a rule, so a person can name it when they write to the agency.
+  function lawLinks(list, lead) {
+    if (!list || !list.length) return null;
+    var out = [lead || " The law: "];
+    list.forEach(function (c, n) { if (n) out.push("; "); out.push(link(c.url, c.cite)); });
+    out.push(".");
+    return h("span", { class: "law" }, out);
+  }
+  function lawText(list) { return (list || []).map(function (c) { return c.cite + " (" + c.url + ")"; }).join("; "); }
   function go(text, fn, type) { return h("button", { class: "go", type: type || "button", text: text, on: fn ? { click: fn } : {} }); }
   function quiet(text, fn) { return h("button", { class: "quiet", type: "button", text: text, on: { click: fn } }); }
   function row() { return h("div", { class: "row" }, Array.prototype.slice.call(arguments)); }
@@ -909,7 +918,7 @@
             h("p", { class: "left " + i.status, text: daysText(i) })),
           h("div", {},
             h("h3", { text: i.label }),
-            h("p", { class: "small" }, i.rule + " " + i.note + " ", link(i.source, "Source"))));
+            h("p", { class: "small" }, i.rule + " " + i.note + " ", link(i.source, "Source"), lawLinks(i.law))));
       })),
       d.advice.map(function (a) { return h("p", { text: a }); }),
       row(quiet("Add these dates to my calendar", calendarFile)),
@@ -917,7 +926,7 @@
       w.stated_on_notice ? h("p", { text: "Your notice says: " + w.stated_on_notice + "." }) : null,
       h("p", {}, h("b", { text: w.action || "Follow the amount on your notice." })),
       w.sources_disagree ? h("p", { class: "small", text: "Why we do not quote a rate: Social Security's own pages give different defaults." }) : null,
-      h("ul", { class: "small" }, w.notes.map(function (n) { return h("li", {}, n.text + " ", link(n.source, "Source")); })),
+      h("ul", { class: "small" }, w.notes.map(function (n) { return h("li", {}, n.text + " ", link(n.source, "Source"), lawLinks(n.law)); })),
       row(go("Answer a few questions", function () { state.q = 0; question(); }), quiet("Change notice details", function () { factsForm(); })));
   }
 
@@ -1015,7 +1024,7 @@
           h("p", { class: "flag " + o.status, text: FLAG[o.status] }),
           h("h3", {}, o.name, h("span", { class: "form", text: "Form " + o.form })),
           h("p", { text: o.reason }),
-          h("p", { class: "small" }, "Use it when: " + o.when + " Time limit: " + o.time_limit + " ", link(o.source, "Source")));
+          h("p", { class: "small" }, "Use it when: " + o.when + " Time limit: " + o.time_limit + " ", link(o.source, "Source"), lawLinks(o.law)));
       }),
       h("p", { class: "small", text: state.result.math_check.text }),
       row(go("Get my kit", kit), quiet("Change my answers", function () { state.q = 0; question(); })));
@@ -1031,6 +1040,7 @@
       out.push("", r.name.toUpperCase() + " (Form " + r.form + ", " + r.official_name + ")", r.why, "Official form: " + r.form_url);
       if (r.online_url) out.push("Online: " + r.online_url);
       out.push("Time limit: " + r.time_limit);
+      if (r.law && r.law.length) out.push("The law behind this request: " + lawText(r.law));
       if (r.draft.length) { out.push("", "Draft to copy onto the form:"); r.draft.forEach(function (l) { out.push("  " + l); }); }
       out.push("", "Documents to gather:"); r.documents.forEach(function (d) { out.push("- " + d); });
     });
@@ -1070,6 +1080,7 @@
           h("p", { text: r.why }),
           h("p", {}, "Official form (" + r.official_name + "): ", link(r.form_url), r.online_url ? [". Online: ", link(r.online_url)] : null),
           h("p", { class: "small", text: "Time limit: " + r.time_limit + (r.phone_note ? " " + r.phone_note : "") }),
+          r.law && r.law.length ? h("p", { class: "small" }, lawLinks(r.law, "The law behind this request, which you can name in your letter: ")) : null,
           r.draft.length ? [h("h3", { text: "Draft to copy onto the form" }), h("div", { class: "draft" }, r.draft.map(function (l) { return h("p", { text: l }); })), copyDraft(r.draft)] : null,
           h("h3", { text: "Documents to gather" }),
           h("ul", {}, r.documents.map(function (doc) { return h("li", { text: doc }); }))];
@@ -1154,7 +1165,7 @@
 
   window.UI = {
     trying: trying, sentButton: sentButton, timelineButton: timelineButton, saveProgress: saveProgress, takeResume: takeResume, choice: choice, picked: picked, ticks: ticks, ticked: ticked, draftBox: draftBox, sources: sources, firstProblem: firstProblem, money: money,
-    h: h, fill: fill, show: show, api: api, niceDate: niceDate, daysText: daysText, link: link, go: go, quiet: quiet, row: row,
+    h: h, fill: fill, show: show, api: api, niceDate: niceDate, daysText: daysText, link: link, lawLinks: lawLinks, lawText: lawText, go: go, quiet: quiet, row: row,
     progress: progress, failed: failed, download: download, timeline: timeline, field: field, way: way, count: count, isLate: isLate, otherLetter: otherLetter, setDatebar: setDatebar,
     home: home, meta: function () { return state.meta; }
   };

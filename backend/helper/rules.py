@@ -47,6 +47,15 @@ def rows_as_of(name, on, rules_dir=None):
     return chosen
 
 
+def law_for(citations, program):
+    """The law citations that apply to one program: "t2" (retirement, survivor and disability benefits) or "ssi".
+
+    Each citation names the statute or regulation behind a rule, so a person can point to it in writing.
+    With program None (benefit type not known), every citation is returned.
+    """
+    return [c for c in citations or [] if program is None or c.get("program", "both") in ("both", program)]
+
+
 def rules_checked_as_of(rules_dir=None):
     """The oldest 'checked_on' date across all tables: the honest 'rules as of' date."""
     dates = []

@@ -100,6 +100,7 @@ def build(facts, answers, statements, deadlines, evaluation, questions, rules_di
                 "why": option["reason"],
                 "draft": _draft(option["id"], facts, answers, statements, budget) if with_drafts else [],
                 "documents": documents[option["id"]],
+                "law": option.get("law", []),
             }
         )
 

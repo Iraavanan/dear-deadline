@@ -110,7 +110,7 @@
     return h("ul", { class: "dates" }, items.map(function (i, n) {
       return h("li", { class: n === 0 ? null : "aside" },
         h("div", {}, h("p", { class: "when" }, h("span", { class: n === 0 && i.status !== "passed" ? "hl" : null, text: U.niceDate(i.date) })), h("p", { class: "left " + i.status, text: U.daysText(i) })),
-        h("div", {}, h("h3", { text: i.label }), h("p", { class: "small" }, i.rule + " " + i.note + " ", U.link(i.source, "Source"))));
+        h("div", {}, h("h3", { text: i.label }), h("p", { class: "small" }, i.rule + " " + i.note + " ", U.link(i.source, "Source"), U.lawLinks(i.law))));
     }));
   }
 
@@ -187,14 +187,15 @@
       mine ? h("p", { class: "flag may_fit", text: "Your next step" }) : null,
       h("h3", {}, l.name, l.form ? h("span", { class: "form", text: "Form " + l.form }) : null),
       h("p", { text: l.about }),
-      h("p", {}, U.link(l.online, "Start this step on Social Security's website"), " ", h("span", { class: "small" }, U.link(l.source, "Source"))));
+      h("p", {}, U.link(l.online, "Start this step on Social Security's website"), " ", h("span", { class: "small" }, U.link(l.source, "Source"), U.lawLinks(l.law))));
   }
 
   function kitText(k) {
     var out = [k.title.toUpperCase(), "", k.summary, "", "YOUR DATE"];
-    k.dates.forEach(function (d) { out.push("- " + d.label + ": " + U.niceDate(d.date) + " (" + U.daysText(d) + ")"); });
+    k.dates.forEach(function (d) { out.push("- " + d.label + ": " + U.niceDate(d.date) + " (" + U.daysText(d) + ")" + (d.law && d.law.length ? ". The law: " + U.lawText(d.law) : "")); });
     k.advice.forEach(function (a) { out.push(a); });
     if (k.next) out.push("", "YOUR NEXT STEP: " + k.next.name.toUpperCase() + (k.next.form ? " (Form " + k.next.form + ")" : ""), k.next.about, k.next.online);
+    if (k.next && k.next.law && k.next.law.length) out.push("The law behind this step: " + U.lawText(k.next.law));
     k.levels.forEach(function (l) { out.push("", l.order + ". " + l.name + (l.form ? " (Form " + l.form + ")" : ""), l.about, l.online); });
     if (k.court_note) out.push("", k.court_note);
     if (k.draft) { out.push("", "Draft to copy:"); k.draft.forEach(function (l) { out.push("  " + l); }); }

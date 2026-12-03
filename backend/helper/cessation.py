@@ -115,7 +115,19 @@ def _status(deadline, today):
 def _item(key, label, date, today, row, note):
     left, status = _status(date, today)
     return {"id": key, "label": label, "date": date.isoformat(), "days_left": left, "status": status,
-            "rule": row["plain"], "source": row["source"], "note": note}
+            "rule": row["plain"], "source": row["source"], "law": row.get("law", []), "note": note}
+
+
+def later_appeal_law(table, items, moved_note):
+    """The later appeal dates rest on the 60-day rule and the 5-day mail rule together, and on the weekend
+    rule when a date was moved to the next workday."""
+    appeal, mail = table["appeal"].get("law", []), table["mail_presumption"].get("law", [])
+    weekend = table["weekend"].get("law", []) if "weekend" in table else []
+    for item in items:
+        if item["id"] == "appeal_latest":
+            item["law"] = appeal + mail + (weekend if moved_note else [])
+        elif item["id"] == "appeal_if_arrived":
+            item["law"] = appeal + mail + (weekend if "next workday" in item["note"] else [])
 
 
 def compute_dates(notice_date, today, table, with_continuation=True, arrived=None):
@@ -137,6 +149,7 @@ def compute_dates(notice_date, today, table, with_continuation=True, arrived=Non
     extra, extra_advice = late_arrival(notice_date, arrived, today, mail, appeal["days"])
     if extra:
         items.append(extra)
+    later_appeal_law(table, items, moved_note)
     status = {i["id"]: i["status"] for i in items}
     advice = []
     if with_continuation:
@@ -250,7 +263,7 @@ def _kit(facts, answers, choice, statements, dates, choices, table, rules_dir):
     return {
         "title": "Your disability-ended notice kit",
         "summary": "Two forms, two dates. The choice about keeping benefits must reach Social Security first; the appeal has longer.",
-        "dates": [{"label": i["label"], "date": i["date"], "days_left": i["days_left"], "status": i["status"]} for i in dates["items"]],
+        "dates": [{"label": i["label"], "date": i["date"], "days_left": i["days_left"], "status": i["status"], "law": i.get("law", [])} for i in dates["items"]],
         "advice": dates["advice"],
         "appeal": {
             "form": appeal_form["form"], "title": appeal_form["title"], "url": appeal_form["url"],
@@ -275,6 +288,13 @@ def _kit(facts, answers, choice, statements, dates, choices, table, rules_dir):
     }
 
 
+def _law_for_program(dates, benefit_kind):
+    """Keep the SSDI or the SSI citations; with both or not sure, keep all of them."""
+    program = {"ssdi": "t2", "ssi": "ssi"}.get(benefit_kind)
+    for item in dates["items"]:
+        item["law"] = rules.law_for(item.get("law"), program)
+
+
 def run(raw_facts, raw_answers=None, raw_choice=None, raw_statements=None, today=None, rules_dir=None):
     today = today or dt.date.today()
     facts, answers, choice, statements = clean(raw_facts, raw_answers, raw_choice, raw_statements, today)
@@ -284,6 +304,7 @@ def run(raw_facts, raw_answers=None, raw_choice=None, raw_statements=None, today
 
     if facts["letter_kind"] in OUT_OF_SCOPE:
         dates = compute_dates(facts["notice_date"], today, table, with_continuation=False, arrived=facts["arrived_date"])
+        _law_for_program(dates, facts["benefit_kind"])
         return {
             "in_scope": False,
             "message": OUT_OF_SCOPE[facts["letter_kind"]],
@@ -299,6 +320,7 @@ def run(raw_facts, raw_answers=None, raw_choice=None, raw_statements=None, today
         }
 
     dates = compute_dates(facts["notice_date"], today, table, arrived=facts["arrived_date"])
+    _law_for_program(dates, facts["benefit_kind"])
     choices = _choices(facts["benefit_kind"], table)
     if choice == "medicare_only" and facts["benefit_kind"] == "ssi":
         choice = "undecided"        # not offered to SSI-only recipients

@@ -23,8 +23,13 @@ def run(raw_facts, raw_answers=None, raw_statements=None, today=None, rules_dir=
 
     withholding = rules.rows_as_of("withholding", facts["notice_date"], rules_dir)
     program = "ssi" if facts["benefit_type"] == "ssi" else "social_security_benefits"
+    # With the benefit type unknown, show the citations for both programs.
+    law_program = {"ssi": "ssi", "unknown": None}.get(facts["benefit_type"], "t2")
+    for group in (dates["items"], evaluation["options"], the_kit["requests"]):
+        for item in group:
+            item["law"] = rules.law_for(item.get("law"), law_program)
     withholding_notes = [
-        {"text": row["plain"], "source": row["source"]}
+        {"text": row["plain"], "source": row["source"], "law": rules.law_for(row.get("law"), law_program)}
         for row in withholding.values()
         if row["program"] == program
     ]

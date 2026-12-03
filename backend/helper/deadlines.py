@@ -31,6 +31,7 @@ def _entry(key, label, deadline, today, row, note):
         "status": status,
         "rule": row["plain"],
         "source": row["source"],
+        "law": row.get("law", []),
         "note": note,
     }
 
@@ -66,7 +67,8 @@ def late_arrival(notice_date, arrived, today, mail_row, appeal_days):
         note += " Day %d after it arrived is %s %d, %s, so the period runs to the next workday." % (appeal_days, raw.strftime("%B"), raw.day, reason)
     left, status = _status(due, today)
     item = {"id": "appeal_if_arrived", "label": "Appeal by this date if you can show when it arrived", "date": due.isoformat(), "days_left": left,
-            "status": status, "rule": mail_row["plain"], "source": mail_row["source"], "note": note}
+            "status": status, "rule": mail_row["plain"], "source": mail_row["source"],
+            "law": mail_row.get("law", []), "note": note}
     if status == "passed":
         return item, None
     return item, ("The dates counted from the printed date may have passed, but if you can show the letter arrived on %s, you have until %s. "
@@ -109,8 +111,14 @@ def compute(notice_date, today, rules_dir=None, arrived=None):
         ),
     ]
 
+    # The later appeal dates rest on the 60-day rule and the 5-day mail rule together, and on the
+    # weekend rule when the date was moved to the next workday.
+    weekend_law = table["weekend"].get("law", []) if "weekend" in table else []
+    items[2]["law"] = appeal.get("law", []) + mail.get("law", []) + (weekend_law if moved_note else [])
+
     extra, extra_advice = late_arrival(notice_date, arrived, today, mail, appeal["days"])
     if extra:
+        extra["law"] = appeal.get("law", []) + mail.get("law", []) + (weekend_law if "next workday" in extra["note"] else [])
         items.append(extra)
     passed = [i["id"] for i in items if i["status"] == "passed" and i["id"] != "appeal_if_arrived"]
     advice = []
