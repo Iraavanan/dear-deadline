@@ -20,7 +20,7 @@ from pathlib import Path
 from flask import Flask, Response, abort, jsonify, request, send_from_directory
 
 import helper
-from helper import extras, helppages, i18n, visits, ssamore, ssalife, morehelp, benefitmath, es as spanish_tools, research, board, ai_reader, amount, bill, hearing, noticecheck, ssilimit, planappeal, diswait, fixes, utility, budget, cessation, counter, deadlines, denial, engine, letters, renewal, rent, reporting, rules, validate, work, workrules
+from helper import extras, payee, tools, helppages, i18n, visits, ssamore, ssalife, morehelp, benefitmath, es as spanish_tools, research, board, ai_reader, amount, bill, hearing, noticecheck, ssilimit, planappeal, diswait, fixes, utility, budget, cessation, counter, deadlines, denial, engine, letters, renewal, rent, reporting, rules, validate, work, workrules
 
 ROOT = Path(__file__).resolve().parents[1]
 FRONTEND = ROOT / "frontend"
@@ -502,6 +502,31 @@ def create_app():
     def other_programs():
         """Other programs a household may qualify for, by income and situation."""
         return _figures(extras.screener, "details")
+
+    @app.post("/api/proof-of-benefits")
+    def proof_of_benefits():
+        """Proof of benefits: the ways to get a benefit verification letter or the SSA-1099."""
+        return _figures(payee.proof, "details")
+
+    @app.post("/api/payee")
+    def representative_payee():
+        """Representative payee questions, for the person with a payee and for the payee."""
+        return _figures(payee.payee, "details")
+
+    @app.post("/api/monthly-income")
+    def monthly_income():
+        """Pay as a monthly amount: SNAP's federal conversion, the average month, and SSI's month of receipt."""
+        return _figures(tools.income, "details")
+
+    @app.post("/api/program-guide")
+    def program_guide():
+        """A program guide: who it is for, official places to apply, what to bring."""
+        return _figures(tools.guide, "details")
+
+    @app.post("/api/day-count")
+    def day_count():
+        """A date plus calendar days or workdays, or the days between two dates."""
+        return _figures(tools.daycount, "details")
 
     @app.post("/api/benefit-math")
     def benefit_math():

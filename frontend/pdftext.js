@@ -96,5 +96,35 @@
     }
   }
 
-  return { open: open, assemble: assemble, MAX_BYTES: MAX_BYTES, MAX_PAGES: MAX_PAGES };
+  /* Every page drawn as a picture, about `long` pixels on its longest side (for blacking out or shrinking a PDF). */
+  async function pictures(file, long) {
+    if (file.size > MAX_BYTES) throw fail("too_big");
+    var pdfjs;
+    try { pdfjs = await load(); } catch (e) { throw fail("no_reader"); }
+    var doc;
+    try {
+      doc = await pdfjs.getDocument({ data: new Uint8Array(await file.arrayBuffer()), isEvalSupported: false,
+        wasmUrl: BASE + "wasm/", standardFontDataUrl: BASE + "standard_fonts/" }).promise;
+    } catch (e) {
+      throw fail(e && e.name === "PasswordException" ? "locked" : "not_pdf");
+    }
+    try {
+      if (doc.numPages > MAX_PAGES) throw fail("too_long");
+      var out = [];
+      for (var p = 1; p <= doc.numPages; p++) {
+        var page = await doc.getPage(p), plain = page.getViewport({ scale: 1 });
+        var view = page.getViewport({ scale: long / Math.max(plain.width, plain.height) });
+        var canvas = document.createElement("canvas");
+        canvas.width = Math.ceil(view.width); canvas.height = Math.ceil(view.height);
+        var g = canvas.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, canvas.width, canvas.height);
+        await page.render({ canvas: canvas, canvasContext: g, viewport: view }).promise;
+        out.push(canvas);
+      }
+      return out;
+    } finally {
+      try { doc.destroy(); } catch (e) { /* nothing to clean up */ }
+    }
+  }
+
+  return { open: open, pictures: pictures, assemble: assemble, MAX_BYTES: MAX_BYTES, MAX_PAGES: MAX_PAGES };
 });

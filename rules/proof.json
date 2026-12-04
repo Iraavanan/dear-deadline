@@ -1,0 +1,84 @@
+{
+ "table": "proof",
+ "about": "How to get proof of Social Security, SSI or Medicare benefits (a benefit verification letter) and the yearly SSA-1099 tax form.",
+ "rows": [
+  {
+   "id": "what",
+   "plain": "A benefit verification letter, also called a proof of income letter or budget letter, shows that you get Social Security, SSI or Medicare, that you have applied for benefits, or that you have never received benefits or SSI.",
+   "source": "https://www.ssa.gov/faqs/en/questions/KA-01717.html",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "uses",
+   "plain": "Loan applications, housing help and other programs that need proof of income often ask for this letter.",
+   "source": "https://www.ssa.gov/manage-benefits/get-benefit-letter",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "online",
+   "plain": "With a my Social Security account you can view, print and save the letter right away.",
+   "source": "https://www.ssa.gov/faqs/en/questions/KA-01717.html",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "phone",
+   "plain": "Social Security's automated phone line, 1-800-772-1213, is open 24 hours a day, 7 days a week, in English and Spanish. When it asks \"How can I help you today?\", say \"proof of income.\" If you are deaf or hard of hearing, call TTY 1-800-325-0778.",
+   "source": "https://www.ssa.gov/manage-benefits/get-benefit-letter",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "agents",
+   "plain": "You can also ask for the letter by calling 1-800-772-1213 (TTY 1-800-325-0778), Monday through Friday, 8:00 a.m. to 7:00 p.m. local time.",
+   "source": "https://www.ssa.gov/faqs/en/questions/KA-01717.html",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "mail",
+   "plain": "If you get benefits or have an application pending, you can ask Social Security to mail the letter. It is mailed within 10 business days to the address Social Security has on file.",
+   "source": "https://www.ssa.gov/faqs/en/questions/KA-01717.html",
+   "effective_from": null,
+   "checked_on": "2026-12-03",
+   "business_days": 10
+  },
+  {
+   "id": "address",
+   "plain": "Check your mailing address before you ask for a mailed letter. You can change it in my Social Security, but if you get SSI you must contact Social Security to change it.",
+   "source": "https://www.ssa.gov/faqs/en/questions/KA-01717.html",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "other_person",
+   "plain": "You cannot get the letter online for another person, such as a spouse or child, unless you are their representative payee.",
+   "source": "https://www.ssa.gov/faqs/en/questions/KA-01717.html",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "payee",
+   "plain": "A representative payee can get the letter for the person they are payee for: sign in to my Social Security, open Representative Payee Services, and choose \"Benefit Verification Letter\". A mailed letter goes to the payee's address on file.",
+   "source": "https://www.ssa.gov/faqs/en/questions/KA-10069.html",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "tax",
+   "plain": "The SSA-1099 shows the Social Security benefits paid to you in a year, for your tax return. You can download it in my Social Security, or call 1-800-772-1213 and say \"ten ninety-nine\" when asked how Social Security can help.",
+   "source": "https://www.ssa.gov/manage-benefits/get-tax-form-10991042s",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "tax_ssi",
+   "plain": "SSI payments are not taxed. If SSI is the only payment you get from Social Security, it does not send you a tax form.",
+   "source": "https://www.ssa.gov/manage-benefits/get-tax-form-10991042s",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  }
+ ]
+}

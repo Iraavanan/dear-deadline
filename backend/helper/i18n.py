@@ -201,7 +201,14 @@ def _first():
 def _extras():
     from . import extras
     return {"notice-code": spanish(extras.codelookup), "earn-more": spanish(extras.cliff), "no-answer": spanish(extras.followup),
-            "other-programs": spanish(extras.screener)}
+            "other-programs": spanish(extras.screener), **_payee()}
+
+
+def _payee():
+    from . import payee
+    from . import tools
+    return {"proof-of-benefits": spanish(payee.proof), "payee": spanish(payee.payee),
+            "monthly-income": spanish(tools.income), "day-count": spanish(tools.daycount), "program-guide": spanish(tools.guide)}
 
 
 class _Lazy(dict):

@@ -1,0 +1,20 @@
+{
+ "table": "daycount",
+ "about": "The federal holidays the day counter skips.",
+ "rows": [
+  {
+   "id": "holidays",
+   "plain": "Federal offices close for these legal public holidays: New Year's Day, Martin Luther King Jr.'s Birthday, Washington's Birthday, Memorial Day, Juneteenth, Independence Day, Labor Day, Columbus Day, Veterans Day, Thanksgiving Day and Christmas Day. A holiday on a Saturday is observed the Friday before, and one on a Sunday the Monday after.",
+   "source": "https://www.law.cornell.edu/uscode/text/5/6103",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "law": [
+    {
+     "cite": "5 U.S.C. 6103",
+     "url": "https://www.law.cornell.edu/uscode/text/5/6103",
+     "program": "both"
+    }
+   ]
+  }
+ ]
+}

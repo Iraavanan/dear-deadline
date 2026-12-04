@@ -14,7 +14,8 @@
     "earnings-record": "Is a year missing from my earnings record?", "work-check": "I work while getting benefits", "work-restart": "My benefits stopped after I went back to work",
     "ssi-help": "My SSI went down because of help I get", "fairness-act": "I have a public pension. Did my Social Security change?", "medicare-costs": "Could a program pay my Medicare costs?",
     "amount-changed": "My benefit amount changed", "report-change": "Something in my life changed", "plan-appeal": "My Medicare plan refused care or a drug",
-    "medicare-letter": "A Medicare notice, bill or denial", "partb-late": "I missed signing up for Medicare Part B", "va-debt": "I got a VA debt letter"
+    "medicare-letter": "A Medicare notice, bill or denial", "partb-late": "I missed signing up for Medicare Part B", "va-debt": "I got a VA debt letter",
+    "late-appeal": "I missed my appeal deadline", "ssi-limit": "Am I under SSI's $2,000 limit?"
   };
   function whole(n) { n = Number(n); return "$" + n.toLocaleString("en-US", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); }
   function range(lo, hi) { return lo === hi ? whole(lo) : whole(lo) + " to " + whole(hi); }
@@ -176,5 +177,111 @@
     }
   });
 
-  window.Modules.extras = { code: code, cliff: cliff, followup: followup, screener: screener };
+  /* ---------------------------------------------------------------- proof of benefits */
+  var NEED = [["income", "Proof of my benefits"], ["medicare", "Proof of my Medicare"], ["applied", "Proof I applied for benefits"],
+    ["never", "Proof I have never received benefits"], ["tax", "My SSA-1099 tax form"]];
+  var PROOF_WHO = [["self", "Me"], ["payee", "Someone I am representative payee for"], ["other", "Someone else, such as my spouse, parent or child"]];
+  var GETS_SSA = [["ss", "Social Security (retirement, disability or survivors)"], ["ssi", "SSI"], ["both", "Both"], ["none", "Nothing yet"]];
+  var proof = flow({
+    module: "proof-of-benefits", api: "/api/proof-of-benefits", button: "Show me how to get it",
+    title: "Get proof of my benefits",
+    lead: "A landlord, a lender or another program wants proof of your Social Security, SSI or Medicare. See the fastest way to get the letter Social Security uses for this, and how long a mailed one takes.",
+    draw: function (s, p) {
+      return [U.choice("need", "What do you need?", NEED, s.need, p),
+        U.choice("who", "Whose proof is it?", PROOF_WHO, s.who || "self", p),
+        U.choice("program", "What does the person get from Social Security?", GETS_SSA, s.program, p),
+        U.field("need_by", "Date you need it by", "Optional.", input("date", s.need_by), p)];
+    },
+    read: function () { return { need: U.picked("need"), who: U.picked("who"), program: U.picked("program"), need_by: val("need_by") }; },
+    example: function () { return { need: "income", who: "self", program: "ss", need_by: new Date(Date.now() + 5 * 864e5).toISOString().slice(0, 10) }; },
+    show: function (r, s, back) {
+      U.count("proof-of-benefits", "kit");
+      U.show(h("h1", { class: "long", text: r.headline }),
+        r.ways.length ? [h("h2", { text: "Ways to get it" }), h("ul", {}, r.ways.map(function (w) { return h("li", {}, h("b", { text: w.title + ": " }), w.text + " ", U.link(w.source, "Source")); }))] : null,
+        r.mail_by_long ? table(["", "Date"], [["A letter asked for by mail today should be mailed by", r.mail_by_long]].concat(r.need_by_long ? [["You need it by", r.need_by_long]] : [])) : null,
+        r.steps.length ? [h("h2", { text: "What to do" }), steps(r.steps)] : null,
+        r.notes.length ? [h("h2", { text: "Good to know" }), h("ul", {}, r.notes.map(function (n) { return h("li", { text: n }); }))] : null,
+        r.links.length ? [h("h2", { text: "Helpers that fit" }), helperLinks(r.links)] : null,
+        tail(r, "proof-of-benefits.txt", function (r) {
+          return plain(r, [["WAYS TO GET IT", r.ways.map(function (w) { return w.title + ": " + w.text; })], ["MAILED BY", r.mail_by_long], ["WHAT TO DO", r.steps], ["GOOD TO KNOW", r.notes]]);
+        }, [U.quiet("Change my answers", back)]));
+    }
+  });
+
+  /* ---------------------------------------------------------------- representative payee */
+  var TOPIC = [["notice", "I got a letter saying someone will manage my benefits"], ["own", "I want to manage my own money again"], ["change", "I want a different payee"],
+    ["misuse", "I think my payee is misusing my money"], ["money", "My payee doesn't give me enough money"], ["plan", "I want to choose a payee in advance, in case I ever need one"],
+    ["report", "I'm a payee: I got the yearly Representative Payee Report"], ["changes", "I'm a payee: what must I report?"], ["stop", "I'm a payee and want to stop"],
+    ["died", "I'm a payee and the person died"], ["pay_self", "I'm a payee: can I be paid, or pay myself back?"], ["backpay", "I'm a payee: the person got a large past-due payment"]];
+  var payee = flow({
+    module: "payee", api: "/api/payee", button: "Show me what to do",
+    title: "Help with a representative payee",
+    lead: "A representative payee is a person or organization Social Security chooses to get and manage someone's benefits. Whether you have a payee or are one, see your dates, your rights and what to do.",
+    draw: function (s, p) {
+      return [U.choice("topic", "What do you need help with?", TOPIC, s.topic, p),
+        U.choice("program", "What does the person get?", [["ss", "Social Security (retirement, disability or survivors)"], ["ssi", "SSI"], ["both", "Both"]], s.program, p),
+        U.field("letter_date", "Date printed on the letter", "Only if you got a letter saying someone will manage your benefits.", input("date", s.letter_date), p),
+        U.field("arrived", "Day the letter reached you", "Optional. Leave blank if you are not sure.", input("date", s.arrived), p)];
+    },
+    read: function () { return { topic: U.picked("topic"), program: U.picked("program"), letter_date: val("letter_date"), arrived: val("arrived") }; },
+    example: function () { return { topic: "notice", program: "ssi", letter_date: new Date(Date.now() - 3 * 864e5).toISOString().slice(0, 10) }; },
+    show: function (r, s, back) {
+      U.count("payee", "kit");
+      U.show(h("h1", { class: "long", text: r.headline }),
+        r.dates.length ? table(["", "Date"], r.dates.map(function (d) { return [d.label + (d.note ? " (" + d.note + ")" : ""), d.date_long + (d.passed ? ", passed" : "")]; })) : null,
+        r.law.length ? h("p", { class: "small" }, U.lawLinks(r.law, "The law behind these dates: ")) : null,
+        h("h2", { text: "What to do" }), steps(r.steps),
+        h("h2", { text: "What the rules say" }), h("ul", {}, r.facts.map(function (f) { return h("li", { text: f }); })),
+        r.links.length ? [h("h2", { text: "Helpers that fit" }), helperLinks(r.links)] : null,
+        tail(r, "representative-payee.txt", function (r) {
+          return plain(r, [["DATES", r.dates.map(function (d) { return d.label + ": " + d.date_long; })], ["WHAT TO DO", r.steps], ["WHAT THE RULES SAY", r.facts]]);
+        }, [U.quiet("Change my answers", back)]));
+    }
+  });
+
+  /* ================================================================ monthly income and the day counter (server arithmetic) */
+  var income = flow({
+    module: "monthly-income", api: "/api/monthly-income", button: "Show the monthly amount",
+    title: "Monthly income from my pay",
+    lead: "SNAP, SSI and housing ask for income by the month, but pay comes weekly, every two weeks or twice a month. See the monthly figure the SNAP rule gives, the average month over a year, and the paychecks SSI counts in one month.",
+    draw: function (s, p) {
+      return [U.field("pay", "Pay from one paycheck, before taxes", "The gross amount on your pay stub.", input("text", s.pay, { inputmode: "decimal", autocomplete: "off" }), p),
+        U.choice("often", "How often are you paid?", [["weekly", "Every week"], ["biweekly", "Every two weeks"], ["semimonthly", "Twice a month"], ["monthly", "Once a month"]], s.often, p),
+        U.field("month", "A month to count paychecks in, for SSI", "Optional.", input("month", s.month), p),
+        U.field("payday", "Date of one payday", "Needed to count weekly or every-two-weeks paychecks in a month.", input("date", s.payday), p)];
+    },
+    read: function () { return { pay: val("pay"), often: U.picked("often"), month: val("month"), payday: val("payday") }; },
+    example: function () { var d = new Date(), m = new Date(d.getFullYear(), d.getMonth() + 1, 1); return { pay: "612.50", often: "biweekly", month: m.getFullYear() + "-" + String(m.getMonth() + 1).padStart(2, "0"), payday: d.toISOString().slice(0, 10) }; },
+    show: function (r, s, back) {
+      U.count("monthly-income", "kit");
+      U.show(h("h1", { class: "long", text: r.headline }),
+        h("ul", {}, r.lines.map(function (l) { return h("li", { text: l }); })),
+        r.month_paydays_long ? h("p", { class: "small", text: "Paydays in " + r.month_label + ": " + r.month_paydays_long.join(", ") + "." }) : null,
+        h("p", { class: "small" }, U.lawLinks([].concat.apply([], r.rules.map(function (x) { return x.law || []; })), "The rules: ")),
+        tail(r, "monthly-income.txt", function (r) { return plain(r, [["MONTHLY AMOUNTS", r.lines]]); }, [U.quiet("Change my answers", back)]));
+    }
+  });
+
+  var days = flow({
+    module: "day-counter", api: "/api/day-count", button: "Count the days",
+    title: "Day counter",
+    lead: "Count from the date on a letter: what date is 10, 30, 60 or 90 days later, in calendar days or workdays, or how many days are between two dates. Weekends and federal holidays are named.",
+    draw: function (s, p) {
+      return [U.field("start", "Starting date", "Often the date printed on the letter.", input("date", s.start), p),
+        U.field("days", "Number of days", "For example 10, 30, 60 or 90.", input("text", s.days, { inputmode: "numeric", autocomplete: "off" }), p),
+        U.choice("kind", "Count", [["calendar", "Calendar days (every day)"], ["business", "Workdays (Monday to Friday, not federal holidays)"]], s.kind || "calendar", p),
+        U.field("end", "Or a second date, to count the days between", "Optional.", input("date", s.end), p)];
+    },
+    read: function () { return { start: val("start"), days: val("days"), kind: U.picked("kind"), end: val("end") }; },
+    example: function () { return { start: new Date(Date.now() - 6 * 864e5).toISOString().slice(0, 10), days: "60", kind: "calendar" }; },
+    show: function (r, s, back) {
+      U.count("day-counter", "dates");
+      U.show(h("h1", { class: "long", text: r.headline }),
+        r.weekday ? h("p", { text: "That is a " + r.weekday + (r.days_from_today >= 0 ? ", " + r.days_from_today + " days from today." : ", " + (-r.days_from_today) + " days ago.") }) : null,
+        h("ul", {}, r.notes.map(function (n) { return h("li", { text: n }); })),
+        tail(r, "day-count.txt", function (r) { return plain(r, [["COUNT", [r.headline].concat(r.notes)]]); }, [U.quiet("Count again", back)]));
+    }
+  });
+
+  window.Modules.extras = { code: code, cliff: cliff, followup: followup, screener: screener, proof: proof, payee: payee, income: income, days: days };
 })();

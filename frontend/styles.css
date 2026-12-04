@@ -588,3 +588,36 @@ table.plain caption { text-align: left; font-weight: 700; padding: 0 0 var(--s1)
 .program h2 { margin-top: 0; }
 .help-chip { font-size: var(--small); }
 #stats-out table.plain th { overflow-wrap: normal; }
+
+/* Paperwork tools: black out, photos to PDF, cover sheet */
+.bo-wrap { margin: var(--s3) 0; border: 1px solid var(--line); background: var(--card); }
+.bo-canvas { display: block; width: 100%; height: auto; touch-action: none; cursor: crosshair; }
+.pp-list { list-style: none; padding: 0; margin: var(--s3) 0; }
+.pp-item { display: grid; grid-template-columns: 72px 1fr; gap: var(--s1) var(--s3); align-items: center; padding: var(--s2) 0; border-bottom: 1px solid var(--line); }
+.pp-thumb { width: 72px; height: 72px; object-fit: cover; border: 1px solid var(--line); grid-row: span 2; }
+.pp-move { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.cover-sheet table.plain th { width: 40%; text-align: left; }
+.cover-sheet td.write-in { border: 2px solid currentColor; height: 2.2em; }
+@media print { .no-print { display: none !important; } }
+
+/* The hub: saved and recent helpers, program filters, save stars */
+.landing .ways li { position: relative; }
+.landing .ways li .way { padding-right: 52px; }
+.fav { position: absolute; top: 6px; right: 6px; width: 40px; height: 40px; border: 0; background: transparent; font-size: 1.4rem; line-height: 1; color: var(--teal-dark); cursor: pointer; border-radius: 5px; }
+.fav:hover { background: var(--teal-tint); }
+.fav:focus-visible { outline: 3px solid var(--yellow); outline-offset: 1px; }
+.mine { margin: 0 0 var(--s3); }
+.mine-top { margin: 0 0 var(--s2); }
+.mine-page { font-weight: 700; }
+.group-small { margin: var(--s2) 0 var(--s1); font-weight: 700; font-size: var(--small); }
+.mine-list { display: flex; flex-wrap: wrap; gap: var(--s1) var(--s3); list-style: none; padding: 0; margin: 0 0 var(--s2); }
+.chips { display: flex; flex-wrap: wrap; gap: var(--s1); margin: var(--s2) 0 var(--s3); }
+.chips button { font: inherit; font-size: var(--small); padding: 6px 12px; border: 2px solid var(--ink); border-radius: 999px; background: var(--card); cursor: pointer; min-height: 36px; }
+.chips button[aria-pressed="true"] { background: var(--ink); color: var(--card); }
+.chips button:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+@media print { .fav, .chips, .mine { display: none !important; } }
+.mine-programs, .mine-papers { list-style: none; padding: 0; }
+.mine-programs li, .mine-papers li { padding: var(--s2) 0; border-bottom: 1px solid var(--line); }
+.mine-programs li.done { color: var(--soft); }
+.mine-dates li.soon b { color: var(--teal-dark); }
+.mine-dates li.passed { color: var(--soft); }

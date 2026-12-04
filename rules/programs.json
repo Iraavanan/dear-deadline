@@ -1,0 +1,408 @@
+{
+ "table": "programs",
+ "about": "Program guides: who each program is for, where to apply (official links only) and what to bring.",
+ "rows": [
+  {
+   "id": "snap",
+   "name": "SNAP food help",
+   "plain": "SNAP gives money for groceries each month on an EBT card. It is for seniors with low income, people with disabilities living on fixed incomes, and other people and families with low income.",
+   "source": "https://www.myflfamilies.com/services/public-assistance/supplemental-nutrition-assistance-program-snap",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "apply": [
+    {
+     "label": "Apply in Florida: MyACCESS",
+     "url": "https://myaccess.myflfamilies.com/"
+    },
+    {
+     "label": "Florida DCF Family Resource Centers",
+     "url": "https://familyresourcecenter.myflfamilies.com/"
+    },
+    {
+     "label": "How to apply in Florida",
+     "url": "https://www.myflfamilies.com/services/public-assistance/applying-for-assistance"
+    },
+    {
+     "label": "Other states: find your state's SNAP office",
+     "url": "https://www.fns.usda.gov/snap/state-directory"
+    }
+   ],
+   "note": "In Florida, one application covers SNAP, cash assistance and Medicaid. The quickest way is online in MyACCESS; you can also apply at a DCF Family Resource Center or community partner, or by mail or fax. It may take up to 30 days to process an application. Florida's SUNCAP program for people on SSI ended September 30, 2026; people who got food help through SUNCAP get a notice from DCF on how to keep it.",
+   "bring": "DCF may ask for proof of identity, citizenship or noncitizen status, and income for each person in the household, such as the last four weeks of pay stubs, child support, or notices from Social Security or VA. Write your ACCESS or case number, name and date of birth on everything you send.",
+   "related": [
+    "renewal",
+    "missed-interview",
+    "monthly-income",
+    "work-rules",
+    "stolen-snap",
+    "asked-again"
+   ],
+   "more_sources": [
+    "https://www.myflfamilies.com/services/public-assistance/applying-for-assistance"
+   ]
+  },
+  {
+   "id": "medicaid",
+   "name": "Medicaid",
+   "plain": "Medicaid gives medical coverage to people and families with low income. In Florida, DCF decides Medicaid for most people, and Social Security decides it for people who get SSI.",
+   "source": "https://www.myflfamilies.com/medicaid",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "apply": [
+    {
+     "label": "Apply in Florida: MyACCESS",
+     "url": "https://myaccess.myflfamilies.com/"
+    },
+    {
+     "label": "Florida KidCare, for children",
+     "url": "https://www.floridakidcare.org/"
+    },
+    {
+     "label": "HealthCare.gov",
+     "url": "https://www.healthcare.gov/"
+    }
+   ],
+   "note": "If you do not qualify for Medicaid and have children under 18, Florida KidCare may offer low-cost coverage for them. Florida's Medically Needy program can give Medicaid coverage after a monthly share of cost is met.",
+   "bring": "DCF may ask for proof of identity, citizenship or noncitizen status, and income for each person in the household, such as the last four weeks of pay stubs, child support, or notices from Social Security or VA.",
+   "related": [
+    "renewal",
+    "medicaid-ending",
+    "paperwork",
+    "asked-again",
+    "benefit-hearing"
+   ],
+   "more_sources": [
+    "https://www.myflfamilies.com/services/public-assistance/applying-for-assistance"
+   ]
+  },
+  {
+   "id": "social-security",
+   "name": "Social Security retirement, survivors and disability",
+   "plain": "Retirement benefits are for people at least 62 who worked and paid Social Security taxes for at least 10 years. Family and survivor benefits are for a spouse, ex-spouse, child or dependent parent of a worker. Disability benefits are for people whose medical condition will last at least a year or result in death, makes it hard or impossible to work, and who worked and paid Social Security taxes long enough.",
+   "source": "https://www.ssa.gov/apply",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "apply": [
+    {
+     "label": "Apply with Social Security",
+     "url": "https://www.ssa.gov/apply"
+    },
+    {
+     "label": "Check what you may be eligible for",
+     "url": "https://www.ssa.gov/prepare/check-eligibility-for-benefits"
+    }
+   ],
+   "note": "You can also call Social Security at 1-800-772-1213 (TTY 1-800-325-0778).",
+   "related": [
+    "decision-appeal",
+    "disability-wait",
+    "earnings-record",
+    "work-check",
+    "proof-of-benefits"
+   ]
+  },
+  {
+   "id": "ssi",
+   "name": "SSI",
+   "plain": "SSI pays monthly to adults and children with little or no income and few resources who have a disability, are blind, or are 65 or older. The amount depends on income, living situation, what you own and other things.",
+   "source": "https://www.ssa.gov/ssi",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "apply": [
+    {
+     "label": "Apply for SSI",
+     "url": "https://www.ssa.gov/apply/ssi"
+    },
+    {
+     "label": "Who can get SSI",
+     "url": "https://www.ssa.gov/ssi/eligibility"
+    }
+   ],
+   "note": "Each month, people on SSI must report wages, other income, and changes in resources or living arrangements.",
+   "related": [
+    "ssi-limit",
+    "ssi-help",
+    "report-change",
+    "payee",
+    "proof-of-benefits"
+   ]
+  },
+  {
+   "id": "medicare",
+   "name": "Medicare",
+   "plain": "Medicare is health insurance for people 65 or older. People under 65 may get it if they have permanent kidney failure or get Social Security disability benefits. SSI alone does not qualify you for Medicare.",
+   "source": "https://www.ssa.gov/medicare/sign-up",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "apply": [
+    {
+     "label": "Sign up for Medicare",
+     "url": "https://www.ssa.gov/medicare/sign-up"
+    },
+    {
+     "label": "Compare plans on Medicare.gov",
+     "url": "https://www.medicare.gov/plan-compare"
+    },
+    {
+     "label": "Help paying Medicare costs",
+     "url": "https://www.medicare.gov/medicare-savings-programs"
+    }
+   ],
+   "note": "You sign up for Part A and Part B through Social Security. You can delay Part B if you are covered through an employer group health plan.",
+   "related": [
+    "medicare-costs",
+    "partb-late",
+    "medicare-irmaa",
+    "plan-appeal"
+   ]
+  },
+  {
+   "id": "housing",
+   "name": "Housing help",
+   "plain": "The Housing Choice Voucher program (Section 8) helps families with low income, older people, veterans and people with disabilities afford a home in the private market. Part of the rent is paid by the program directly to the landlord.",
+   "source": "https://www.hud.gov/helping-americans/housing-choice-vouchers-tenants",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "apply": [
+    {
+     "label": "Find your local public housing agency",
+     "url": "https://www.hud.gov/contactus/public-housing-contacts"
+    },
+    {
+     "label": "HUD: voucher applicants and tenants",
+     "url": "https://www.hud.gov/helping-americans/housing-choice-vouchers-tenants"
+    }
+   ],
+   "note": "Apply through your local public housing agency. Waiting lists are long, so you may need to apply to more than one, and you do not have to live where you apply. Keep the agency told of changes to your address, phone number or household size, or you may be removed from the waiting list.",
+   "bring": "Papers vary by agency but usually include pay stubs and bank information, papers for other help you get such as SSI or SNAP, and proof of citizenship and Social Security cards.",
+   "related": [
+    "rent-check",
+    "voucher-ending",
+    "monthly-income"
+   ]
+  },
+  {
+   "id": "energy",
+   "name": "Help with energy bills",
+   "plain": "In Florida, LIHEAP helps with home heating and cooling costs. You may qualify if your total household income is no more than 60% of the Florida state median income, you pay your heating or cooling bills, you live in Florida, and you are a U.S. citizen, qualified alien or permanent resident.",
+   "source": "https://www.floridajobs.org/community-development/Low-Income-Home-Energy-Assistance-Program",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "apply": [
+    {
+     "label": "Find your local LIHEAP provider in Florida",
+     "url": "https://floridajobs.org/community-development/Low-Income-Home-Energy-Assistance-Program/find-your-local-low-income-home-energy-assistance-program-provider-for-help"
+    }
+   ],
+   "note": "Florida's yearly income limits: 1 person $32,155; 2 people $42,049; 3 people $51,943; 4 people $61,837; 5 people $71,730; 6 people $81,624; 7 people $83,479; 8 people $85,335. Call your local provider to apply. The provider pays your utility company directly. LIHEAP cannot pay water, sewer or phone bills.",
+   "related": [
+    "utility-shutoff",
+    "other-programs"
+   ]
+  },
+  {
+   "id": "phone",
+   "name": "Phone and internet discount",
+   "plain": "Lifeline takes up to $9.25 a month off phone or internet service. You can qualify with income at or below 135% of the federal poverty guidelines, or if anyone in your household gets SNAP, Medicaid, SSI, Federal Public Housing Assistance or the Veterans and Survivors Pension.",
+   "source": "https://www.fcc.gov/lifeline-consumers",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "apply": [
+    {
+     "label": "Apply: Lifeline National Verifier",
+     "url": "https://www.lifelinesupport.org/"
+    },
+    {
+     "label": "FCC: about Lifeline",
+     "url": "https://www.fcc.gov/lifeline-consumers"
+    }
+   ],
+   "related": [
+    "other-programs"
+   ]
+  },
+  {
+   "id": "wic",
+   "name": "WIC",
+   "plain": "In Florida, WIC supports women who are pregnant or breastfeeding, women who were recently pregnant, infants and children under 5 who have low or moderate income, are at nutrition risk, and live in Florida.",
+   "source": "https://www.floridahealth.gov/individual-family-health/womens-health/wic/",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "apply": [
+    {
+     "label": "Florida WIC: county offices",
+     "url": "https://www.floridahealth.gov/individual-family-health/womens-health/wic/"
+    },
+    {
+     "label": "WIC eligibility check",
+     "url": "https://www.fns.usda.gov/wic/eligibility-tool"
+    }
+   ],
+   "note": "Contact a WIC office in your area to schedule a certification appointment. If you get Medicaid, temporary cash assistance or SNAP, you may be income-eligible for WIC and not need proof of income.",
+   "bring": "Proof of all income from the last 28 to 31 days (four pay stubs if paid weekly, two if paid every two weeks, or one if the amount never changes); one current proof of where you live, not a P.O. box; one ID for you and for each infant or child applying; and a WIC medical referral form if you have one.",
+   "related": [
+    "wic-practice",
+    "other-programs"
+   ]
+  },
+  {
+   "id": "school-meals",
+   "name": "Free and reduced-price school meals",
+   "plain": "Children can get free or reduced-price meals at school based on family income. If your household gets SNAP, all your children who attend school automatically qualify for free meals, and TANF also gives automatic eligibility.",
+   "source": "https://www.fna.usda.gov/nslp/household",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "apply": [
+    {
+     "label": "USDA: school meals for families",
+     "url": "https://www.fna.usda.gov/nslp/household"
+    }
+   ],
+   "note": "Contact your school or district to apply. School or district officials review applications. If you get unemployment or WIC, you may also be eligible.",
+   "related": [
+    "other-programs"
+   ]
+  },
+  {
+   "id": "child-care",
+   "name": "Help paying for child care",
+   "plain": "Florida's School Readiness program helps children from low-income families with child care so a parent can work or attend training or school. VPK is free prekindergarten for children who live in Florida and are 4 years old on or before September 1.",
+   "source": "https://www.fldoe.org/schools/early-learning/parents/vpk-parents",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "apply": [
+    {
+     "label": "Apply in the Family Portal",
+     "url": "https://familyservices.floridaearlylearning.com/"
+    },
+    {
+     "label": "About VPK",
+     "url": "https://www.fldoe.org/schools/early-learning/parents/vpk-parents"
+    }
+   ],
+   "note": "Apply for VPK in the Family Portal. To learn about School Readiness eligibility, contact your county's early learning coalition or call the Child Care Resource and Referral Network at 1-866-357-3239.",
+   "related": [],
+   "more_sources": [
+    "https://www.floridaearlylearning.com/school-readiness"
+   ]
+  },
+  {
+   "id": "unemployment",
+   "name": "Unemployment",
+   "plain": "Florida's Reemployment Assistance gives temporary pay to people who are out of work through no fault of their own.",
+   "source": "https://floridajobs.org/workforce-resources/reemployment-assistance",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "apply": [
+    {
+     "label": "Apply in Reconnect",
+     "url": "https://www.floridajobs.org/job-seekers-community-services/reemployment-assistance/claimants"
+    },
+    {
+     "label": "After you apply: checklist",
+     "url": "https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/after-applying-for-benefits"
+    }
+   ],
+   "note": "Apply online in Reconnect. After you apply, ask for your payment in Reconnect every two weeks, and report five work search contacts for each week you ask to be paid.",
+   "related": [
+    "ra-overpayment",
+    "monthly-income"
+   ],
+   "more_sources": [
+    "https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/after-applying-for-benefits"
+   ]
+  },
+  {
+   "id": "tax-credits",
+   "name": "Tax credits and free tax help",
+   "plain": "The Earned Income Tax Credit helps workers with low to moderate income get a tax break. For the 2026 tax year, the Child Tax Credit is worth up to $2,200 for each qualifying child under 17; with little or no tax owed, up to $1,700 per child may come back as a refund, generally with earned income of at least $2,500.",
+   "source": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit-and-credit-for-other-dependents",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "apply": [
+    {
+     "label": "IRS: Earned Income Tax Credit",
+     "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc"
+    },
+    {
+     "label": "IRS: Child Tax Credit",
+     "url": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit-and-credit-for-other-dependents"
+    },
+    {
+     "label": "Free tax preparation (VITA and TCE)",
+     "url": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers"
+    }
+   ],
+   "note": "You may be able to claim the Child Tax Credit even if you don't normally file a tax return. IRS-certified volunteers prepare basic returns for free, generally for people who make about $70,244 or less, people with disabilities and people who speak limited English.",
+   "related": [
+    "proof-of-benefits"
+   ],
+   "more_sources": [
+    "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc",
+    "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers"
+   ]
+  },
+  {
+   "id": "health-insurance",
+   "name": "Marketplace health insurance",
+   "plain": "HealthCare.gov sells health plans, including low-cost plans based on income. For 2027 coverage, Open Enrollment runs from November 1, 2026 to January 15, 2027: enroll by December 15 for coverage that starts January 1. After January 15, you can enroll only with a Special Enrollment Period, such as after a life event. You can apply for Medicaid or CHIP at any time.",
+   "source": "https://www.healthcare.gov/quick-guide/dates-and-deadlines/",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "apply": [
+    {
+     "label": "HealthCare.gov",
+     "url": "https://www.healthcare.gov/"
+    },
+    {
+     "label": "Dates and deadlines",
+     "url": "https://www.healthcare.gov/quick-guide/dates-and-deadlines/"
+    }
+   ],
+   "related": [
+    "medicaid-ending"
+   ],
+   "more_sources": [
+    "https://www.myflfamilies.com/medicaid"
+   ]
+  },
+  {
+   "id": "student-aid",
+   "name": "Student aid",
+   "plain": "Any student, whatever their income, can fill out the FAFSA to be considered for federal, state and school aid for college, career school or graduate school: grants, scholarships, work-study and loans. You must apply every year. The 2027–28 FAFSA is available.",
+   "source": "https://studentaid.gov/h/apply-for-aid/fafsa",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "apply": [
+    {
+     "label": "Fill out the FAFSA",
+     "url": "https://studentaid.gov/h/apply-for-aid/fafsa"
+    }
+   ],
+   "note": "Some states and schools have their own deadlines. Missing a state deadline does not affect your eligibility for federal student aid.",
+   "related": []
+  },
+  {
+   "id": "veterans",
+   "name": "Veterans benefits",
+   "plain": "VA disability compensation and VA health care each have their own application on VA.gov.",
+   "source": "https://www.va.gov/disability/how-to-file-claim/",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "apply": [
+    {
+     "label": "File a VA disability claim",
+     "url": "https://www.va.gov/disability/how-to-file-claim/"
+    },
+    {
+     "label": "Apply for VA health care",
+     "url": "https://www.va.gov/health-care/how-to-apply/"
+    }
+   ],
+   "note": "For a disability claim you do not have to send evidence, but sending your supporting documents with the claim helps VA process it quickly. VA also reviews your discharge papers and service treatment records.",
+   "related": [
+    "va-debt"
+   ]
+  }
+ ]
+}

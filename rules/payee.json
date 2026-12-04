@@ -1,0 +1,246 @@
+{
+ "table": "payee",
+ "about": "Representative payees: the notice that someone will manage a person's benefits, appeals, misuse, advance designation, and a payee's duties, reports, pay and saved funds.",
+ "rows": [
+  {
+   "id": "notice",
+   "plain": "Before Social Security appoints a payee, it sends a notice that names the payee it chose. You can appeal the decision that you need a payee, the choice of payee, or both, and you can ask to see the evidence for the choice and send more evidence.",
+   "source": "https://www.ecfr.gov/current/title-20/section-404.2030",
+   "effective_from": null,
+   "checked_on": "2026-12-03",
+   "law": [
+    {
+     "cite": "20 CFR 404.2030",
+     "url": "https://www.ecfr.gov/current/title-20/section-404.2030",
+     "program": "t2"
+    },
+    {
+     "cite": "20 CFR 416.630",
+     "url": "https://www.ecfr.gov/current/title-20/section-416.630",
+     "program": "ssi"
+    }
+   ]
+  },
+  {
+   "id": "ten_days",
+   "plain": "If the notice came by mail and you object or appeal within 10 days after it reached you, Social Security waits to make the change until it decides. If you got and signed the notice in a Social Security office, the decision takes effect right away.",
+   "source": "https://www.ecfr.gov/current/title-20/section-404.2030",
+   "effective_from": null,
+   "checked_on": "2026-12-03",
+   "days": 10,
+   "law": [
+    {
+     "cite": "20 CFR 404.2030",
+     "url": "https://www.ecfr.gov/current/title-20/section-404.2030",
+     "program": "t2"
+    },
+    {
+     "cite": "20 CFR 416.630",
+     "url": "https://www.ecfr.gov/current/title-20/section-416.630",
+     "program": "ssi"
+    }
+   ]
+  },
+  {
+   "id": "appealable",
+   "plain": "Whether you need a payee, and who the payee will be, are decisions you can appeal like other Social Security decisions.",
+   "source": "https://www.ecfr.gov/current/title-20/section-404.902",
+   "effective_from": null,
+   "checked_on": "2026-12-03",
+   "law": [
+    {
+     "cite": "20 CFR 404.902(o) and (q)",
+     "url": "https://www.ecfr.gov/current/title-20/section-404.902",
+     "program": "t2"
+    },
+    {
+     "cite": "20 CFR 416.1402(d) and (e)",
+     "url": "https://www.ecfr.gov/current/title-20/section-416.1402",
+     "program": "ssi"
+    }
+   ]
+  },
+  {
+   "id": "disagree",
+   "plain": "You have 60 days to appeal the decision that you need a representative payee, or the person or organization chosen. Contact your local Social Security office or call 1-800-772-1213.",
+   "source": "https://www.ssa.gov/payee/faqbene.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "investigate",
+   "plain": "If Social Security thinks you cannot handle your money, it looks into it first and keeps paying you directly until it decides.",
+   "source": "https://www.ssa.gov/payee/faqbene.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "not_payee",
+   "plain": "Power of attorney, being an authorized representative, or a joint bank account does not make someone a payee. A payee must apply and be appointed by Social Security.",
+   "source": "https://www.ssa.gov/payee/faqbene.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "choose",
+   "plain": "Social Security tries to choose someone who knows you, sees you often and wants to help. If there is someone you would like as your payee, tell Social Security and it will consider your wish.",
+   "source": "https://www.ssa.gov/payee/faqbene.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "own",
+   "plain": "You have the right to get your own payments unless Social Security believes you cannot manage them. If you have a payee because of a physical or mental disability, you must show you can now handle your money, for example with a doctor's statement that your condition has changed, an official copy of a court order, or other evidence.",
+   "source": "https://www.ssa.gov/payee/faqbene.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "own_review",
+   "plain": "If Social Security believes your condition has improved so that you no longer need a payee, it may look again at whether you still qualify for disability payments.",
+   "source": "https://www.ssa.gov/payee/faqbene.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "duties_bene",
+   "plain": "Your payee must use your benefits for your needs, such as food, shelter, clothes, medical care and personal comfort items, and must give Social Security a written account of how your money was spent if asked.",
+   "source": "https://www.ssa.gov/payee/faqbene.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "money",
+   "plain": "If you think your payee does not give you enough money, talk with your payee. Your payee should show you how much you get and how much is spent on your needs, and then talk with you about how to use any money left over.",
+   "source": "https://www.ssa.gov/payee/faqbene.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "misuse",
+   "plain": "If you think your payee is misusing your benefits, tell Social Security right away. It investigates, decides whether misuse happened, and sends you a letter. If it finds misuse, it may choose a new payee or pay you directly, and it acts to get the misused money back.",
+   "source": "https://www.ssa.gov/payee/faqbene.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "advance",
+   "plain": "You can name up to three people in advance who could serve as your payee if you ever need one. Social Security considers them first but still checks that they are suitable. It is optional, is not power of attorney, and you can change or withdraw it at any time. Do it in my Social Security, by calling 1-800-772-1213 (TTY 1-800-325-0778), or at your local office.",
+   "source": "https://www.ssa.gov/payee/advance_designation.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "advance_notice",
+   "plain": "If you name people in advance, Social Security sends you a notice each year that lists them.",
+   "source": "https://www.ssa.gov/payee/advance_designation.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "report_who",
+   "plain": "Social Security mails a yearly Representative Payee Report to payees who must file one. Parents and legal guardians who live with a minor child beneficiary, parents who live with a disabled adult beneficiary, and spouses of beneficiaries do not have to file it.",
+   "source": "https://www.ssa.gov/payee/faqrep.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "records",
+   "plain": "Every payee must keep records of the payments received and how they were spent or saved, and show them to Social Security if asked, even a payee who does not file the yearly report.",
+   "source": "https://www.ssa.gov/payee/faqrep.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "report_online",
+   "plain": "A payee 18 or older can complete the report online, using the paper report that came in the mail. It takes about 15 minutes, must be done in one sitting, and gives you a confirmation number. A payee under 18 must send back the paper report. Organizations file through Business Services Online.",
+   "source": "https://www.ssa.gov/payee/form/index.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "report_two",
+   "plain": "If you get two report forms in one year, the person gets benefits on two Social Security numbers. Answer each form.",
+   "source": "https://www.ssa.gov/payee/faqrep.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "report_lost",
+   "plain": "If you lost the report, call 1-800-772-1213 between 8:00 a.m. and 5:30 p.m. on business days, or contact your local office, to get another one.",
+   "source": "https://www.ssa.gov/payee/faqrep.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "events",
+   "plain": "A payee must report these as soon as possible: the person dies, moves, marries, starts or stops work even for small earnings, has a disability that improves, starts getting another government benefit or that benefit changes, plans to leave the U.S. for 30 days or more, is imprisoned for a crime with a sentence of over one month, or is committed to an institution by court order for a crime committed because of a mental impairment; custody of a child beneficiary changes or a child is adopted; a child's parents divorce; you can no longer be payee; or the person no longer needs a payee.",
+   "source": "https://www.ssa.gov/payee/faqrep.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "events_ssi",
+   "plain": "For SSI, also report: a move to or from a hospital, nursing home or other institution; a married person separating or moving back together; anyone moving in or out of the home; any change in income or resources; and countable resources over $2,000 ($3,000 for a couple).",
+   "source": "https://www.ssa.gov/payee/faqrep.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "stop",
+   "plain": "If you will no longer be the payee, tell Social Security right away. You must return the person's saved benefits, including interest and any cash on hand, to Social Security, which gives them to the new payee or to the person.",
+   "source": "https://www.ssa.gov/kc/rp_cf.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "died_saved",
+   "plain": "When the person dies, the benefits you saved for them, with any interest, belong to their estate. Give them to the legal representative of the estate, not to Social Security. If there is no legal representative, contact the state probate court, or the state agency that handles estates, for instructions.",
+   "source": "https://www.ssa.gov/OP_Home/handbook/handbook.16/handbook-1622.html",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "no_fee",
+   "plain": "A person serving as payee may not charge a fee. Only some organizations that Social Security approves in writing may collect a fee.",
+   "source": "https://www.ssa.gov/payee/faqrep.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "out_of_pocket",
+   "plain": "You may pay yourself back from the benefits for reasonable, actual out-of-pocket costs you paid for the person, such as cab fare, mileage or tolls to a doctor's appointment, postage for their bills, or money order fees. Keep records. For other costs that are not for the person's current or expected needs, get Social Security's approval first. You cannot pay yourself back for overhead such as your own rent, utilities or office supplies.",
+   "source": "https://www.ssa.gov/payee/faqrep.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "cannot",
+   "plain": "A payee cannot use the person's money for the payee's own expenses, put the person's benefits in the payee's or anyone else's account, keep saved funds after no longer being payee, or charge the person for services without Social Security's approval.",
+   "source": "https://www.ssa.gov/payee/faqrep.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "lump",
+   "plain": "With a large past-due payment, meet the person's current needs first, then spend on things that improve their daily living or medical care. You may pay the person's debts, but if you are the person they owe, Social Security must approve it. Save what is left for the person.",
+   "source": "https://www.ssa.gov/payee/faqrep.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "dedicated",
+   "plain": "For a blind or disabled child on SSI, certain past-due SSI payments covering more than six months must go into a separate dedicated account, which may be used only for certain expenses mainly related to the child's disability. A payee who spends it on anything else must repay it from their own money.",
+   "source": "https://www.ssa.gov/payee/faqrep.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  },
+  {
+   "id": "use",
+   "plain": "Use benefits for current needs such as food, clothing, shelter, utilities, medical and dental care and personal comfort items, or for needs you can reasonably expect, and save what is not needed.",
+   "source": "https://www.ssa.gov/payee/faqrep.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-03"
+  }
+ ]
+}

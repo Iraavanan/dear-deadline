@@ -553,6 +553,85 @@
           cierreEn(r, volver, "other-programs"));
       }
     }),
+    "prueba-de-beneficios": herramienta({
+      api: "proof-of-benefits", boton: "Ver cómo obtenerla", titulo: "Obtener prueba de mis beneficios",
+      entrada: "Un dueño de vivienda, un prestamista u otro programa le pide prueba de su Seguro Social, SSI o Medicare. Vea la manera más rápida de obtener la carta que usa el Seguro Social para esto, y cuánto tarda una por correo.",
+      dibujar: function (s, p) {
+        return [opciones("need", "¿Qué necesita?", [["income", "Prueba de mis beneficios"], ["medicare", "Prueba de mi Medicare"], ["applied", "Prueba de que solicité beneficios"],
+            ["never", "Prueba de que nunca he recibido beneficios"], ["tax", "Mi formulario de impuestos SSA-1099"]], s.need, p),
+          opciones("who", "¿De quién es la prueba?", [["self", "Mía"], ["payee", "De alguien de quien soy representante de beneficiario"], ["other", "De otra persona, como mi cónyuge, mi padre o madre, o mi hijo"]], s.who || "self", p),
+          opciones("program", "¿Qué recibe la persona del Seguro Social?", [["ss", "Seguro Social (jubilación, incapacidad o sobrevivientes)"], ["ssi", "SSI"], ["both", "Los dos"], ["none", "Nada todavía"]], s.program, p),
+          campo("need_by", "Fecha para la que la necesita", "Opcional.", "date", s.need_by, p)];
+      },
+      leer: function () { return { need: elegido("need"), who: elegido("who"), program: elegido("program"), need_by: valor("need_by") }; },
+      ejemplo: function () { return { need: "income", who: "self", program: "ss", need_by: en(5) }; },
+      resultado: function (r, volver) {
+        mostrar(h("h1", { class: "long", text: r.headline }),
+          r.ways.length ? [h("h2", { text: "Maneras de obtenerla" }), h("ul", {}, r.ways.map(function (w) { return h("li", {}, h("b", { text: w.title + ": " }), w.text + " ", enlace(w.source, "Fuente (en inglés)")); }))] : null,
+          r.mail_by_long ? tabla([["Si la pide hoy por correo, deberían enviarla a más tardar el", r.mail_by_long]].concat(r.need_by_long ? [["La necesita para el", r.need_by_long]] : [])) : null,
+          r.steps.length ? [h("h2", { text: "Qué hacer" }), pasos(r.steps)] : null,
+          r.notes.length ? [h("h2", { text: "Bueno saber" }), h("ul", {}, r.notes.map(function (n) { return h("li", { text: n }); }))] : null,
+          cierreEn(r, volver, "proof-of-benefits"));
+      }
+    }),
+    "representante": herramienta({
+      api: "payee", boton: "Ver qué hacer", titulo: "Ayuda con un representante de beneficiario",
+      entrada: "Un representante de beneficiario (representative payee) es una persona u organización que el Seguro Social elige para recibir y manejar los beneficios de alguien. Si usted tiene un representante o es uno, vea sus fechas, sus derechos y qué hacer.",
+      dibujar: function (s, p) {
+        return [opciones("topic", "¿Con qué necesita ayuda?", [["notice", "Recibí una carta que dice que alguien manejará mis beneficios"], ["own", "Quiero volver a manejar mi propio dinero"],
+            ["change", "Quiero otro representante"], ["misuse", "Creo que mi representante usa mal mi dinero"], ["money", "Mi representante no me da suficiente dinero"],
+            ["plan", "Quiero elegir un representante por adelantado, por si algún día lo necesito"], ["report", "Soy representante: recibí el informe anual (Representative Payee Report)"],
+            ["changes", "Soy representante: ¿qué tengo que informar?"], ["stop", "Soy representante y quiero dejar de serlo"], ["died", "Soy representante y la persona murió"],
+            ["pay_self", "Soy representante: ¿me pueden pagar, o puedo reembolsarme?"], ["backpay", "Soy representante: la persona recibió un pago atrasado grande"]], s.topic, p),
+          opciones("program", "¿Qué recibe la persona?", [["ss", "Seguro Social (jubilación, incapacidad o sobrevivientes)"], ["ssi", "SSI"], ["both", "Los dos"]], s.program, p),
+          campo("letter_date", "Fecha impresa en la carta", "Solo si recibió una carta que dice que alguien manejará sus beneficios.", "date", s.letter_date, p),
+          campo("arrived", "Día en que le llegó la carta", "Opcional. Déjelo en blanco si no está seguro.", "date", s.arrived, p)];
+      },
+      leer: function () { return { topic: elegido("topic"), program: elegido("program"), letter_date: valor("letter_date"), arrived: valor("arrived") }; },
+      ejemplo: function () { return { topic: "notice", program: "ssi", letter_date: hace(3) }; },
+      resultado: function (r, volver) {
+        mostrar(h("h1", { class: "long", text: r.headline }), fechasEn(r.dates),
+          h("h2", { text: "Qué hacer" }), pasos(r.steps),
+          h("h2", { text: "Lo que dicen las reglas" }), h("ul", {}, r.facts.map(function (f) { return h("li", { text: f }); })),
+          cierreEn(r, volver, "payee"));
+      }
+    }),
+    "ingreso-mensual": herramienta({
+      api: "monthly-income", boton: "Ver la cantidad mensual", titulo: "Ingreso mensual de mi pago",
+      entrada: "El SNAP, el SSI y la vivienda piden los ingresos por mes, pero el pago llega cada semana, cada dos semanas o dos veces al mes. Vea la cantidad mensual que da la regla del SNAP, el mes promedio de un año, y los cheques que el SSI cuenta en un mes.",
+      dibujar: function (s, p) {
+        return [campo("pay", "Pago de un cheque, antes de impuestos", "La cantidad bruta de su talón de pago.", "text", s.pay, p),
+          opciones("often", "¿Cada cuánto le pagan?", [["weekly", "Cada semana"], ["biweekly", "Cada dos semanas"], ["semimonthly", "Dos veces al mes"], ["monthly", "Una vez al mes"]], s.often, p),
+          campo("month", "Un mes para contar los cheques, para el SSI", "Opcional.", "month", s.month, p),
+          campo("payday", "Fecha de un día de pago", "Se necesita para contar los cheques semanales o de cada dos semanas en un mes.", "date", s.payday, p)];
+      },
+      leer: function () { return { pay: valor("pay"), often: elegido("often"), month: valor("month"), payday: valor("payday") }; },
+      ejemplo: function () { var d = new Date(), m = new Date(d.getFullYear(), d.getMonth() + 1, 1); return { pay: "612.50", often: "biweekly", month: m.getFullYear() + "-" + String(m.getMonth() + 1).padStart(2, "0"), payday: en(0) }; },
+      resultado: function (r, volver) {
+        mostrar(h("h1", { class: "long", text: r.headline }),
+          h("ul", {}, r.lines.map(function (l) { return h("li", { text: l }); })),
+          r.month_paydays_long ? h("p", { class: "small", text: "Días de pago en " + r.month_label + ": " + r.month_paydays_long.join(", ") + "." }) : null,
+          cierreEn(r, volver, "monthly-income"));
+      }
+    }),
+    "contador-de-dias": herramienta({
+      api: "day-count", boton: "Contar los días", titulo: "Contador de días",
+      entrada: "Cuente desde la fecha de una carta: qué fecha cae 10, 30, 60 o 90 días después, en días corridos o días hábiles, o cuántos días hay entre dos fechas. Se nombran los fines de semana y los feriados federales.",
+      dibujar: function (s, p) {
+        return [campo("start", "Fecha de inicio", "Muchas veces es la fecha impresa en la carta.", "date", s.start, p),
+          campo("days", "Número de días", "Por ejemplo 10, 30, 60 o 90.", "text", s.days, p),
+          opciones("kind", "Contar", [["calendar", "Días corridos (todos los días)"], ["business", "Días hábiles (lunes a viernes, sin feriados federales)"]], s.kind || "calendar", p),
+          campo("end", "O una segunda fecha, para contar los días entre las dos", "Opcional.", "date", s.end, p)];
+      },
+      leer: function () { return { start: valor("start"), days: valor("days"), kind: elegido("kind"), end: valor("end") }; },
+      ejemplo: function () { return { start: hace(6), days: "60", kind: "calendar" }; },
+      resultado: function (r, volver) {
+        mostrar(h("h1", { class: "long", text: r.headline }),
+          r.weekday ? h("p", { text: "Es " + r.weekday + (r.days_from_today >= 0 ? ", dentro de " + r.days_from_today + " días." : ", hace " + (-r.days_from_today) + " días.") }) : null,
+          h("ul", {}, r.notes.map(function (n) { return h("li", { text: n }); })),
+          cierreEn(r, volver, "day-counter"));
+      }
+    }),
     "costos-medicare": herramienta({
       api: "medicare-costs", boton: "Comparar con los límites", titulo: "¿Podría un programa pagar mis costos de Medicare?",
       entrada: "Los Programas de Ahorros de Medicare pueden pagar su prima de la Parte B, y a veces mucho más. La Ayuda Adicional (Extra Help) reduce el costo de los medicamentos. Muchas personas que califican nunca solicitan. Compare sus cifras con los límites de 2026.",

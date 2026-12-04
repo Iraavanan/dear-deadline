@@ -1,0 +1,55 @@
+{
+ "table": "income",
+ "about": "How SNAP and SSI turn pay into a monthly amount.",
+ "rows": [
+  {
+   "id": "snap_convert",
+   "plain": "For SNAP, when a full month's pay is expected but it comes weekly or every two weeks, the state turns it into a monthly amount by multiplying weekly pay by 4.3 and pay every two weeks by 2.15. The state may instead use its own conversion standard, or the exact amount expected each month.",
+   "source": "https://www.ecfr.gov/current/title-7/section-273.10#p-273.10(c)(2)",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "weekly": 4.3,
+   "biweekly": 2.15,
+   "law": [
+    {
+     "cite": "7 CFR 273.10(c)(2)(i)",
+     "url": "https://www.ecfr.gov/current/title-7/section-273.10#p-273.10(c)(2)(i)",
+     "program": "snap"
+    }
+   ]
+  },
+  {
+   "id": "snap_steady",
+   "plain": "For SNAP, income paid monthly or twice a month is not changed just because pay dates, weekends or holidays put an extra payment in a month.",
+   "source": "https://www.ecfr.gov/current/title-7/section-273.10#p-273.10(c)(2)",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "law": [
+    {
+     "cite": "7 CFR 273.10(c)(2)(iii)",
+     "url": "https://www.ecfr.gov/current/title-7/section-273.10#p-273.10(c)(2)(iii)",
+     "program": "snap"
+    }
+   ]
+  },
+  {
+   "id": "ssi_month",
+   "plain": "For SSI, wages are counted in the month you receive them, and they are counted before any deductions.",
+   "source": "https://www.ecfr.gov/current/title-20/section-416.1111",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "law": [
+    {
+     "cite": "20 CFR 416.1110(a)",
+     "url": "https://www.ecfr.gov/current/title-20/section-416.1110",
+     "program": "ssi"
+    },
+    {
+     "cite": "20 CFR 416.1111(a)",
+     "url": "https://www.ecfr.gov/current/title-20/section-416.1111",
+     "program": "ssi"
+    }
+   ]
+  }
+ ]
+}

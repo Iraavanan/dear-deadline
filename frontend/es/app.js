@@ -79,9 +79,35 @@
     "ra-overpayment": "Florida dice que me pagó desempleo de más", "voucher-ending": "Me van a quitar mi vale de vivienda (Sección 8)", "estate-recovery": "Medicaid pide dinero de la sucesión de un familiar",
     "partb-late": "No me inscribí a tiempo en la Parte B de Medicare", "fairness-act": "Tengo una pensión pública. ¿Cambió mi Seguro Social?",
     "benefit-math": "Revisar cómo calcularon mi beneficio de jubilación",
-    "notice-code": "Look up the number on my letter", "earn-more": "If I earn more, what happens to my benefits?",
-    "no-answer": "I sent something and nobody answered", "other-programs": "Other help I may qualify for"
+    "notice-code": "Buscar el número de mi carta", "earn-more": "Si gano más, ¿qué pasa con mis beneficios?",
+    "no-answer": "Envié algo y nadie me contestó", "other-programs": "Otras ayudas para las que podría calificar",
+    "proof-of-benefits": "Obtener prueba de mis beneficios", "payee": "Ayuda con un representante de beneficiario",
+    "black-out": "Tapar datos privados", "photos-to-pdf": "Hacer un solo PDF con mis fotos", "shrink-file": "Achicar un archivo al límite para subirlo",
+    "monthly-income": "Ingreso mensual de mi pago", "payee-log": "Registro de gastos del representante de beneficiario", "cover-sheet": "Hoja de presentación para fax o correo", "day-counter": "Contador de días",
+    "my-benefits": "Mis beneficios", "rent-check": "Revisar cómo calcularon mi renta de vivienda", "utility-shutoff": "Me pueden cortar la luz o el gas",
+    "wic-practice": "Practicar una primera compra con WIC"
   };
+  /* Program guides: who each program is for and where to apply. The facts and links come from rules/programs.json. */
+  var GUIDES = [
+    { id: "snap", name: "SNAP: ayuda para comida", line: "Money each month for groceries on an EBT card. Florida: apply through ACCESS.", keys: "snap food stamps ebt groceries access apply" },
+    { id: "medicaid", name: "Medicaid", line: "Free or low-cost health coverage. Florida: apply through ACCESS; children may get KidCare.", keys: "medicaid health coverage kidcare access apply" },
+    { id: "social-security", name: "Seguro Social: jubilación, sobrevivientes e incapacidad", line: "Monthly benefits based on work: when and how to apply.", keys: "social security retirement survivors disability ssdi apply" },
+    { id: "ssi", name: "SSI", line: "Monthly payments for people 65 or older, blind or disabled, with little income and few resources.", keys: "ssi supplemental security income apply disability" },
+    { id: "medicare", name: "Medicare", line: "Health insurance at 65 or after disability benefits: when to sign up and help with costs.", keys: "medicare sign up enroll part a part b extra help savings" },
+    { id: "housing", name: "Ayuda para la vivienda", line: "Housing Choice Vouchers and public housing: where to apply and how waiting lists work.", keys: "housing section 8 voucher public housing rent apply waiting list pha" },
+    { id: "energy", name: "Ayuda con las facturas de energía", line: "LIHEAP: help paying heating, cooling and crisis energy bills. Florida: through local agencies.", keys: "liheap energy electric bill heating cooling utility help apply" },
+    { id: "phone", name: "Descuento de teléfono e internet", line: "Lifeline: a monthly discount on phone or internet for people on certain programs or with low income.", keys: "lifeline phone internet discount broadband" },
+    { id: "wic", name: "WIC", line: "Food, nutrition help and breastfeeding support for pregnant women, new mothers, babies and children under 5.", keys: "wic women infants children formula pregnant baby" },
+    { id: "school-meals", name: "Comidas escolares gratis o a precio reducido", line: "Meals at school for children in families with low income or on SNAP.", keys: "school meals lunch breakfast free reduced price children" },
+    { id: "child-care", name: "Ayuda para pagar el cuidado de niños", line: "Florida School Readiness and VPK: where to apply.", keys: "child care daycare school readiness vpk subsidy" },
+    { id: "unemployment", name: "Desempleo", line: "Florida Reemployment Assistance: who can apply and how.", keys: "unemployment reemployment assistance job lost laid off florida" },
+    { id: "tax-credits", name: "Créditos de impuestos y ayuda gratis con los impuestos", line: "The Earned Income Tax Credit, the Child Tax Credit and free tax preparation.", keys: "eitc earned income tax credit child tax credit free tax help vita refund" },
+    { id: "health-insurance", name: "Seguro médico del Mercado", line: "Plans at HealthCare.gov, with savings based on income, and when you can sign up.", keys: "healthcare.gov marketplace obamacare aca health insurance plan" },
+    { id: "student-aid", name: "Ayuda para estudiar", line: "The FAFSA for federal grants, work-study and loans for college or career school.", keys: "fafsa pell grant student aid college financial aid" },
+    { id: "veterans", name: "Beneficios para veteranos", line: "VA health care, disability compensation and pension: where to apply.", keys: "va veterans benefits disability compensation pension health care" }
+  ];
+  GUIDES.forEach(function (g) { NAMES["program/" + g.id] = g.name; });
+  function guideWay(g) { var f = function () { location.hash = "program/" + g.id; }; f.where = "program/" + g.id; return way(g.name, g.line, f, null, null, g.keys); }
   var RELATED = {
     "overpayment": ["withholding", "check-amount", "notice-check"], "check-amount": ["overpayment", "notice-check"], "notice-check": ["overpayment", "check-amount"],
     "withholding": ["overpayment", "ssa-call"], "disability-ended": ["decision-appeal", "disability-wait"], "decision-appeal": ["disability-wait", "helper-permission"],
@@ -101,7 +127,8 @@
     "partb-late": ["medicare-costs", "medicare-irmaa"], "fairness-act": ["amount-changed", "ssa-call"],
     "benefit-math": ["earnings-record", "amount-changed"],
     "notice-code": ["find-letter", "medicare-letter"], "earn-more": ["work-check", "report-change", "other-programs"],
-    "no-answer": ["filed", "ssa-call", "helper-permission"], "other-programs": ["medicare-costs", "earn-more"]
+    "no-answer": ["filed", "ssa-call", "helper-permission"], "other-programs": ["medicare-costs", "earn-more"],
+    "proof-of-benefits": ["asked-again", "renewal"], "payee": ["helper-permission", "report-change"]
   };
   function related() {
     var where = (location.hash || "").replace(/^#/, "").split("/")[0], list = RELATED[where === "letter" ? "medicare-letter" : where];
@@ -326,8 +353,77 @@
 
   /* `due` is how long the letter gives, shown in marker; `plain` shows it without the marker. */
   function way(title, text, fn, due, plain, keys) {
-    return h("li", { "data-keys": ((keys || "") + " " + title + " " + text).toLowerCase() }, h("button", { class: "way", type: "button", on: { click: fn } },
-      h("b", { text: title }), h("span", { text: text }), due ? h("small", { class: plain ? "none" : null, text: due }) : null, h("i", { "aria-hidden": "true", text: "›" })));
+    var where = fn && fn.where;
+    return h("li", { "data-keys": ((keys || "") + " " + title + " " + text).toLowerCase(), "data-go": where || null, "data-programs": where ? (TAGS[where] || []).join(" ") : null },
+      h("button", { class: "way", type: "button", on: { click: fn } },
+        h("b", { text: title }), h("span", { text: text }), due ? h("small", { class: plain ? "none" : null, text: due }) : null, h("i", { "aria-hidden": "true", text: "›" })),
+      where && NAMES[where] ? star(where, title) : null);
+  }
+
+  /* ---- The hub: programs to filter by, saved helpers and recently used ones. Kept only in this browser. */
+  var PROGRAMS = [["all", "Everything"], ["ssa", "Social Security and SSI"], ["medicare", "Medicare"], ["medicaid", "Medicaid and health coverage"], ["snap", "SNAP: ayuda para comida"],
+    ["housing", "Housing"], ["energy", "Energy and phone"], ["family", "WIC, child care and school meals"], ["work", "Work and unemployment"], ["tax", "Taxes and credits"],
+    ["school", "Ayuda para estudiar"], ["va", "Veterans"], ["paperwork", "Paperwork tools"]];
+  var TAGS = {};
+  [["ssa", "after-death amount-changed benefit-math benefit-offset check-amount decision-appeal disability-ended disability-review disability-wait earnings-record fairness-act find-letter late-appeal locked-out notice-check overpayment payee payment-missing proof-of-benefits ssa-call ssi-help ssi-limit withholding work-check work-restart report-change earn-more helper-permission is-it-real no-answer filed other-programs program/social-security program/ssi"],
+   ["medicare", "medicare-bill medicare-costs medicare-irmaa medicare-letter partb-late plan-appeal is-it-real helper-permission other-programs proof-of-benefits program/medicare"],
+   ["medicaid", "renewal asked-again benefit-hearing paperwork medicaid-ending work-rules hearing-prep hearing-decision estate-recovery helper-permission is-it-real no-answer other-programs filed program/medicaid program/health-insurance"],
+   ["snap", "renewal asked-again benefit-hearing paperwork work-rules missed-interview hearing-prep hearing-decision stolen-snap snap-overpayment earn-more other-programs is-it-real helper-permission no-answer filed monthly-income program/snap"],
+   ["housing", "rent-check voucher-ending fema-proof earn-more is-it-real helper-permission monthly-income program/housing"],
+   ["energy", "utility-shutoff other-programs program/energy program/phone"],
+   ["family", "wic-practice other-programs program/wic program/child-care program/school-meals"],
+   ["work", "ra-overpayment work-check work-rules earn-more work-restart monthly-income program/unemployment"],
+   ["tax", "proof-of-benefits program/tax-credits"],
+   ["school", "program/student-aid"],
+   ["va", "va-debt program/veterans"],
+   ["paperwork", "black-out photos-to-pdf shrink-file monthly-income payee-log cover-sheet day-counter helper-board filed no-answer proof-of-benefits my-benefits"]
+  ].forEach(function (g) { g[1].split(" ").forEach(function (w) { (TAGS[w] = TAGS[w] || []).push(g[0]); }); });
+
+  function kept(key) { try { var v = JSON.parse(localStorage.getItem(key) || "[]"); return Array.isArray(v) ? v.filter(function (w) { return typeof w === "string" && NAMES[w]; }) : []; } catch (e) { return []; } }
+  function keep(key, list) { try { localStorage.setItem(key, JSON.stringify(list)); return true; } catch (e) { return false; } }
+  function star(where, title) {
+    var on = kept("dd.saved").indexOf(where) >= 0;
+    return h("button", { class: "fav", type: "button", "aria-pressed": String(on), "aria-label": (on ? "Remove from saved helpers: " : "Save this helper: ") + title,
+      title: on ? "Saved" : "Guardar", text: on ? "\u2605" : "\u2606", on: { click: function (ev) {
+        var list = kept("dd.saved"), i = list.indexOf(where), b = ev.currentTarget;
+        if (i >= 0) list.splice(i, 1); else list.unshift(where);
+        keep("dd.saved", list.slice(0, 24));
+        var now = list.indexOf(where) >= 0;
+        b.setAttribute("aria-pressed", String(now)); b.textContent = now ? "\u2605" : "\u2606"; b.title = now ? "Saved" : "Guardar";
+        b.setAttribute("aria-label", (now ? "Remove from saved helpers: " : "Save this helper: ") + title);
+        var box = document.getElementById("mine"); if (box) box.replaceWith(mine());
+      } } });
+  }
+  function remember(where) {
+    if (!NAMES[where]) return;
+    var list = kept("dd.recent").filter(function (w) { return w !== where; });
+    list.unshift(where); keep("dd.recent", list.slice(0, 6));
+  }
+  function mine() {
+    var saved = kept("dd.saved"), recent = kept("dd.recent").filter(function (w) { return saved.indexOf(w) < 0; });
+    var link = function (w) { return h("li", {}, h("a", { href: "#" + w, text: NAMES[w] })); };
+    return h("div", { id: "mine", class: "mine" },
+      h("p", { class: "mine-top" }, h("a", { class: "mine-page", href: "#my-benefits", text: "Mis beneficios" }),
+        h("span", { class: "small", text: " Your programs, dates and papers in one list, kept only on this device." })),
+      saved.length ? [h("p", { class: "group-small", text: "Saved helpers" }), h("ul", { class: "mine-list" }, saved.map(link))] : null,
+      recent.length ? [h("p", { class: "group-small", text: "Recently used" }), h("ul", { class: "mine-list" }, recent.map(link))] : null);
+  }
+  function programChips() {
+    function pick(id) {
+      var root = document.querySelector(".help"), n = 0;
+      document.querySelectorAll(".chips button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-p") === id)); });
+      var box = document.getElementById("finder"); if (box && box.value) { box.value = ""; }
+      root.classList.toggle("searching", id !== "all");
+      root.querySelectorAll(".ways li[data-keys]").forEach(function (li) {
+        var hit = id !== "all" && (" " + (li.getAttribute("data-programs") || "") + " ").indexOf(" " + id + " ") >= 0;
+        li.classList.toggle("hit", hit); if (hit) n += 1;
+      });
+      root.querySelectorAll(".band").forEach(function (b) { b.classList.toggle("nohit", id !== "all" && !b.querySelector("li.hit")); });
+      var st = document.querySelector(".finder-status");
+      if (st) st.textContent = id === "all" ? "" : n + " helper" + (n === 1 ? "" : "s") + " and guides for " + PROGRAMS.filter(function (p) { return p[0] === id; })[0][1] + ".";
+    }
+    return h("div", { class: "chips", role: "group", "aria-label": "Show the helpers for one program" },
+      PROGRAMS.map(function (p) { return h("button", { type: "button", "data-p": p[0], "aria-pressed": String(p[0] === "all"), text: p[1], on: { click: function () { pick(p[0]); } } }); }));
   }
 
   /* Home, in two parts. First, what this site does and how it helps, with one arrow down.
@@ -336,7 +432,7 @@
     if (ES) { location.href = ES.home; return; }
     reset(); updateDatebar();
     if (location.hash) history.replaceState(null, "", location.pathname);
-    var go = function (where) { return function () { location.hash = where; }; };
+    var go = function (where) { var f = function () { location.hash = where; }; f.where = where; return f; };
     show(
       h("section", { class: "hero", "aria-labelledby": "hero-title" },
         h("div", { class: "hero-text" },
@@ -366,7 +462,9 @@
         h("h2", { id: "help-with", tabindex: "-1", text: "What do you need help with?" }),
         h("p", { class: "help-lead", text: "Search with a word from your letter, or pick the card that matches your situation. Where a letter gives you a set time to act, the time is marked on its card." }),
         finder(),
-        h("p", { class: "code-find" }, "Have a form or notice number, like SSA-632 or CMS-10003? ", h("a", { href: "#notice-code", text: "Look up the number on my letter" })),
+        h("p", { class: "code-find" }, "Have a form or notice number, like SSA-632 or CMS-10003? ", h("a", { href: "#notice-code", text: "Buscar el número de mi carta" })),
+        programChips(),
+        mine(),
         h("div", { class: "bands" },
           band("ssa", "I have a letter from Social Security", [
               way("It says I was paid too much", "An overpayment notice asking for money back.", go("overpayment"), "30 and 60 days", null, "overpayment overpaid owe repay money back waiver reconsideration"),
@@ -391,7 +489,9 @@
               way("Murió alguien que recibía beneficios", "Which payments to send back, the $255 payment, survivors benefits and who to tell.", go("after-death"), null, null, "death died passed away spouse widow funeral lump sum 255 survivor return payment"),
               way("Revisar cómo calcularon mi beneficio de jubilación", "For a retirement benefit that started in 2026: enter your earnings and see each step of the calculation beside your award letter.", go("benefit-math"), null, null, "retirement benefit calculation math check award letter pia aime earnings record amount wrong how much worked out"),
               way("Me enviaron un formulario de revisión de incapacidad", "The short or long review form: what to send, what to keep, and what happens if it is not returned.", go("disability-review"), null, null, "cdr continuing disability review ssa-455 ssa-454 update report medical review form"),
-              way("Tengo una pensión pública. ¿Cambió mi Seguro Social?", "The 2025 law that ended two reductions for teachers, public workers and their spouses: what to check.", go("fairness-act"), null, null, "fairness act wep gpo windfall elimination government pension offset teacher police firefighter retroactive back pay")
+              way("Tengo una pensión pública. ¿Cambió mi Seguro Social?", "The 2025 law that ended two reductions for teachers, public workers and their spouses: what to check.", go("fairness-act"), null, null, "fairness act wep gpo windfall elimination government pension offset teacher police firefighter retroactive back pay"),
+              way("Obtener prueba de mis beneficios", "A landlord, lender or program wants proof of income: the benefit verification letter, the fastest way to get it, and the SSA-1099.", go("proof-of-benefits"), null, null, "proof of income benefit verification letter budget letter award letter landlord loan housing ssa-1099 1099 tax"),
+              way("Ayuda con un representante de beneficiario", "Someone will manage your benefits, or you manage someone's: the dates to object, your rights, reports and saved money.", go("payee"), "10 and 60 days", null, "representative payee rep payee manage benefits misuse ssa-11 ssa-623 accounting report advance designation")
             ]),
           h("div", { class: "band band-med", "data-band": "med" },
             h("p", { class: "group", text: "I have a letter about Medicare" }),
@@ -419,8 +519,8 @@
               way("Prepararme para mi audiencia", "Put what the agency says beside your evidence and one question, in a one-page outline.", go("hearing-prep"), null, null, "hearing evidence case file outline witness prepare"),
               way("Gané mi audiencia, pero nada cambió", "The date it should have happened by, and a letter asking for the decision to be carried out.", go("hearing-decision"), null, null, "hearing decision won compliance not carried out restore"),
               way("Me robaron mis beneficios de SNAP", "Stop more theft today, lock the card, and a statement for the police report.", go("stolen-snap"), null, null, "ebt card stolen skimming theft fraud lock"),
-              way("Check how my housing rent was worked out", "Voucher or public housing: redo the rent formula, find missing deductions, or see why your rent changed.", go("rent-check"), null, null, "rent housing section 8 voucher hud public housing"),
-              way("My electricity or gas may be shut off", "Florida: who to call today, what to ask, crisis help with the bill, and what to bring.", go("utility-shutoff"), null, null, "electric gas utility shutoff disconnect bill liheap"),
+              way("Revisar cómo calcularon mi renta de vivienda", "Voucher or public housing: redo the rent formula, find missing deductions, or see why your rent changed.", go("rent-check"), null, null, "rent housing section 8 voucher hud public housing"),
+              way("Me pueden cortar la luz o el gas", "Florida: who to call today, what to ask, crisis help with the bill, and what to bring.", go("utility-shutoff"), null, null, "electric gas utility shutoff disconnect bill liheap"),
               way("FEMA pide pruebas de que yo vivía allí", "After a disaster: what the letter may be asking for, which papers can show you lived in the home, and your response date.", go("fema-proof"), null, null, "fema disaster hurricane flood occupancy proof residence home lived"),
               way("El estado dice que me pagó SNAP de más", "The date to ask for a hearing, what can be taken each month, and words for your request.", go("snap-overpayment"), "90 days", null, "snap overpayment claim overissuance owe repay food stamps demand letter ebt recoup"),
               way("Me van a quitar mi vale de vivienda (Sección 8)", "Section 8: the informal hearing, your right to see the file, and a request to hand in.", go("voucher-ending"), "Date on the notice", null, "voucher section 8 termination terminated informal hearing housing authority pha hcv"),
@@ -432,16 +532,28 @@
               way("Trabajo mientras recibo beneficios", "Check whether your pay could lead to an overpayment, before a letter comes.", go("work-check"), null, null, "work earnings job ssdi ssi income pay stubs paycheck"),
               way("I already sent something and I'm waiting", "Keep a record of what you sent, and get questions for your next call.", go("filed"), null, null, "record log sent waiting proof"),
               way("I'm not sure a letter, call or message is real", "Social Security, Medicare, SNAP, Medicaid or housing: check it against the agencies' own warning signs.", go("is-it-real"), null, null, "scam fraud text call real fake"),
-              way("If I earn more, what happens to my benefits?", "A raise or more hours: the estimated change to SSI, SSDI, SNAP and rent, and the limits to watch.", go("earn-more"), null, null, "raise job work hours earn more cliff lose benefits ssi ssdi snap rent sga 1619b"),
-              way("I sent something and nobody answered", "When an answer was due, a follow-up letter, and who can step in, such as your member of Congress.", go("no-answer"), null, null, "no answer no response waiting late follow up status congress ombudsman"),
-              way("Other help I may qualify for", "Food, phone, energy and Medicare help: compare your income with each program's limit.", go("other-programs"), null, null, "other programs qualify eligible lifeline liheap wic snap extra help screener")
+              way("Si gano más, ¿qué pasa con mis beneficios?", "A raise or more hours: the estimated change to SSI, SSDI, SNAP and rent, and the limits to watch.", go("earn-more"), null, null, "raise job work hours earn more cliff lose benefits ssi ssdi snap rent sga 1619b"),
+              way("Envié algo y nadie me contestó", "When an answer was due, a follow-up letter, and who can step in, such as your member of Congress.", go("no-answer"), null, null, "no answer no response waiting late follow up status congress ombudsman"),
+              way("Otras ayudas para las que podría calificar", "Food, phone, energy and Medicare help: compare your income with each program's limit.", go("other-programs"), null, null, "other programs qualify eligible lifeline liheap wic snap extra help screener")
             ], [
               way("¿Estoy por debajo del límite de $2,000 de SSI?", "What may count on the 1st of each month, and what the rules let you leave out.", go("ssi-limit"), null, null, "ssi resources savings bank 2000 able account"),
               way("Algo cambió en mi vida", "See what to report to Social Security and by when, and get the words to report it.", go("report-change"), null, null, "report change move address married income"),
               way("¿Puede alguien hablar con la agencia por mí?", "The form for each program, who signs it, and what a helper can do without one.", go("helper-permission"), null, null, "family helper representative authorize permission caregiver daughter son"),
               way("I help several people with their paperwork", "A deadline board with nicknames only. Saved as a file on your device, never on this site.", go("helper-board"), null, null, "caseworker volunteer board deadlines several people"),
-              way("Practise a first WIC grocery trip", "Two short puzzles with a made-up balance, using Florida WIC's size rules.", go("wic-practice"), null, null, "wic grocery practice")
-            ])),
+              way("Practicar una primera compra con WIC", "Two short puzzles with a made-up balance, using Florida WIC's size rules.", go("wic-practice"), null, null, "wic grocery practice")
+            ]),
+          band("tools", "Paperwork tools", [
+              way("Mis beneficios", "All your programs, renewal dates, deadlines and papers in one list. Kept only on this device.", go("my-benefits"), null, null, "my benefits dashboard list renewal dates documents organize"),
+              way("Tapar datos privados", "Hide your Social Security, claim, card and account numbers on a photo, a PDF or copied text before you share it.", go("black-out"), null, null, "redact hide black out privacy ssn number photo pdf share"),
+              way("Hacer un solo PDF con mis fotos", "Turn photos of pay stubs, bills or an ID into one PDF to upload, email or fax.", go("photos-to-pdf"), null, null, "pdf photos combine merge scan upload pictures pay stubs"),
+              way("Achicar un archivo al límite para subirlo", "Make a PDF or photo smaller so a state portal or email accepts it.", go("shrink-file"), null, null, "compress shrink smaller file size upload limit mb pdf photo"),
+              way("Ingreso mensual de mi pago", "Weekly, every-two-weeks or twice-a-month pay as the monthly amount SNAP, SSI and housing ask for.", go("monthly-income"), null, null, "income monthly pay stub weekly biweekly paycheck wages convert snap ssi housing")
+            ], [
+              way("Contador de días", "What date is 10, 30, 60 or 90 days after the date on a letter, in calendar days or workdays.", go("day-counter"), null, null, "days count deadline calendar business workdays date calculator"),
+              way("Hoja de presentación para fax o correo", "A first page for papers you fax, mail or hand in, so they reach your file.", go("cover-sheet"), null, null, "fax cover sheet mail send papers documents"),
+              way("Registro de gastos del representante de beneficiario", "For a representative payee: what was received, spent and saved, with totals for the yearly report.", go("payee-log"), null, null, "payee log spending ledger accounting report expenses saved")
+            ]),
+          band("programs", "Programs: who they are for and how to apply", GUIDES.slice(0, 6).map(guideWay), GUIDES.slice(6).map(guideWay))),
         h("p", { class: "help-community community-link" }, "Want to hear from people in the same situation? ", h("a", { href: "#community", text: "Talk with others" })),
         h("div", { class: "resume" },
           h("label", { for: "progressfile" }, "Open work you saved earlier", h("span", { class: "hint", text: "A progress file or a record you saved from this site. It is opened on this device." })),
@@ -555,7 +667,10 @@
     if (!state.meta || stale) return;                     // not loaded yet, or the program behind the page is out of date
     var where = location.hash.replace("#", "");
     if (ES && !ES.here[where.split("/")[0]]) { location.replace(ES.elsewhere[where] ? ES.home + "#" + ES.elsewhere[where] : ES.home); return; }
+    remember(where);
     if ((where === "community" || where.indexOf("community/") === 0) && window.Modules && window.Modules.community) window.Modules.community.start(where.split("/")[1]);
+    else if (where === "my-benefits" && window.Modules && window.Modules.mine) window.Modules.mine.start();
+    else if (where.indexOf("program/") === 0 && window.Modules && window.Modules.mine) window.Modules.mine.guide(where.slice(8));
     else if (where === "overpayment") start();
     else if (where === "disability-ended" && window.Modules && window.Modules.cessation) window.Modules.cessation.start();
     else if (where === "work-check" && window.Modules && window.Modules.work) window.Modules.work.start();
@@ -585,6 +700,7 @@
     else if (MOREHELP[where] && window.Modules && window.Modules.morehelp) window.Modules.morehelp[MOREHELP[where]].start();
     else if (where === "benefit-math" && window.Modules && window.Modules.benefitmath) window.Modules.benefitmath.start();
     else if (EXTRAS[where] && window.Modules && window.Modules.extras) window.Modules.extras[EXTRAS[where]].start();
+    else if (window.Modules && window.Modules.tools && Object.prototype.hasOwnProperty.call(window.Modules.tools, where)) window.Modules.tools[where].start();
     else if (where === "wic-practice" && window.Modules && window.Modules.wic) window.Modules.wic.start();
     else if (where === "helper-board" && window.Modules && window.Modules.board) window.Modules.board.start();
     else if (where === "ssi-wages" && window.Modules && window.Modules.worksheets) window.Modules.worksheets.start("wages");
@@ -595,6 +711,14 @@
     else home();
   }
   window.addEventListener("hashchange", route);
+  /* "/" jumps to the search box on the home page, as on many sites. */
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key !== "/" || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    var t = ev.target, tag = t && t.tagName;
+    if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (t && t.isContentEditable)) return;
+    var box = document.getElementById("finder");
+    if (box) { ev.preventDefault(); box.focus(); }
+  });
   var NEXT = { "helper-permission": "permission", "hearing-prep": "hearingPrep", "hearing-decision": "decision", "medicaid-ending": "medicaidEnd" };
   var FIXES = { "medicare-costs": "costs", "stolen-snap": "stolen", "locked-out": "locked", "ssa-call": "calls", "withholding": "withhold", "paperwork": "paperwork" };
   var SSAMORE = { "late-appeal": "late", "payment-missing": "payday", "benefit-offset": "offset", "medicare-irmaa": "irmaa" };
@@ -609,9 +733,9 @@
     "rent-check": "housing", "utility-shutoff": "housing", "benefit-hearing": "hearings", "hearing-prep": "hearings", "hearing-decision": "hearings",
     "after-death": "after-death", "helper-permission": "helping", "helper-board": "helping", "fema-proof": "disaster",
     "snap-overpayment": "snap", "voucher-ending": "housing", "estate-recovery": "after-death", "disability-review": "disability", "partb-late": "medicare", "fairness-act": "payments", "benefit-math": "payments",
-    "earn-more": "disability", "no-answer": "reaching-ssa"
+    "earn-more": "disability", "no-answer": "reaching-ssa", "proof-of-benefits": "reaching-ssa", "payee": "helping"
   };
-  var EXTRAS = { "notice-code": "code", "earn-more": "cliff", "no-answer": "followup", "other-programs": "screener" };
+  var EXTRAS = { "notice-code": "code", "earn-more": "cliff", "no-answer": "followup", "other-programs": "screener", "proof-of-benefits": "proof", "payee": "payee", "monthly-income": "income", "day-counter": "days" };
   var SSALIFE = { "after-death": "died", "work-restart": "restart", "ssi-help": "ssihelp", "amount-changed": "changed" };
   var MOREHELP = { "snap-overpayment": "snap", "va-debt": "va", "disability-review": "review", "ra-overpayment": "ra", "voucher-ending": "voucher", "estate-recovery": "estate",
     "partb-late": "partb", "fairness-act": "fairness" };
@@ -691,7 +815,7 @@
     }
 
     function results(red, found) {
-      var names = { notice_date: "Notice date", overpaid_amount: "Amount", period: "Months covered", benefit_type: "Benefit type" };
+      var names = { notice_date: "Notice date", overpaid_amount: "Cantidad", period: "Months covered", benefit_type: "Benefit type" };
       var list = Object.keys(found).map(function (k) {
         var v = k === "notice_date" ? niceDate(found[k]) : (k === "overpaid_amount" ? money(found[k]) : String(found[k]));
         return h("div", {}, h("dt", { text: names[k] }), h("dd", { text: v }));
@@ -824,7 +948,7 @@
     return h("div", { class: "viewer" },
       h("p", {}, h("b", { text: state.picture.note }), " It is shown here from this device and is not uploaded. Type what you see into the boxes below" + (canRead ? ", or let this device read it" : "") + ". Leave out any Social Security or claim number."),
       pane,
-      row(quiet("Make it bigger", function () { set(1); }), quiet("Make it smaller", function () { set(-1); }),
+      row(quiet("Make it bigger", function () { set(1); }), quiet("Hacerlo más pequeño", function () { set(-1); }),
         pictures && nodes.length === 1 ? quiet("Turn the photo", turnIt) : null, canRead ? go("Read the words on this device", readIt) : null),
       said);
   }
@@ -922,7 +1046,7 @@
             h("p", { class: "small" }, i.rule + " " + i.note + " ", link(i.source, "Fuente"), lawLinks(i.law))));
       })),
       d.advice.map(function (a) { return h("p", { text: a }); }),
-      row(quiet("Add these dates to my calendar", calendarFile)),
+      row(quiet("Agregar estas fechas a mi calendario", calendarFile)),
       h("h2", { text: "How much can be taken each month" }),
       w.stated_on_notice ? h("p", { text: "Your notice says: " + w.stated_on_notice + "." }) : null,
       h("p", {}, h("b", { text: w.action || "Follow the amount on your notice." })),
@@ -1168,6 +1292,6 @@
     trying: trying, sentButton: sentButton, timelineButton: timelineButton, saveProgress: saveProgress, takeResume: takeResume, choice: choice, picked: picked, ticks: ticks, ticked: ticked, draftBox: draftBox, sources: sources, firstProblem: firstProblem, money: money,
     h: h, fill: fill, show: show, api: api, niceDate: niceDate, daysText: daysText, link: link, lawLinks: lawLinks, lawText: lawText, go: go, quiet: quiet, row: row,
     progress: progress, failed: failed, download: download, timeline: timeline, field: field, way: way, count: count, isLate: isLate, otherLetter: otherLetter, setDatebar: setDatebar,
-    home: home, meta: function () { return state.meta; }
+    home: home, meta: function () { return state.meta; }, names: function () { return NAMES; }, guides: function () { return GUIDES; }
   };
 })();

@@ -3730,5 +3730,501 @@
  "screener/ssi_pointer/plain": {
   "en": "SSI pays a monthly amount to people who are 65 or older, blind or disabled and have little income and few resources: generally $2,000 or less for one person and $3,000 for a couple.",
   "es": "El SSI paga una cantidad mensual a personas de 65 años o más, ciegas o con una discapacidad, que tienen pocos ingresos y pocos recursos: por lo general $2,000 o menos para una persona y $3,000 para una pareja."
+ },
+ "proof/what/plain": {
+  "en": "A benefit verification letter, also called a proof of income letter or budget letter, shows that you get Social Security, SSI or Medicare, that you have applied for benefits, or that you have never received benefits or SSI.",
+  "es": "Una carta de verificación de beneficios (benefit verification letter), también llamada carta de prueba de ingresos o carta de presupuesto, muestra que usted recibe Seguro Social, SSI o Medicare, que solicitó beneficios, o que nunca ha recibido beneficios ni SSI."
+ },
+ "proof/uses/plain": {
+  "en": "Loan applications, housing help and other programs that need proof of income often ask for this letter.",
+  "es": "Las solicitudes de préstamo, la ayuda de vivienda y otros programas que necesitan prueba de ingresos suelen pedir esta carta."
+ },
+ "proof/online/plain": {
+  "en": "With a my Social Security account you can view, print and save the letter right away.",
+  "es": "Con una cuenta my Social Security puede ver, imprimir y guardar la carta en seguida."
+ },
+ "proof/phone/plain": {
+  "en": "Social Security's automated phone line, 1-800-772-1213, is open 24 hours a day, 7 days a week, in English and Spanish. When it asks \"How can I help you today?\", say \"proof of income.\" If you are deaf or hard of hearing, call TTY 1-800-325-0778.",
+  "es": "La línea telefónica automática del Seguro Social, 1-800-772-1213, atiende las 24 horas, los 7 días de la semana, en inglés y en español. Cuando le pregunte en qué le puede ayudar, pida una prueba de ingresos (en inglés, \"proof of income\"). Si es sordo o tiene problemas de audición, llame al TTY 1-800-325-0778."
+ },
+ "proof/agents/plain": {
+  "en": "You can also ask for the letter by calling 1-800-772-1213 (TTY 1-800-325-0778), Monday through Friday, 8:00 a.m. to 7:00 p.m. local time.",
+  "es": "También puede pedir la carta llamando al 1-800-772-1213 (TTY 1-800-325-0778), de lunes a viernes, de 8:00 a.m. a 7:00 p.m., hora local."
+ },
+ "proof/mail/plain": {
+  "en": "If you get benefits or have an application pending, you can ask Social Security to mail the letter. It is mailed within 10 business days to the address Social Security has on file.",
+  "es": "Si recibe beneficios o tiene una solicitud pendiente, puede pedir que el Seguro Social le envíe la carta por correo. La envía dentro de 10 días hábiles a la dirección que tiene en sus archivos."
+ },
+ "proof/address/plain": {
+  "en": "Check your mailing address before you ask for a mailed letter. You can change it in my Social Security, but if you get SSI you must contact Social Security to change it.",
+  "es": "Revise su dirección postal antes de pedir la carta por correo. Puede cambiarla en my Social Security, pero si recibe SSI tiene que comunicarse con el Seguro Social para cambiarla."
+ },
+ "proof/other_person/plain": {
+  "en": "You cannot get the letter online for another person, such as a spouse or child, unless you are their representative payee.",
+  "es": "No puede obtener la carta por internet para otra persona, como su cónyuge o un hijo, a menos que sea su representante de beneficiario."
+ },
+ "proof/payee/plain": {
+  "en": "A representative payee can get the letter for the person they are payee for: sign in to my Social Security, open Representative Payee Services, and choose \"Benefit Verification Letter\". A mailed letter goes to the payee's address on file.",
+  "es": "Un representante de beneficiario puede obtener la carta de la persona a la que representa: entre en my Social Security, abra Representative Payee Services y elija \"Benefit Verification Letter\". La carta por correo se envía a la dirección del representante que está en los archivos."
+ },
+ "proof/tax/plain": {
+  "en": "The SSA-1099 shows the Social Security benefits paid to you in a year, for your tax return. You can download it in my Social Security, or call 1-800-772-1213 and say \"ten ninety-nine\" when asked how Social Security can help.",
+  "es": "El SSA-1099 muestra los beneficios del Seguro Social que se le pagaron en un año, para su declaración de impuestos. Puede descargarlo en my Social Security, o llamar al 1-800-772-1213 y decir \"ten ninety-nine\" cuando le pregunten en qué le puede ayudar el Seguro Social."
+ },
+ "proof/tax_ssi/plain": {
+  "en": "SSI payments are not taxed. If SSI is the only payment you get from Social Security, it does not send you a tax form.",
+  "es": "Los pagos del SSI no pagan impuestos. Si el SSI es el único pago que recibe del Seguro Social, no se le envía un formulario de impuestos."
+ },
+ "payee/notice/plain": {
+  "en": "Before Social Security appoints a payee, it sends a notice that names the payee it chose. You can appeal the decision that you need a payee, the choice of payee, or both, and you can ask to see the evidence for the choice and send more evidence.",
+  "es": "Antes de nombrar a un representante de beneficiario, el Seguro Social envía un aviso con el nombre del representante que eligió. Puede apelar la decisión de que necesita un representante, la elección del representante, o las dos, y puede pedir ver las pruebas de esa elección y enviar más pruebas."
+ },
+ "payee/ten_days/plain": {
+  "en": "If the notice came by mail and you object or appeal within 10 days after it reached you, Social Security waits to make the change until it decides. If you got and signed the notice in a Social Security office, the decision takes effect right away.",
+  "es": "Si el aviso le llegó por correo y usted se opone o apela dentro de los 10 días después de que le llegó, el Seguro Social espera para hacer el cambio hasta que decida. Si recibió y firmó el aviso en una oficina del Seguro Social, la decisión tiene efecto en seguida."
+ },
+ "payee/appealable/plain": {
+  "en": "Whether you need a payee, and who the payee will be, are decisions you can appeal like other Social Security decisions.",
+  "es": "Si necesita un representante de beneficiario, y quién será, son decisiones que puede apelar como otras decisiones del Seguro Social."
+ },
+ "payee/disagree/plain": {
+  "en": "You have 60 days to appeal the decision that you need a representative payee, or the person or organization chosen. Contact your local Social Security office or call 1-800-772-1213.",
+  "es": "Tiene 60 días para apelar la decisión de que necesita un representante de beneficiario, o la persona u organización elegida. Comuníquese con su oficina local del Seguro Social o llame al 1-800-772-1213."
+ },
+ "payee/investigate/plain": {
+  "en": "If Social Security thinks you cannot handle your money, it looks into it first and keeps paying you directly until it decides.",
+  "es": "Si el Seguro Social cree que usted no puede manejar su dinero, primero lo investiga y le sigue pagando directamente hasta que decida."
+ },
+ "payee/not_payee/plain": {
+  "en": "Power of attorney, being an authorized representative, or a joint bank account does not make someone a payee. A payee must apply and be appointed by Social Security.",
+  "es": "Un poder legal (power of attorney), ser representante autorizado o tener una cuenta de banco conjunta no convierte a nadie en representante de beneficiario. El representante tiene que solicitarlo y ser nombrado por el Seguro Social."
+ },
+ "payee/choose/plain": {
+  "en": "Social Security tries to choose someone who knows you, sees you often and wants to help. If there is someone you would like as your payee, tell Social Security and it will consider your wish.",
+  "es": "El Seguro Social trata de elegir a alguien que lo conozca, que lo vea a menudo y que quiera ayudarle. Si hay alguien a quien le gustaría tener como representante, dígaselo al Seguro Social y tendrá en cuenta su deseo."
+ },
+ "payee/own/plain": {
+  "en": "You have the right to get your own payments unless Social Security believes you cannot manage them. If you have a payee because of a physical or mental disability, you must show you can now handle your money, for example with a doctor's statement that your condition has changed, an official copy of a court order, or other evidence.",
+  "es": "Tiene derecho a recibir sus propios pagos, a menos que el Seguro Social crea que no puede manejarlos. Si tiene un representante por una discapacidad física o mental, tiene que mostrar que ahora puede manejar su dinero, por ejemplo con una declaración de su médico de que su condición cambió, una copia oficial de una orden de un tribunal, u otras pruebas."
+ },
+ "payee/own_review/plain": {
+  "en": "If Social Security believes your condition has improved so that you no longer need a payee, it may look again at whether you still qualify for disability payments.",
+  "es": "Si el Seguro Social cree que su condición mejoró tanto que ya no necesita un representante, puede volver a revisar si todavía califica para los pagos por incapacidad."
+ },
+ "payee/duties_bene/plain": {
+  "en": "Your payee must use your benefits for your needs, such as food, shelter, clothes, medical care and personal comfort items, and must give Social Security a written account of how your money was spent if asked.",
+  "es": "Su representante tiene que usar sus beneficios en sus necesidades, como comida, vivienda, ropa, atención médica y artículos para su comodidad personal, y tiene que darle al Seguro Social un informe por escrito de cómo se gastó su dinero si se lo pide."
+ },
+ "payee/money/plain": {
+  "en": "If you think your payee does not give you enough money, talk with your payee. Your payee should show you how much you get and how much is spent on your needs, and then talk with you about how to use any money left over.",
+  "es": "Si cree que su representante no le da suficiente dinero, hable con él. Su representante debería mostrarle cuánto recibe y cuánto se gasta en sus necesidades, y después hablar con usted de cómo usar el dinero que quede."
+ },
+ "payee/misuse/plain": {
+  "en": "If you think your payee is misusing your benefits, tell Social Security right away. It investigates, decides whether misuse happened, and sends you a letter. If it finds misuse, it may choose a new payee or pay you directly, and it acts to get the misused money back.",
+  "es": "Si cree que su representante usa mal sus beneficios, avísele en seguida al Seguro Social. Lo investiga, decide si hubo mal uso y le envía una carta. Si encuentra mal uso, puede elegir otro representante o pagarle a usted directamente, y actúa para recuperar el dinero mal usado."
+ },
+ "payee/advance/plain": {
+  "en": "You can name up to three people in advance who could serve as your payee if you ever need one. Social Security considers them first but still checks that they are suitable. It is optional, is not power of attorney, and you can change or withdraw it at any time. Do it in my Social Security, by calling 1-800-772-1213 (TTY 1-800-325-0778), or at your local office.",
+  "es": "Puede nombrar por adelantado hasta tres personas que podrían ser su representante si alguna vez lo necesita. El Seguro Social las considera primero, pero igual revisa que sean adecuadas. Es opcional, no es un poder legal, y puede cambiarlo o retirarlo cuando quiera. Hágalo en my Social Security, llamando al 1-800-772-1213 (TTY 1-800-325-0778), o en su oficina local."
+ },
+ "payee/advance_notice/plain": {
+  "en": "If you name people in advance, Social Security sends you a notice each year that lists them.",
+  "es": "Si nombra personas por adelantado, el Seguro Social le envía cada año un aviso con la lista."
+ },
+ "payee/report_who/plain": {
+  "en": "Social Security mails a yearly Representative Payee Report to payees who must file one. Parents and legal guardians who live with a minor child beneficiary, parents who live with a disabled adult beneficiary, and spouses of beneficiaries do not have to file it.",
+  "es": "El Seguro Social envía por correo un informe anual (Representative Payee Report) a los representantes que tienen que presentarlo. No tienen que presentarlo los padres y tutores legales que viven con un beneficiario menor de edad, los padres que viven con un beneficiario adulto con discapacidad, ni los cónyuges de los beneficiarios."
+ },
+ "payee/records/plain": {
+  "en": "Every payee must keep records of the payments received and how they were spent or saved, and show them to Social Security if asked, even a payee who does not file the yearly report.",
+  "es": "Todo representante tiene que llevar registros de los pagos recibidos y de cómo se gastaron o ahorraron, y mostrárselos al Seguro Social si se los pide, aunque no presente el informe anual."
+ },
+ "payee/report_online/plain": {
+  "en": "A payee 18 or older can complete the report online, using the paper report that came in the mail. It takes about 15 minutes, must be done in one sitting, and gives you a confirmation number. A payee under 18 must send back the paper report. Organizations file through Business Services Online.",
+  "es": "Un representante de 18 años o más puede llenar el informe por internet, usando el informe en papel que le llegó por correo. Toma unos 15 minutos, hay que hacerlo de una sola vez, y le da un número de confirmación. Un representante menor de 18 años tiene que devolver el informe en papel. Las organizaciones lo presentan por Business Services Online."
+ },
+ "payee/report_two/plain": {
+  "en": "If you get two report forms in one year, the person gets benefits on two Social Security numbers. Answer each form.",
+  "es": "Si recibe dos formularios de informe en un mismo año, la persona recibe beneficios con dos números de Seguro Social. Conteste cada formulario."
+ },
+ "payee/report_lost/plain": {
+  "en": "If you lost the report, call 1-800-772-1213 between 8:00 a.m. and 5:30 p.m. on business days, or contact your local office, to get another one.",
+  "es": "Si perdió el informe, llame al 1-800-772-1213 entre las 8:00 a.m. y las 5:30 p.m. en días hábiles, o comuníquese con su oficina local, para recibir otro."
+ },
+ "payee/events/plain": {
+  "en": "A payee must report these as soon as possible: the person dies, moves, marries, starts or stops work even for small earnings, has a disability that improves, starts getting another government benefit or that benefit changes, plans to leave the U.S. for 30 days or more, is imprisoned for a crime with a sentence of over one month, or is committed to an institution by court order for a crime committed because of a mental impairment; custody of a child beneficiary changes or a child is adopted; a child's parents divorce; you can no longer be payee; or the person no longer needs a payee.",
+  "es": "Un representante tiene que informar esto lo antes posible: la persona muere, se muda, se casa, empieza o deja de trabajar aunque gane poco, tiene una discapacidad que mejora, empieza a recibir otro beneficio del gobierno o ese beneficio cambia, piensa salir de los EE. UU. por 30 días o más, va a prisión por un delito con una condena de más de un mes, o es internada en una institución por orden de un tribunal por un delito cometido a causa de un impedimento mental; cambia la custodia de un niño beneficiario o un niño es adoptado; los padres de un niño se divorcian; usted ya no puede ser representante; o la persona ya no necesita un representante."
+ },
+ "payee/events_ssi/plain": {
+  "en": "For SSI, also report: a move to or from a hospital, nursing home or other institution; a married person separating or moving back together; anyone moving in or out of the home; any change in income or resources; and countable resources over $2,000 ($3,000 for a couple).",
+  "es": "En el SSI, informe también: una mudanza a o desde un hospital, un hogar de ancianos u otra institución; una persona casada que se separa o que vuelve a vivir con su cónyuge; cualquier persona que entra a vivir en la casa o se va; cualquier cambio en los ingresos o los recursos; y recursos que cuentan por encima de $2,000 ($3,000 para una pareja)."
+ },
+ "payee/stop/plain": {
+  "en": "If you will no longer be the payee, tell Social Security right away. You must return the person's saved benefits, including interest and any cash on hand, to Social Security, which gives them to the new payee or to the person.",
+  "es": "Si va a dejar de ser el representante, avísele en seguida al Seguro Social. Tiene que devolverle al Seguro Social los beneficios ahorrados de la persona, con los intereses y el efectivo que tenga, y el Seguro Social se los da al nuevo representante o a la persona."
+ },
+ "payee/died_saved/plain": {
+  "en": "When the person dies, the benefits you saved for them, with any interest, belong to their estate. Give them to the legal representative of the estate, not to Social Security. If there is no legal representative, contact the state probate court, or the state agency that handles estates, for instructions.",
+  "es": "Cuando la persona muere, los beneficios que usted ahorró para ella, con los intereses, pertenecen a su herencia (estate). Entrégueselos al representante legal de la herencia, no al Seguro Social. Si no hay representante legal, comuníquese con el tribunal de sucesiones del estado (probate court), o con la agencia del estado que se ocupa de las herencias, para recibir instrucciones."
+ },
+ "payee/no_fee/plain": {
+  "en": "A person serving as payee may not charge a fee. Only some organizations that Social Security approves in writing may collect a fee.",
+  "es": "Una persona que es representante de beneficiario no puede cobrar por ello. Solo algunas organizaciones que el Seguro Social aprueba por escrito pueden cobrar una tarifa."
+ },
+ "payee/out_of_pocket/plain": {
+  "en": "You may pay yourself back from the benefits for reasonable, actual out-of-pocket costs you paid for the person, such as cab fare, mileage or tolls to a doctor's appointment, postage for their bills, or money order fees. Keep records. For other costs that are not for the person's current or expected needs, get Social Security's approval first. You cannot pay yourself back for overhead such as your own rent, utilities or office supplies.",
+  "es": "Puede reembolsarse de los beneficios los gastos razonables que de verdad pagó de su bolsillo por la persona, como el taxi, el millaje o los peajes para ir al médico, el franqueo para pagar sus cuentas, o el costo de los giros postales. Guarde los registros. Para otros gastos que no sean para las necesidades actuales o previsibles de la persona, pida primero la aprobación del Seguro Social. No puede reembolsarse gastos generales como su propio alquiler, sus servicios públicos o sus artículos de oficina."
+ },
+ "payee/cannot/plain": {
+  "en": "A payee cannot use the person's money for the payee's own expenses, put the person's benefits in the payee's or anyone else's account, keep saved funds after no longer being payee, or charge the person for services without Social Security's approval.",
+  "es": "Un representante no puede usar el dinero de la persona en sus propios gastos, poner los beneficios de la persona en su propia cuenta ni en la de otra persona, quedarse con los fondos ahorrados cuando deja de ser representante, ni cobrarle a la persona por sus servicios sin la aprobación del Seguro Social."
+ },
+ "payee/lump/plain": {
+  "en": "With a large past-due payment, meet the person's current needs first, then spend on things that improve their daily living or medical care. You may pay the person's debts, but if you are the person they owe, Social Security must approve it. Save what is left for the person.",
+  "es": "Con un pago atrasado grande, cubra primero las necesidades actuales de la persona, y después gaste en cosas que mejoren su vida diaria o su atención médica. Puede pagar las deudas de la persona, pero si la persona le debe a usted, el Seguro Social tiene que aprobarlo. Ahorre lo que quede para la persona."
+ },
+ "payee/dedicated/plain": {
+  "en": "For a blind or disabled child on SSI, certain past-due SSI payments covering more than six months must go into a separate dedicated account, which may be used only for certain expenses mainly related to the child's disability. A payee who spends it on anything else must repay it from their own money.",
+  "es": "En el caso de un niño ciego o con discapacidad que recibe SSI, ciertos pagos atrasados del SSI que cubren más de seis meses tienen que ir a una cuenta separada (dedicated account), que solo se puede usar en ciertos gastos relacionados principalmente con la discapacidad del niño. El representante que la gaste en otra cosa tiene que devolver ese dinero de su propio bolsillo."
+ },
+ "payee/use/plain": {
+  "en": "Use benefits for current needs such as food, clothing, shelter, utilities, medical and dental care and personal comfort items, or for needs you can reasonably expect, and save what is not needed.",
+  "es": "Use los beneficios en las necesidades actuales, como comida, ropa, vivienda, servicios públicos, atención médica y dental y artículos para la comodidad personal, o en necesidades que se puedan prever, y ahorre lo que no se necesite."
+ },
+ "income/snap_convert/plain": {
+  "en": "For SNAP, when a full month's pay is expected but it comes weekly or every two weeks, the state turns it into a monthly amount by multiplying weekly pay by 4.3 and pay every two weeks by 2.15. The state may instead use its own conversion standard, or the exact amount expected each month.",
+  "es": "En el SNAP, cuando se espera el pago de un mes completo pero llega cada semana o cada dos semanas, el estado lo convierte en una cantidad mensual multiplicando el pago semanal por 4.3 y el pago de cada dos semanas por 2.15. El estado puede usar en su lugar su propia norma de conversión, o la cantidad exacta que se espera cada mes."
+ },
+ "income/snap_steady/plain": {
+  "en": "For SNAP, income paid monthly or twice a month is not changed just because pay dates, weekends or holidays put an extra payment in a month.",
+  "es": "En el SNAP, los ingresos que se pagan una vez al mes o dos veces al mes no cambian solo porque las fechas de pago, los fines de semana o los feriados pongan un pago de más en un mes."
+ },
+ "income/ssi_month/plain": {
+  "en": "For SSI, wages are counted in the month you receive them, and they are counted before any deductions.",
+  "es": "En el SSI, los salarios cuentan en el mes en que usted los recibe, y cuentan antes de cualquier descuento."
+ },
+ "daycount/holidays/plain": {
+  "en": "Federal offices close for these legal public holidays: New Year's Day, Martin Luther King Jr.'s Birthday, Washington's Birthday, Memorial Day, Juneteenth, Independence Day, Labor Day, Columbus Day, Veterans Day, Thanksgiving Day and Christmas Day. A holiday on a Saturday is observed the Friday before, and one on a Sunday the Monday after.",
+  "es": "Las oficinas federales cierran en estos días feriados oficiales: Año Nuevo, el natalicio de Martin Luther King Jr., el natalicio de Washington, el Día de los Caídos, Juneteenth, el Día de la Independencia, el Día del Trabajo, el Día de Colón, el Día de los Veteranos, el Día de Acción de Gracias y Navidad. Un feriado que cae en sábado se observa el viernes anterior, y uno que cae en domingo, el lunes siguiente."
+ },
+ "programs/snap/name": {
+  "en": "SNAP food help",
+  "es": "SNAP: ayuda para comida"
+ },
+ "programs/snap/plain": {
+  "en": "SNAP gives money for groceries each month on an EBT card. It is for seniors with low income, people with disabilities living on fixed incomes, and other people and families with low income.",
+  "es": "El SNAP da dinero cada mes para comprar comida con una tarjeta EBT. Es para personas mayores con pocos ingresos, personas con discapacidad que viven con ingresos fijos, y otras personas y familias con pocos ingresos."
+ },
+ "programs/snap/note": {
+  "en": "In Florida, one application covers SNAP, cash assistance and Medicaid. The quickest way is online in MyACCESS; you can also apply at a DCF Family Resource Center or community partner, or by mail or fax. It may take up to 30 days to process an application. Florida's SUNCAP program for people on SSI ended September 30, 2026; people who got food help through SUNCAP get a notice from DCF on how to keep it.",
+  "es": "En Florida, una sola solicitud sirve para SNAP, ayuda en efectivo y Medicaid. Lo más rápido es solicitar por internet en MyACCESS; también puede solicitar en un Centro de Recursos para Familias del DCF o con un socio comunitario, o enviar una solicitud en papel por correo o fax. Procesar una solicitud puede tardar hasta 30 días. El programa SUNCAP de Florida para personas con SSI terminó el 30 de septiembre de 2026; quienes recibían ayuda para comida por SUNCAP reciben un aviso del DCF sobre cómo seguir recibiéndola."
+ },
+ "programs/snap/bring": {
+  "en": "DCF may ask for proof of identity, citizenship or noncitizen status, and income for each person in the household, such as the last four weeks of pay stubs, child support, or notices from Social Security or VA. Write your ACCESS or case number, name and date of birth on everything you send.",
+  "es": "El DCF puede pedir prueba de identidad, de ciudadanía o de estatus de no ciudadano, y de los ingresos de cada persona del hogar, como los talones de pago de las últimas cuatro semanas, la manutención de hijos, o avisos del Seguro Social o de VA. Escriba su número de ACCESS o de caso, su nombre y su fecha de nacimiento en todo lo que envíe."
+ },
+ "programs/snap/apply/0/label": {
+  "en": "Apply in Florida: MyACCESS",
+  "es": "Solicitar en Florida: MyACCESS"
+ },
+ "programs/snap/apply/1/label": {
+  "en": "Florida DCF Family Resource Centers",
+  "es": "Centros de Recursos para Familias del DCF de Florida"
+ },
+ "programs/snap/apply/2/label": {
+  "en": "How to apply in Florida",
+  "es": "Cómo solicitar en Florida"
+ },
+ "programs/snap/apply/3/label": {
+  "en": "Other states: find your state's SNAP office",
+  "es": "Otros estados: encuentre la oficina de SNAP de su estado"
+ },
+ "programs/medicaid/plain": {
+  "en": "Medicaid gives medical coverage to people and families with low income. In Florida, DCF decides Medicaid for most people, and Social Security decides it for people who get SSI.",
+  "es": "Medicaid da cobertura médica a personas y familias con pocos ingresos. En Florida, el DCF decide Medicaid para la mayoría de las personas, y el Seguro Social lo decide para las personas que reciben SSI."
+ },
+ "programs/medicaid/note": {
+  "en": "If you do not qualify for Medicaid and have children under 18, Florida KidCare may offer low-cost coverage for them. Florida's Medically Needy program can give Medicaid coverage after a monthly share of cost is met.",
+  "es": "Si no califica para Medicaid y tiene hijos menores de 18 años, Florida KidCare puede ofrecer cobertura de bajo costo para ellos. El programa Medically Needy de Florida puede dar cobertura de Medicaid después de cubrir una parte del costo cada mes."
+ },
+ "programs/medicaid/bring": {
+  "en": "DCF may ask for proof of identity, citizenship or noncitizen status, and income for each person in the household, such as the last four weeks of pay stubs, child support, or notices from Social Security or VA.",
+  "es": "El DCF puede pedir prueba de identidad, de ciudadanía o de estatus de no ciudadano, y de los ingresos de cada persona del hogar, como los talones de pago de las últimas cuatro semanas, la manutención de hijos, o avisos del Seguro Social o de VA."
+ },
+ "programs/medicaid/apply/0/label": {
+  "en": "Apply in Florida: MyACCESS",
+  "es": "Solicitar en Florida: MyACCESS"
+ },
+ "programs/medicaid/apply/1/label": {
+  "en": "Florida KidCare, for children",
+  "es": "Florida KidCare, para niños"
+ },
+ "programs/medicaid/apply/2/label": {
+  "en": "HealthCare.gov",
+  "es": "HealthCare.gov (en español: CuidadoDeSalud.gov)"
+ },
+ "programs/social-security/name": {
+  "en": "Social Security retirement, survivors and disability",
+  "es": "Seguro Social: jubilación, sobrevivientes e incapacidad"
+ },
+ "programs/social-security/plain": {
+  "en": "Retirement benefits are for people at least 62 who worked and paid Social Security taxes for at least 10 years. Family and survivor benefits are for a spouse, ex-spouse, child or dependent parent of a worker. Disability benefits are for people whose medical condition will last at least a year or result in death, makes it hard or impossible to work, and who worked and paid Social Security taxes long enough.",
+  "es": "Los beneficios de jubilación son para personas de al menos 62 años que trabajaron y pagaron impuestos del Seguro Social por al menos 10 años. Los beneficios familiares y de sobrevivientes son para el cónyuge, excónyuge, hijo o padre dependiente de un trabajador. Los beneficios por incapacidad son para personas con una condición médica que durará al menos un año o causará la muerte, que les hace difícil o imposible trabajar, y que trabajaron y pagaron impuestos del Seguro Social el tiempo suficiente."
+ },
+ "programs/social-security/note": {
+  "en": "You can also call Social Security at 1-800-772-1213 (TTY 1-800-325-0778).",
+  "es": "También puede llamar al Seguro Social al 1-800-772-1213 (TTY 1-800-325-0778)."
+ },
+ "programs/social-security/apply/0/label": {
+  "en": "Apply with Social Security",
+  "es": "Solicitar con el Seguro Social"
+ },
+ "programs/social-security/apply/1/label": {
+  "en": "Check what you may be eligible for",
+  "es": "Ver para qué podría calificar"
+ },
+ "programs/ssi/plain": {
+  "en": "SSI pays monthly to adults and children with little or no income and few resources who have a disability, are blind, or are 65 or older. The amount depends on income, living situation, what you own and other things.",
+  "es": "El SSI paga cada mes a adultos y niños con pocos o ningún ingreso y pocos recursos que tienen una discapacidad, son ciegos o tienen 65 años o más. La cantidad depende de los ingresos, de dónde y con quién vive, de lo que tiene y de otras cosas."
+ },
+ "programs/ssi/note": {
+  "en": "Each month, people on SSI must report wages, other income, and changes in resources or living arrangements.",
+  "es": "Cada mes, las personas con SSI tienen que informar sus salarios, otros ingresos y cambios en sus recursos o en dónde y con quién viven."
+ },
+ "programs/ssi/apply/0/label": {
+  "en": "Apply for SSI",
+  "es": "Solicitar el SSI"
+ },
+ "programs/ssi/apply/1/label": {
+  "en": "Who can get SSI",
+  "es": "Quién puede recibir SSI"
+ },
+ "programs/medicare/plain": {
+  "en": "Medicare is health insurance for people 65 or older. People under 65 may get it if they have permanent kidney failure or get Social Security disability benefits. SSI alone does not qualify you for Medicare.",
+  "es": "Medicare es un seguro médico para personas de 65 años o más. Las personas menores de 65 pueden recibirlo si tienen insuficiencia renal permanente o reciben beneficios por incapacidad del Seguro Social. El SSI por sí solo no le da derecho a Medicare."
+ },
+ "programs/medicare/note": {
+  "en": "You sign up for Part A and Part B through Social Security. You can delay Part B if you are covered through an employer group health plan.",
+  "es": "Usted se inscribe en la Parte A y la Parte B por medio del Seguro Social. Puede retrasar la Parte B si tiene cobertura de un plan de salud de grupo de un empleador."
+ },
+ "programs/medicare/apply/0/label": {
+  "en": "Sign up for Medicare",
+  "es": "Inscribirse en Medicare"
+ },
+ "programs/medicare/apply/1/label": {
+  "en": "Compare plans on Medicare.gov",
+  "es": "Comparar planes en Medicare.gov"
+ },
+ "programs/medicare/apply/2/label": {
+  "en": "Help paying Medicare costs",
+  "es": "Ayuda para pagar los costos de Medicare"
+ },
+ "programs/housing/name": {
+  "en": "Housing help",
+  "es": "Ayuda para la vivienda"
+ },
+ "programs/housing/plain": {
+  "en": "The Housing Choice Voucher program (Section 8) helps families with low income, older people, veterans and people with disabilities afford a home in the private market. Part of the rent is paid by the program directly to the landlord.",
+  "es": "El programa de vales de elección de vivienda (Sección 8) ayuda a familias con pocos ingresos, personas mayores, veteranos y personas con discapacidad a pagar una vivienda en el mercado privado. El programa paga parte del alquiler directamente al dueño."
+ },
+ "programs/housing/note": {
+  "en": "Apply through your local public housing agency. Waiting lists are long, so you may need to apply to more than one, and you do not have to live where you apply. Keep the agency told of changes to your address, phone number or household size, or you may be removed from the waiting list.",
+  "es": "Se solicita en la agencia local de vivienda pública. Las listas de espera son largas, así que quizá tenga que solicitar en más de una, y no tiene que vivir donde solicita. Avise a la agencia de cambios en su dirección, su teléfono o el tamaño de su hogar, o podrían sacarle de la lista de espera."
+ },
+ "programs/housing/bring": {
+  "en": "Papers vary by agency but usually include pay stubs and bank information, papers for other help you get such as SSI or SNAP, and proof of citizenship and Social Security cards.",
+  "es": "Los papeles cambian según la agencia, pero suelen incluir talones de pago e información del banco, papeles de otra ayuda que recibe como SSI o SNAP, y prueba de ciudadanía y tarjetas de Seguro Social."
+ },
+ "programs/housing/apply/0/label": {
+  "en": "Find your local public housing agency",
+  "es": "Encontrar su agencia local de vivienda pública"
+ },
+ "programs/housing/apply/1/label": {
+  "en": "HUD: voucher applicants and tenants",
+  "es": "HUD: solicitantes e inquilinos con vale"
+ },
+ "programs/energy/name": {
+  "en": "Help with energy bills",
+  "es": "Ayuda con las facturas de energía"
+ },
+ "programs/energy/plain": {
+  "en": "In Florida, LIHEAP helps with home heating and cooling costs. You may qualify if your total household income is no more than 60% of the Florida state median income, you pay your heating or cooling bills, you live in Florida, and you are a U.S. citizen, qualified alien or permanent resident.",
+  "es": "En Florida, LIHEAP ayuda con los costos de calefacción y aire acondicionado de la casa. Puede calificar si los ingresos totales de su hogar no pasan del 60% del ingreso medio del estado de Florida, si usted paga esas facturas, si vive en Florida y si es ciudadano de los EE. UU., extranjero calificado o residente permanente."
+ },
+ "programs/energy/note": {
+  "en": "Florida's yearly income limits: 1 person $32,155; 2 people $42,049; 3 people $51,943; 4 people $61,837; 5 people $71,730; 6 people $81,624; 7 people $83,479; 8 people $85,335. Call your local provider to apply. The provider pays your utility company directly. LIHEAP cannot pay water, sewer or phone bills.",
+  "es": "Límites de ingresos al año en Florida: 1 persona $32,155; 2 personas $42,049; 3 personas $51,943; 4 personas $61,837; 5 personas $71,730; 6 personas $81,624; 7 personas $83,479; 8 personas $85,335. Llame a su proveedor local para solicitar. El proveedor le paga directamente a su compañía de servicios. LIHEAP no puede pagar facturas de agua, alcantarillado ni teléfono."
+ },
+ "programs/energy/apply/0/label": {
+  "en": "Find your local LIHEAP provider in Florida",
+  "es": "Encontrar su proveedor local de LIHEAP en Florida"
+ },
+ "programs/phone/name": {
+  "en": "Phone and internet discount",
+  "es": "Descuento de teléfono e internet"
+ },
+ "programs/phone/plain": {
+  "en": "Lifeline takes up to $9.25 a month off phone or internet service. You can qualify with income at or below 135% of the federal poverty guidelines, or if anyone in your household gets SNAP, Medicaid, SSI, Federal Public Housing Assistance or the Veterans and Survivors Pension.",
+  "es": "Lifeline descuenta hasta $9.25 al mes del servicio de teléfono o internet. Puede calificar con ingresos de hasta el 135% de las pautas federales de pobreza, o si alguien en su hogar recibe SNAP, Medicaid, SSI, asistencia federal de vivienda pública o la pensión para veteranos y sobrevivientes."
+ },
+ "programs/phone/apply/0/label": {
+  "en": "Apply: Lifeline National Verifier",
+  "es": "Solicitar: Lifeline National Verifier"
+ },
+ "programs/phone/apply/1/label": {
+  "en": "FCC: about Lifeline",
+  "es": "FCC: sobre Lifeline"
+ },
+ "programs/wic/plain": {
+  "en": "In Florida, WIC supports women who are pregnant or breastfeeding, women who were recently pregnant, infants and children under 5 who have low or moderate income, are at nutrition risk, and live in Florida.",
+  "es": "En Florida, WIC ayuda a mujeres embarazadas o que amamantan, mujeres que estuvieron embarazadas hace poco, bebés y niños menores de 5 años que tienen ingresos bajos o moderados, tienen un riesgo nutricional y viven en Florida."
+ },
+ "programs/wic/note": {
+  "en": "Contact a WIC office in your area to schedule a certification appointment. If you get Medicaid, temporary cash assistance or SNAP, you may be income-eligible for WIC and not need proof of income.",
+  "es": "Comuníquese con una oficina de WIC de su zona para hacer una cita de certificación. Si recibe Medicaid, ayuda temporal en efectivo o SNAP, puede cumplir el requisito de ingresos de WIC y no necesitar prueba de ingresos."
+ },
+ "programs/wic/bring": {
+  "en": "Proof of all income from the last 28 to 31 days (four pay stubs if paid weekly, two if paid every two weeks, or one if the amount never changes); one current proof of where you live, not a P.O. box; one ID for you and for each infant or child applying; and a WIC medical referral form if you have one.",
+  "es": "Prueba de todos los ingresos de los últimos 28 a 31 días (cuatro talones de pago si le pagan cada semana, dos si le pagan cada dos semanas, o uno si la cantidad nunca cambia); una prueba actual de dónde vive, que no sea un apartado postal; una identificación para usted y para cada bebé o niño que solicita; y un formulario de referido médico de WIC si lo tiene."
+ },
+ "programs/wic/apply/0/label": {
+  "en": "Florida WIC: county offices",
+  "es": "WIC de Florida: oficinas por condado"
+ },
+ "programs/wic/apply/1/label": {
+  "en": "WIC eligibility check",
+  "es": "Ver si podría calificar para WIC"
+ },
+ "programs/school-meals/name": {
+  "en": "Free and reduced-price school meals",
+  "es": "Comidas escolares gratis o a precio reducido"
+ },
+ "programs/school-meals/plain": {
+  "en": "Children can get free or reduced-price meals at school based on family income. If your household gets SNAP, all your children who attend school automatically qualify for free meals, and TANF also gives automatic eligibility.",
+  "es": "Los niños pueden recibir comidas gratis o a precio reducido en la escuela según los ingresos de la familia. Si su hogar recibe SNAP, todos sus hijos que van a la escuela califican automáticamente para comidas gratis, y TANF también da derecho automático."
+ },
+ "programs/school-meals/note": {
+  "en": "Contact your school or district to apply. School or district officials review applications. If you get unemployment or WIC, you may also be eligible.",
+  "es": "Comuníquese con su escuela o distrito para solicitar. Los funcionarios de la escuela o del distrito revisan las solicitudes. Si recibe beneficios de desempleo o WIC, también podría calificar."
+ },
+ "programs/school-meals/apply/0/label": {
+  "en": "USDA: school meals for families",
+  "es": "USDA: comidas escolares para familias"
+ },
+ "programs/child-care/name": {
+  "en": "Help paying for child care",
+  "es": "Ayuda para pagar el cuidado de niños"
+ },
+ "programs/child-care/plain": {
+  "en": "Florida's School Readiness program helps children from low-income families with child care so a parent can work or attend training or school. VPK is free prekindergarten for children who live in Florida and are 4 years old on or before September 1.",
+  "es": "El programa School Readiness de Florida ayuda a niños de familias con pocos ingresos con cuidado infantil para que un padre o madre pueda trabajar o estudiar. VPK es prekínder gratis para niños que viven en Florida y cumplen 4 años a más tardar el 1 de septiembre."
+ },
+ "programs/child-care/note": {
+  "en": "Apply for VPK in the Family Portal. To learn about School Readiness eligibility, contact your county's early learning coalition or call the Child Care Resource and Referral Network at 1-866-357-3239.",
+  "es": "Solicite VPK en el Family Portal. Para saber si califica para School Readiness, comuníquese con la coalición de aprendizaje temprano de su condado o llame a la red Child Care Resource and Referral al 1-866-357-3239."
+ },
+ "programs/child-care/apply/0/label": {
+  "en": "Apply in the Family Portal",
+  "es": "Solicitar en el Family Portal"
+ },
+ "programs/child-care/apply/1/label": {
+  "en": "About VPK",
+  "es": "Sobre VPK"
+ },
+ "programs/unemployment/name": {
+  "en": "Unemployment",
+  "es": "Desempleo"
+ },
+ "programs/unemployment/plain": {
+  "en": "Florida's Reemployment Assistance gives temporary pay to people who are out of work through no fault of their own.",
+  "es": "La Asistencia de Reempleo de Florida (Reemployment Assistance) da un pago temporal a personas que quedaron sin trabajo sin tener la culpa."
+ },
+ "programs/unemployment/note": {
+  "en": "Apply online in Reconnect. After you apply, ask for your payment in Reconnect every two weeks, and report five work search contacts for each week you ask to be paid.",
+  "es": "Solicite por internet en Reconnect. Después de solicitar, pida su pago en Reconnect cada dos semanas e informe cinco contactos de búsqueda de trabajo por cada semana por la que pide pago."
+ },
+ "programs/unemployment/apply/0/label": {
+  "en": "Apply in Reconnect",
+  "es": "Solicitar en Reconnect"
+ },
+ "programs/unemployment/apply/1/label": {
+  "en": "After you apply: checklist",
+  "es": "Después de solicitar: lista de pasos"
+ },
+ "programs/tax-credits/name": {
+  "en": "Tax credits and free tax help",
+  "es": "Créditos de impuestos y ayuda gratis con los impuestos"
+ },
+ "programs/tax-credits/plain": {
+  "en": "The Earned Income Tax Credit helps workers with low to moderate income get a tax break. For the 2026 tax year, the Child Tax Credit is worth up to $2,200 for each qualifying child under 17; with little or no tax owed, up to $1,700 per child may come back as a refund, generally with earned income of at least $2,500.",
+  "es": "El Crédito Tributario por Ingreso del Trabajo (EITC) ayuda a trabajadores con ingresos bajos o moderados a pagar menos impuestos. Para el año tributario 2026, el Crédito Tributario por Hijos vale hasta $2,200 por cada hijo que califica menor de 17 años; si debe pocos o ningún impuesto, hasta $1,700 por hijo pueden volverle como reembolso, por lo general si tiene ingresos del trabajo de al menos $2,500."
+ },
+ "programs/tax-credits/note": {
+  "en": "You may be able to claim the Child Tax Credit even if you don't normally file a tax return. IRS-certified volunteers prepare basic returns for free, generally for people who make about $70,244 or less, people with disabilities and people who speak limited English.",
+  "es": "Quizá pueda reclamar el Crédito Tributario por Hijos aunque normalmente no presente una declaración de impuestos. Voluntarios certificados por el IRS preparan gratis declaraciones sencillas, por lo general para personas que ganan unos $70,244 o menos, personas con discapacidad y personas que hablan poco inglés."
+ },
+ "programs/tax-credits/apply/0/label": {
+  "en": "IRS: Earned Income Tax Credit",
+  "es": "IRS: Crédito Tributario por Ingreso del Trabajo"
+ },
+ "programs/tax-credits/apply/1/label": {
+  "en": "IRS: Child Tax Credit",
+  "es": "IRS: Crédito Tributario por Hijos"
+ },
+ "programs/tax-credits/apply/2/label": {
+  "en": "Free tax preparation (VITA and TCE)",
+  "es": "Preparación de impuestos gratis (VITA y TCE)"
+ },
+ "programs/health-insurance/name": {
+  "en": "Marketplace health insurance",
+  "es": "Seguro médico del Mercado"
+ },
+ "programs/health-insurance/plain": {
+  "en": "HealthCare.gov sells health plans, including low-cost plans based on income. For 2027 coverage, Open Enrollment runs from November 1, 2026 to January 15, 2027: enroll by December 15 for coverage that starts January 1. After January 15, you can enroll only with a Special Enrollment Period, such as after a life event. You can apply for Medicaid or CHIP at any time.",
+  "es": "HealthCare.gov vende planes de salud, incluidos planes de bajo costo según los ingresos. Para la cobertura de 2027, la inscripción abierta va del 1 de noviembre de 2026 al 15 de enero de 2027: inscríbase a más tardar el 15 de diciembre para tener cobertura desde el 1 de enero. Después del 15 de enero, solo puede inscribirse con un período especial de inscripción, por ejemplo después de un cambio en su vida. Puede solicitar Medicaid o CHIP en cualquier momento."
+ },
+ "programs/health-insurance/apply/0/label": {
+  "en": "HealthCare.gov",
+  "es": "HealthCare.gov (en español: CuidadoDeSalud.gov)"
+ },
+ "programs/health-insurance/apply/1/label": {
+  "en": "Dates and deadlines",
+  "es": "Fechas y plazos"
+ },
+ "programs/student-aid/name": {
+  "en": "Student aid",
+  "es": "Ayuda para estudiar"
+ },
+ "programs/student-aid/plain": {
+  "en": "Any student, whatever their income, can fill out the FAFSA to be considered for federal, state and school aid for college, career school or graduate school: grants, scholarships, work-study and loans. You must apply every year. The 2027–28 FAFSA is available.",
+  "es": "Cualquier estudiante, tenga los ingresos que tenga, puede llenar la FAFSA para que lo consideren para ayuda federal, del estado y de la escuela para la universidad, una escuela técnica o estudios de posgrado: becas, subvenciones, trabajo y estudio, y préstamos. Hay que solicitar cada año. La FAFSA 2027–28 ya está disponible."
+ },
+ "programs/student-aid/note": {
+  "en": "Some states and schools have their own deadlines. Missing a state deadline does not affect your eligibility for federal student aid.",
+  "es": "Algunos estados y escuelas tienen sus propias fechas límite. Pasarse de una fecha del estado no afecta su derecho a la ayuda federal para estudiantes."
+ },
+ "programs/student-aid/apply/0/label": {
+  "en": "Fill out the FAFSA",
+  "es": "Llenar la FAFSA"
+ },
+ "programs/veterans/name": {
+  "en": "Veterans benefits",
+  "es": "Beneficios para veteranos"
+ },
+ "programs/veterans/plain": {
+  "en": "VA disability compensation and VA health care each have their own application on VA.gov.",
+  "es": "La compensación por discapacidad de VA y la atención médica de VA tienen cada una su propia solicitud en VA.gov."
+ },
+ "programs/veterans/note": {
+  "en": "For a disability claim you do not have to send evidence, but sending your supporting documents with the claim helps VA process it quickly. VA also reviews your discharge papers and service treatment records.",
+  "es": "Para un reclamo por discapacidad no tiene que enviar pruebas, pero enviar sus documentos de apoyo con el reclamo ayuda a VA a procesarlo más rápido. VA también revisa sus papeles de baja y su historial médico del servicio."
+ },
+ "programs/veterans/apply/0/label": {
+  "en": "File a VA disability claim",
+  "es": "Presentar un reclamo por discapacidad a VA"
+ },
+ "programs/veterans/apply/1/label": {
+  "en": "Apply for VA health care",
+  "es": "Solicitar atención médica de VA"
  }
 }
