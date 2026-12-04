@@ -10,7 +10,7 @@
   var here = {};
   ["find-letter", "medicare-letter", "letter", "is-it-real", "filed", "asked-again", "helper-permission", "hearing-prep", "hearing-decision", "medicaid-ending",
     "helper-board", "wic-practice", "earnings-record", "fema-proof", "ssi-wages", "ssi-medicaid",
-    "black-out", "photos-to-pdf", "shrink-file", "payee-log", "cover-sheet", "my-benefits", "program"].forEach(function (k) { here[k] = true; });
+    "black-out", "photos-to-pdf", "shrink-file", "payee-log", "cover-sheet", "my-benefits", "program", "learn", "glossary", "my-case"].forEach(function (k) { here[k] = true; });
   window.DD_ES = {
     home: "/es",
     here: here,
@@ -26,6 +26,6 @@
       "report-change": "informar-cambio", "rent-check": "alquiler", "work-rules": "reglas-de-trabajo", "missed-interview": "entrevista-snap",
       "work-check": "trabajo-y-beneficios", "medicare-bill": "factura-medicare", "check-amount": "cantidad", "benefit-math": "calculo-de-beneficio"
     },
-    api: { "/api/meta": "/api/es/meta", "/api/letter": "/api/es/letter", "/api/program-guide": "/api/es/program-guide" }
+    api: { "/api/meta": "/api/es/meta", "/api/letter": "/api/es/letter", "/api/program-guide": "/api/es/program-guide", "/api/article": "/api/es/article", "/api/glossary": "/api/es/glossary", "/api/case-dates": "/api/es/case-dates" }
   };
 })();

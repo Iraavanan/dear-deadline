@@ -22,7 +22,15 @@ LANG = contextvars.ContextVar("helper_lang", default="en")
 GLUE = json.loads((HERE / "es_glue.json").read_text(encoding="utf-8"))
 RULES = json.loads((HERE / "es_text.json").read_text(encoding="utf-8"))
 SPANISH = {v["es"] for v in RULES.values()}
-BY_EN = {v["en"]: v["es"] for v in RULES.values()}
+# Glossary words are looked up by their own key, not by their English: a word like "Overpayment" or "Extra Help" must not
+# be swapped wherever the same English appears elsewhere.
+BY_EN = {v["en"]: v["es"] for k, v in RULES.items() if not k.startswith("glossary/")}
+
+
+def by_key(key, en):
+    """The Spanish kept for one table/id/field, used only while the English it was made from is unchanged."""
+    v = RULES.get(key)
+    return v["es"] if es() and v and v["en"] == en else en
 DIAS = ("lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo")
 DAYS = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
 MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre")
@@ -208,7 +216,7 @@ def _payee():
     from . import payee
     from . import tools
     return {"proof-of-benefits": spanish(payee.proof), "payee": spanish(payee.payee),
-            "monthly-income": spanish(tools.income), "day-count": spanish(tools.daycount), "program-guide": spanish(tools.guide)}
+            "monthly-income": spanish(tools.income), "day-count": spanish(tools.daycount), "program-guide": spanish(tools.guide), "article": spanish(tools.article), "glossary": spanish(tools.glossary), "case-dates": spanish(tools.casedates)}
 
 
 class _Lazy(dict):

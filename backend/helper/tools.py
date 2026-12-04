@@ -12,8 +12,9 @@ import calendar
 import datetime as dt
 import math
 
-from . import workdays
-from .i18n import _, finish as _done, long_date as _long, rows as _rows
+from . import rules, workdays
+from .fixes import _date
+from .i18n import _, deep as _deep, finish as _done, long_date as _long, rows as _rows
 from .validate import InputError, _parse_date, as_mapping, number
 
 OFTEN = ("weekly", "biweekly", "semimonthly", "monthly")
@@ -210,3 +211,110 @@ def guide(raw, today=None, rules_dir=None):
     out = {"id": pid, "name": row["name"], "headline": row["name"], "who": row["plain"], "apply": row["apply"], "note": row.get("note"),
            "bring": row.get("bring"), "related": row.get("related", []), "more_sources": row.get("more_sources", []), "checked_on": row["checked_on"]}
     return _done(out, [t[pid]], rules_dir, _("Programs decide who qualifies. This page points to their official sites; it cannot apply for you."))
+
+
+def article(raw, today=None, rules_dir=None):
+    """One library article. Each sentence is a rule row from another table, shown with that row's own source."""
+    from .i18n import deep
+    today = today or dt.date.today()
+    lib = _rows("library", today, rules_dir)
+    body = as_mapping(raw, "id", _("The details could not be read. Enter them again."))
+    aid = body.get("id")
+    if not isinstance(aid, str) or aid not in lib:
+        raise InputError({"id": _("Choose an article.")})
+    a = deep(lib[aid])
+    tables, used, sections = {}, [], []
+    for sec in a["sections"]:
+        items = []
+        for ref in sec["refs"]:
+            table, rid = ref.split("/", 1)
+            t = tables.get(table) or tables.setdefault(table, _rows(table, today, rules_dir))
+            row = t[rid]
+            used.append(row)
+            raw_items = deep(row).get("items") if isinstance(row.get("items"), list) else []
+            listed = [x[1] if isinstance(x, list) else x for x in raw_items if isinstance(x, (str, list))] or None
+            items.append({"ref": ref, "plain": row["plain"], "source": row["source"], "law": row.get("law", []), "list": listed})
+        sections.append({"heading": sec["heading"], "items": items})
+    out = {"id": aid, "title": a["title"], "headline": a["title"], "lead": a["plain"], "sections": sections, "related": a.get("related", [])}
+    return _done(out, used, rules_dir, _("This explains the rules in general. Your letter and the agency decide your case."))
+
+
+def glossary(raw=None, today=None, rules_dir=None):
+    """Every glossary term, in alphabetical order, each with the official page it comes from."""
+    today = today or dt.date.today()
+    t = _rows("glossary", today, rules_dir)
+    from .i18n import by_key
+    terms = sorted((dict(r, term=by_key("glossary/%s/term" % r["id"], r["term"]), plain=by_key("glossary/%s/plain" % r["id"], r["plain"])) for r in t.values()),
+                   key=lambda r: r["term"].lower())
+    out = {"headline": _("Glossary"), "terms": [{"id": r["id"], "term": r["term"], "plain": r["plain"], "source": r["source"], "see": r.get("see", [])} for r in terms]}
+    return _done(out, terms, rules_dir, _("These are short explanations. Your letter and the agency's rules decide your case."))
+
+
+CASE_ISSUES = ("ssa-overpayment", "ssa-denied", "ssa-disability-ended", "fl-snap", "fl-medicaid")
+
+
+def casedates(raw, today=None, rules_dir=None):
+    """The dates for a case, worked out by the same code and rule rows as the helper for that kind of letter."""
+    from . import cessation, deadlines, denial, hearing
+    today = today or dt.date.today()
+    body = as_mapping(raw, "issue", _("The details could not be read. Enter them again."))
+    p = {}
+    issue = _pick(body, "issue", CASE_ISSUES, p, _("Choose what your case is about."))
+    letter = _date(body.get("letter_date"), "letter_date", p, today, 730, message=_("Enter the date printed on the letter."))
+    arrived = _date(body.get("arrived"), "arrived", p, today, 730, required=False, message=_("Enter the day the letter reached you, or leave it blank."))
+    action = body.get("action") or "denied"
+    if issue in ("fl-snap", "fl-medicaid") and action not in hearing.ACTIONS:
+        p["action"] = _("Choose what the letter does.")
+    if letter and arrived and arrived < letter:
+        p["arrived"] = _("This is before the date on the letter.")
+    if p:
+        raise InputError(p)
+    items, notes, used = [], [], []
+
+    def add(label, day, note, rule, source):
+        d = dt.date.fromisoformat(day) if isinstance(day, str) else day
+        label, note, rule = _(label), _case_note(note), _deep(rule)
+        items.append({"label": label, "date": d.isoformat(), "date_long": _long(d), "days_left": (d - today).days, "passed": d < today,
+                      "note": note, "rule": rule, "source": source})
+
+    if issue == "ssa-overpayment":
+        for it in deadlines.compute(letter, today, rules_dir, arrived=arrived)["items"]:
+            add(it["label"], it["date"], it.get("note"), it.get("rule"), it.get("source"))
+        used.append(_rows("deadlines", today, rules_dir)["appeal"])
+    elif issue == "ssa-denied":
+        t = rules.rows_as_of("denial", today, rules_dir)
+        for it in denial._dates(letter, today, t, arrived)["items"]:
+            add(it["label"], it["date"], it.get("note"), it.get("rule"), it.get("source"))
+        used.append(_rows("denial", today, rules_dir)["appeal"])
+    elif issue == "ssa-disability-ended":
+        t = rules.rows_as_of("cessation", today, rules_dir)
+        for it in cessation.compute_dates(letter, today, t, arrived=arrived)["items"]:
+            add(it["label"], it["date"], it.get("note"), it.get("rule"), it.get("source"))
+        used.append(_rows("cessation", today, rules_dir)["appeal"])
+    else:
+        r = hearing.run({"program": "snap" if issue == "fl-snap" else "medicaid", "action": action, "state": "FL", "notice_date": letter.isoformat()}, today, rules_dir)
+        for it in r["dates"]:
+            src = (it.get("sources") or [{}])[0]
+            add(it["label"], it["date"], it.get("note"), src.get("plain"), src.get("source"))
+        notes += [_(n) for n in r.get("notes", [])]
+        used.append(_rows("hearing", today, rules_dir)["fl_deadline"])
+    items.sort(key=lambda x: x["date"])
+    out = {"issue": issue, "headline": _("Dates for your case"), "items": items, "notes": notes}
+    return _done(out, used, rules_dir, _("These dates come from the rules for this kind of letter. If your letter gives a different date, use the letter."))
+
+
+def _case_note(note):
+    """The helpers' date notes, in Spanish when the answer is in Spanish. Two of them carry a date inside."""
+    import re
+    from .i18n import DAYS, DIAS, MESES, MONTHS, es
+    if not note or not es():
+        return note
+    m = re.fullmatch(r"Do not aim for this date\. Use it only if the earlier date has passed\. Day 65 is (\w+) (\d+), an? (\w+), so the period runs to the next workday\.", note)
+    if m:
+        return ("No apunte a esta fecha. Úsela solo si la fecha anterior ya pasó. El día 65 es el %s de %s, %s, así que el plazo pasa al siguiente día hábil."
+                % (m.group(2), MESES[MONTHS.index(m.group(1))], DIAS[DAYS.index(m.group(3))]))
+    m = re.fullmatch(r"Counted from the day you say the letter arrived, (\w+) (\d+), (\d{4})\. Social Security assumes 5 days unless you show otherwise, so keep the envelope and anything else that shows when it came\.", note)
+    if m:
+        return ("Contado desde el día en que usted dice que llegó la carta, el %s de %s de %s. El Seguro Social supone 5 días a menos que usted muestre otra cosa, así que guarde el sobre y todo lo que muestre cuándo llegó."
+                % (m.group(2), MESES[MONTHS.index(m.group(1))], m.group(3)))
+    return _(note)

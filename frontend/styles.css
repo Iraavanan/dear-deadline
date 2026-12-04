@@ -621,3 +621,30 @@ table.plain caption { text-align: left; font-weight: 700; padding: 0 0 var(--s1)
 .mine-programs li.done { color: var(--soft); }
 .mine-dates li.soon b { color: var(--teal-dark); }
 .mine-dates li.passed { color: var(--soft); }
+
+/* The library and glossary */
+.learn-items { padding-left: 1.2em; }
+.learn-items > li { margin: 0 0 var(--s2); }
+.learn-src { color: var(--soft); white-space: nowrap; }
+.glossary .term { padding: var(--s2) 0; border-bottom: 1px solid var(--line); }
+.glossary .term.hit { background: var(--teal-tint); }
+.glossary dt { font-weight: 700; }
+.glossary dd { margin: var(--s1) 0 0; }
+
+/* Home: the three doors (find, understand, build my case). */
+.doors { list-style: none; margin: 0 0 var(--s4); padding: 0; display: grid; gap: var(--s2); grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.doors a { display: flex; flex-direction: column; gap: 2px; height: 100%; box-sizing: border-box; padding: var(--s3); background: var(--card); color: var(--ink); text-decoration: none; border: 2px solid var(--ink); border-bottom-width: 5px; border-radius: 5px; }
+.doors a:hover { background: var(--yellow-tint); }
+.doors b { font-size: 1.2rem; }
+.doors span { font-size: var(--small); }
+
+/* My case. */
+.case-timeline, .case-evidence { padding-left: 1.4em; }
+.case-timeline li, .case-evidence li { margin: 0 0 var(--s2); }
+.case-dates { border: 2px solid var(--ink); border-radius: 5px; padding: var(--s3); margin: var(--s3) 0; background: var(--card); }
+.case-dates ul { list-style: none; margin: 0; padding: 0; }
+.case-dates li { border-top: 1px solid var(--line); padding: var(--s2) 0; }
+.case-dates li:first-child { border-top: 0; }
+.case-dates li.soon b { background: var(--yellow-tint); }
+.case-dates li.passed { color: #555; }
+.case-dates p { margin: 2px 0; }

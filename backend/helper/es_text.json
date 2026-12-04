@@ -4226,5 +4226,1141 @@
  "programs/veterans/apply/1/label": {
   "en": "Apply for VA health care",
   "es": "Solicitar atención médica de VA"
+ },
+ "cessation/no_hearing_appearance/plain": {
+  "en": "Form SSA-789 asks whether you want to appear at a disability hearing. If you do not, it asks you to also complete Form SSA-773, Waiver of Right to Appear.",
+  "es": "El formulario SSA-789 pregunta si quiere presentarse a una audiencia por incapacidad. Si no quiere, le pide que también llene el formulario SSA-773, Waiver of Right to Appear (renuncia al derecho a presentarse)."
+ },
+ "reporting/false_statement/plain": {
+  "en": "Giving false information on purpose, or knowingly failing to report, can stop benefits: 6 months for the first time, 12 for the second, 24 for the third.",
+  "es": "Dar información falsa a propósito, o no informar a sabiendas, puede suspender los beneficios: 6 meses la primera vez, 12 la segunda y 24 la tercera."
+ },
+ "reporting/how/plain": {
+  "en": "You can report by phone, by mail or in person at your local Social Security office. Have the Beneficiary Notice Control (BNC) number from a letter about your benefits ready; it is not your Social Security number.",
+  "es": "Puede informar por teléfono, por correo o en persona en su oficina local del Seguro Social. Tenga a mano el número Beneficiary Notice Control (BNC) de una carta sobre sus beneficios; no es su número de Seguro Social."
+ },
+ "reporting/change_address/plain": {
+  "en": "Report: address or phone number.",
+  "es": "Informe: su dirección o número de teléfono."
+ },
+ "reporting/change_direct_deposit/plain": {
+  "en": "Report: bank account for direct deposit.",
+  "es": "Informe: la cuenta de banco para el depósito directo."
+ },
+ "reporting/change_work/plain": {
+  "en": "Report: starting or stopping work, or a change in pay or hours.",
+  "es": "Informe: si empieza o deja de trabajar, o si cambia su pago o sus horas."
+ },
+ "reporting/change_earnings/plain": {
+  "en": "Report: yearly earnings that will be higher or lower than you told Social Security.",
+  "es": "Informe: ganancias del año que serán más altas o más bajas de lo que le dijo al Seguro Social."
+ },
+ "reporting/change_income/plain": {
+  "en": "Report: other income, including a spouse's income.",
+  "es": "Informe: otros ingresos, incluidos los ingresos de su cónyuge."
+ },
+ "reporting/change_resources/plain": {
+  "en": "Report: savings or things you own (resources).",
+  "es": "Informe: ahorros o cosas que tiene (recursos)."
+ },
+ "reporting/change_living/plain": {
+  "en": "Report: where or with whom you live, or help with living expenses.",
+  "es": "Informe: dónde o con quién vive, o la ayuda que recibe con los gastos de la casa."
+ },
+ "reporting/change_marriage/plain": {
+  "en": "Report: marriage, separation or divorce.",
+  "es": "Informe: matrimonio, separación o divorcio."
+ },
+ "reporting/change_name/plain": {
+  "en": "Report: name change.",
+  "es": "Informe: un cambio de nombre."
+ },
+ "reporting/change_death/plain": {
+  "en": "Report: a death in the family or household.",
+  "es": "Informe: una muerte en la familia o en el hogar."
+ },
+ "reporting/change_travel/plain": {
+  "en": "Report: leaving the United States for 30 days or more.",
+  "es": "Informe: si sale de los Estados Unidos por 30 días o más."
+ },
+ "reporting/change_child/plain": {
+  "en": "Report: a child in your care moves out or changes address.",
+  "es": "Informe: si un niño a su cargo se va de la casa o cambia de dirección."
+ },
+ "reporting/change_other_benefit/plain": {
+  "en": "Report: another benefit or payment starts, changes or stops.",
+  "es": "Informe: si otro beneficio o pago empieza, cambia o termina."
+ },
+ "reporting/change_pension/plain": {
+  "en": "Report: a pension from work that did not pay Social Security taxes.",
+  "es": "Informe: una pensión de un trabajo que no pagaba impuestos del Seguro Social."
+ },
+ "reporting/change_medical/plain": {
+  "en": "Report: your medical condition improves.",
+  "es": "Informe: si su condición médica mejora."
+ },
+ "reporting/change_institution/plain": {
+  "en": "Report: going into or leaving a hospital, nursing home or other institution.",
+  "es": "Informe: si entra o sale de un hospital, un hogar de ancianos u otra institución."
+ },
+ "reporting/change_school/plain": {
+  "en": "Report: school attendance, if under age 22.",
+  "es": "Informe: si asiste a la escuela, si es menor de 22 años."
+ },
+ "snapclaim/lookback/plain": {
+  "en": "A claim is worked out back to at least 12 months before the state learned of the overpayment, and never for months more than six years before that.",
+  "es": "Un reclamo se calcula hacia atrás hasta al menos 12 meses antes de que el estado supiera del sobrepago, y nunca por meses de más de seis años antes de eso."
+ },
+ "workrules/snap_exemptions/plain": {
+  "en": "Ways out of the SNAP time limit that may apply. The state decides.",
+  "es": "Formas de salir del límite de tiempo del SNAP que podrían aplicarse. El estado decide."
+ },
+ "workrules/medicaid_exemptions/plain": {
+  "en": "Exemptions from the Medicaid work requirement that may apply. The state decides.",
+  "es": "Exenciones del requisito de trabajo de Medicaid que podrían aplicarse. El estado decide."
+ },
+ "library/overpayment/title": {
+  "en": "If Social Security says you were paid too much",
+  "es": "Si el Seguro Social dice que le pagaron de más"
+ },
+ "library/overpayment/plain": {
+  "en": "What an overpayment notice must tell you, the deadlines that protect you, and what you can ask for.",
+  "es": "Lo que un aviso de sobrepago tiene que decirle, los plazos que le protegen y lo que puede pedir."
+ },
+ "library/overpayment/sections/0/heading": {
+  "en": "The deadlines",
+  "es": "Los plazos"
+ },
+ "library/overpayment/sections/1/heading": {
+  "en": "What you can ask for",
+  "es": "Lo que puede pedir"
+ },
+ "library/overpayment/sections/2/heading": {
+  "en": "What the notice must show",
+  "es": "Lo que el aviso tiene que mostrar"
+ },
+ "library/overpayment/sections/3/heading": {
+  "en": "How much can be taken each month",
+  "es": "Cuánto pueden descontar cada mes"
+ },
+ "library/appeal-steps/title": {
+  "en": "How a Social Security appeal works",
+  "es": "Cómo funciona una apelación al Seguro Social"
+ },
+ "library/appeal-steps/plain": {
+  "en": "The time limit to appeal a decision, and the four steps an appeal can go through.",
+  "es": "El plazo para apelar una decisión, y los cuatro pasos por los que puede pasar una apelación."
+ },
+ "library/appeal-steps/sections/0/heading": {
+  "en": "The time limit",
+  "es": "El plazo"
+ },
+ "library/appeal-steps/sections/1/heading": {
+  "en": "The steps",
+  "es": "Los pasos"
+ },
+ "library/appeal-steps/sections/2/heading": {
+  "en": "Forms and help",
+  "es": "Formularios y ayuda"
+ },
+ "library/good-cause/title": {
+  "en": "Missed an appeal deadline? Asking for more time",
+  "es": "¿Se le pasó el plazo para apelar? Cómo pedir más tiempo"
+ },
+ "library/good-cause/plain": {
+  "en": "You can still ask after the deadline. Here is what Social Security looks at, and reasons it accepts.",
+  "es": "Todavía puede pedirlo después del plazo. Esto es lo que mira el Seguro Social y las razones que acepta."
+ },
+ "library/good-cause/sections/0/heading": {
+  "en": "You can still ask",
+  "es": "Todavía puede pedirlo"
+ },
+ "library/good-cause/sections/1/heading": {
+  "en": "Reasons Social Security lists",
+  "es": "Razones que menciona el Seguro Social"
+ },
+ "library/deadlines/title": {
+  "en": "How benefit deadlines are counted",
+  "es": "Cómo se cuentan los plazos de los beneficios"
+ },
+ "library/deadlines/plain": {
+  "en": "When a letter's clock starts, what happens on weekends and holidays, and how to count the days.",
+  "es": "Cuándo empieza a correr el plazo de una carta, qué pasa con los fines de semana y feriados, y cómo contar los días."
+ },
+ "library/deadlines/sections/0/heading": {
+  "en": "Social Security letters",
+  "es": "Cartas del Seguro Social"
+ },
+ "library/deadlines/sections/1/heading": {
+  "en": "Holidays",
+  "es": "Feriados"
+ },
+ "library/deadlines/sections/2/heading": {
+  "en": "Other programs count differently",
+  "es": "Otros programas cuentan distinto"
+ },
+ "library/disability-ended/title": {
+  "en": "When disability benefits are stopped",
+  "es": "Cuando suspenden los beneficios por incapacidad"
+ },
+ "library/disability-ended/plain": {
+  "en": "How to keep payments coming while you appeal, the deadlines, and the forms.",
+  "es": "Cómo seguir recibiendo los pagos mientras apela, los plazos y los formularios."
+ },
+ "library/disability-ended/sections/0/heading": {
+  "en": "Keep payments while you appeal",
+  "es": "Siga recibiendo pagos mientras apela"
+ },
+ "library/disability-ended/sections/1/heading": {
+  "en": "The appeal",
+  "es": "La apelación"
+ },
+ "library/disability-review/title": {
+  "en": "Disability reviews",
+  "es": "Revisiones de la incapacidad"
+ },
+ "library/disability-review/plain": {
+  "en": "Why Social Security reviews disability benefits, how often, and what happens if you don't answer.",
+  "es": "Por qué el Seguro Social revisa los beneficios por incapacidad, cada cuánto, y qué pasa si no contesta."
+ },
+ "library/disability-review/sections/0/heading": {
+  "en": "The review",
+  "es": "La revisión"
+ },
+ "library/disability-review/sections/1/heading": {
+  "en": "If you don't answer",
+  "es": "Si no contesta"
+ },
+ "library/disability-review/sections/2/heading": {
+  "en": "If benefits stop",
+  "es": "Si suspenden los beneficios"
+ },
+ "library/work-disability/title": {
+  "en": "Working while on disability benefits",
+  "es": "Trabajar mientras recibe beneficios por incapacidad"
+ },
+ "library/work-disability/plain": {
+  "en": "The trial work period, the 36 months after it, and how to restart benefits if you have to stop working.",
+  "es": "El período de trabajo de prueba, los 36 meses que siguen, y cómo reanudar los beneficios si tiene que dejar de trabajar."
+ },
+ "library/work-disability/sections/0/heading": {
+  "en": "The earnings levels",
+  "es": "Los niveles de ganancias"
+ },
+ "library/work-disability/sections/1/heading": {
+  "en": "How work affects benefits",
+  "es": "Cómo afecta el trabajo a los beneficios"
+ },
+ "library/work-disability/sections/2/heading": {
+  "en": "If you have to stop working",
+  "es": "Si tiene que dejar de trabajar"
+ },
+ "library/work-retirement/title": {
+  "en": "Working while getting retirement benefits",
+  "es": "Trabajar mientras recibe beneficios de jubilación"
+ },
+ "library/work-retirement/plain": {
+  "en": "The earnings test before full retirement age, and why held-back benefits are not lost.",
+  "es": "La prueba de ganancias antes de la plena edad de jubilación, y por qué los beneficios retenidos no se pierden."
+ },
+ "library/work-retirement/sections/0/heading": {
+  "en": "The earnings test",
+  "es": "La prueba de ganancias"
+ },
+ "library/ssi-resources/title": {
+  "en": "SSI's $2,000 limit on what you own",
+  "es": "El límite de $2,000 del SSI en lo que tiene"
+ },
+ "library/ssi-resources/plain": {
+  "en": "What counts toward the limit, what does not, and how to avoid an overpayment.",
+  "es": "Qué cuenta para el límite, qué no cuenta, y cómo evitar un sobrepago."
+ },
+ "library/ssi-resources/sections/0/heading": {
+  "en": "The limit",
+  "es": "El límite"
+ },
+ "library/ssi-resources/sections/1/heading": {
+  "en": "What does not count",
+  "es": "Lo que no cuenta"
+ },
+ "library/ssi-resources/sections/2/heading": {
+  "en": "Giving things away",
+  "es": "Regalar cosas"
+ },
+ "library/ssi-living/title": {
+  "en": "How help with rent and bills affects SSI",
+  "es": "Cómo afecta al SSI la ayuda con el alquiler y las cuentas"
+ },
+ "library/ssi-living/plain": {
+  "en": "Why SSI can go down when someone else pays your shelter costs, and when it does not.",
+  "es": "Por qué el SSI puede bajar cuando otra persona paga sus gastos de vivienda, y cuándo no baja."
+ },
+ "library/ssi-living/sections/0/heading": {
+  "en": "The SSI amount",
+  "es": "La cantidad del SSI"
+ },
+ "library/ssi-living/sections/1/heading": {
+  "en": "Help with shelter",
+  "es": "Ayuda con la vivienda"
+ },
+ "library/ssi-living/sections/2/heading": {
+  "en": "Reporting and appeals",
+  "es": "Informes y apelaciones"
+ },
+ "library/reporting/title": {
+  "en": "Changes you must report to Social Security",
+  "es": "Cambios que tiene que informar al Seguro Social"
+ },
+ "library/reporting/plain": {
+  "en": "What to report, how fast, and what happens if you don't.",
+  "es": "Qué informar, con qué rapidez, y qué pasa si no lo hace."
+ },
+ "library/reporting/sections/0/heading": {
+  "en": "How fast",
+  "es": "Con qué rapidez"
+ },
+ "library/reporting/sections/1/heading": {
+  "en": "How to report",
+  "es": "Cómo informar"
+ },
+ "library/reporting/sections/2/heading": {
+  "en": "What to report",
+  "es": "Qué informar"
+ },
+ "library/part-b-late/title": {
+  "en": "Signing up late for Medicare Part B",
+  "es": "Inscribirse tarde en la Parte B de Medicare"
+ },
+ "library/part-b-late/plain": {
+  "en": "The late penalty, when you can sign up, and the special periods that avoid the penalty.",
+  "es": "La multa por inscripción tardía, cuándo puede inscribirse, y los períodos especiales que evitan la multa."
+ },
+ "library/part-b-late/sections/0/heading": {
+  "en": "The penalty",
+  "es": "La multa"
+ },
+ "library/part-b-late/sections/1/heading": {
+  "en": "When you can sign up",
+  "es": "Cuándo puede inscribirse"
+ },
+ "library/irmaa/title": {
+  "en": "Higher Medicare premiums because of income (IRMAA)",
+  "es": "Primas de Medicare más altas por sus ingresos (IRMAA)"
+ },
+ "library/irmaa/plain": {
+  "en": "How income from two years ago sets your Part B premium, and how to ask for a new decision.",
+  "es": "Cómo los ingresos de hace dos años fijan su prima de la Parte B, y cómo pedir una nueva decisión."
+ },
+ "library/irmaa/sections/0/heading": {
+  "en": "The premium",
+  "es": "La prima"
+ },
+ "library/irmaa/sections/1/heading": {
+  "en": "Asking for a lower amount",
+  "es": "Cómo pedir una cantidad más baja"
+ },
+ "library/medicare-costs/title": {
+  "en": "Help paying Medicare costs",
+  "es": "Ayuda para pagar los costos de Medicare"
+ },
+ "library/medicare-costs/plain": {
+  "en": "Medicare Savings Programs and Extra Help: what they pay and the income limits.",
+  "es": "Los Programas de Ahorros de Medicare y la Ayuda Adicional: qué pagan y los límites de ingresos."
+ },
+ "library/medicare-costs/sections/0/heading": {
+  "en": "The programs",
+  "es": "Los programas"
+ },
+ "library/medicare-costs/sections/1/heading": {
+  "en": "How to apply",
+  "es": "Cómo solicitar"
+ },
+ "library/medicare-costs/sections/2/heading": {
+  "en": "If you are in QMB",
+  "es": "Si está en QMB"
+ },
+ "library/medicare-bills/title": {
+  "en": "Medicare bills, notices and plan appeals",
+  "es": "Facturas, avisos y apelaciones de planes de Medicare"
+ },
+ "library/medicare-bills/plain": {
+  "en": "How to read a Medicare Summary Notice, check a bill, and appeal a plan's denial.",
+  "es": "Cómo leer un Resumen de Medicare (Medicare Summary Notice), revisar una factura y apelar la negación de un plan."
+ },
+ "library/medicare-bills/sections/0/heading": {
+  "en": "Your Medicare Summary Notice",
+  "es": "Su Resumen de Medicare"
+ },
+ "library/medicare-bills/sections/1/heading": {
+  "en": "Appealing a Medicare plan",
+  "es": "Apelar a un plan de Medicare"
+ },
+ "library/fair-hearings/title": {
+  "en": "Fair hearings for SNAP and Medicaid",
+  "es": "Audiencias imparciales del SNAP y Medicaid"
+ },
+ "library/fair-hearings/plain": {
+  "en": "How to ask for a hearing in Florida, keeping benefits while you wait, and your rights at the hearing.",
+  "es": "Cómo pedir una audiencia en Florida, seguir recibiendo beneficios mientras espera, y sus derechos en la audiencia."
+ },
+ "library/fair-hearings/sections/0/heading": {
+  "en": "Asking for a hearing",
+  "es": "Cómo pedir una audiencia"
+ },
+ "library/fair-hearings/sections/1/heading": {
+  "en": "Keeping benefits while you wait",
+  "es": "Seguir recibiendo beneficios mientras espera"
+ },
+ "library/fair-hearings/sections/2/heading": {
+  "en": "At the hearing and after",
+  "es": "En la audiencia y después"
+ },
+ "library/renewals/title": {
+  "en": "Renewals, proof requests and cases closed for paperwork",
+  "es": "Renovaciones, pedidos de pruebas y casos cerrados por papeles"
+ },
+ "library/renewals/plain": {
+  "en": "How much time you get, what the agency must do first, and how to reopen a case closed for paperwork.",
+  "es": "Cuánto tiempo le dan, qué tiene que hacer primero la agencia, y cómo reabrir un caso cerrado por papeles."
+ },
+ "library/renewals/sections/0/heading": {
+  "en": "Renewals",
+  "es": "Renovaciones"
+ },
+ "library/renewals/sections/1/heading": {
+  "en": "Requests for proof",
+  "es": "Pedidos de pruebas"
+ },
+ "library/renewals/sections/2/heading": {
+  "en": "Closed for paperwork",
+  "es": "Cerrado por papeles"
+ },
+ "library/snap-overpayment/title": {
+  "en": "When the state says you got too much SNAP",
+  "es": "Cuando el estado dice que recibió SNAP de más"
+ },
+ "library/snap-overpayment/plain": {
+  "en": "The three kinds of SNAP claims, how much can be taken each month, and your right to a hearing.",
+  "es": "Los tres tipos de reclamos del SNAP, cuánto pueden descontar cada mes, y su derecho a una audiencia."
+ },
+ "library/snap-overpayment/sections/0/heading": {
+  "en": "The claim letter",
+  "es": "La carta del reclamo"
+ },
+ "library/snap-overpayment/sections/1/heading": {
+  "en": "Your options",
+  "es": "Sus opciones"
+ },
+ "library/snap-overpayment/sections/2/heading": {
+  "en": "Repayment",
+  "es": "El pago"
+ },
+ "library/snap-work-rules/title": {
+  "en": "SNAP and Medicaid work rules",
+  "es": "Las reglas de trabajo del SNAP y Medicaid"
+ },
+ "library/snap-work-rules/plain": {
+  "en": "The work requirement, the 3-month time limit, who is exempt, and how months are counted.",
+  "es": "El requisito de trabajo, el límite de 3 meses, quién está exento, y cómo se cuentan los meses."
+ },
+ "library/snap-work-rules/sections/0/heading": {
+  "en": "The rules",
+  "es": "Las reglas"
+ },
+ "library/stolen-snap/title": {
+  "en": "If your SNAP benefits were stolen",
+  "es": "Si le robaron sus beneficios del SNAP"
+ },
+ "library/stolen-snap/plain": {
+  "en": "What to do right away, and how to protect your EBT card.",
+  "es": "Qué hacer en seguida, y cómo proteger su tarjeta EBT."
+ },
+ "library/stolen-snap/sections/0/heading": {
+  "en": "What to do",
+  "es": "Qué hacer"
+ },
+ "library/payee/title": {
+  "en": "Representative payees",
+  "es": "Representantes de beneficiario"
+ },
+ "library/payee/plain": {
+  "en": "When someone else manages a person's benefits: rights, appeals, duties and reports.",
+  "es": "Cuando otra persona maneja los beneficios de alguien: derechos, apelaciones, deberes e informes."
+ },
+ "library/payee/sections/0/heading": {
+  "en": "If you have a payee",
+  "es": "Si tiene un representante"
+ },
+ "library/payee/sections/1/heading": {
+  "en": "If you are a payee",
+  "es": "Si usted es representante"
+ },
+ "library/permission/title": {
+  "en": "Letting someone help you with an agency",
+  "es": "Dejar que alguien le ayude con una agencia"
+ },
+ "library/permission/plain": {
+  "en": "Which form lets a family member or helper talk to Social Security, Medicare or Florida DCF for you.",
+  "es": "Qué formulario permite que un familiar o alguien que le ayuda hable por usted con el Seguro Social, Medicare o el DCF de Florida."
+ },
+ "library/permission/sections/0/heading": {
+  "en": "The forms",
+  "es": "Los formularios"
+ },
+ "library/scams/title": {
+  "en": "How to spot a benefits scam",
+  "es": "Cómo reconocer una estafa con beneficios"
+ },
+ "library/scams/plain": {
+  "en": "What agencies never do, how to check a message, and where to report it.",
+  "es": "Lo que las agencias nunca hacen, cómo revisar un mensaje, y dónde denunciarlo."
+ },
+ "library/scams/sections/0/heading": {
+  "en": "What agencies never do",
+  "es": "Lo que las agencias nunca hacen"
+ },
+ "library/scams/sections/1/heading": {
+  "en": "What to do",
+  "es": "Qué hacer"
+ },
+ "library/scams/sections/2/heading": {
+  "en": "Where to report",
+  "es": "Dónde denunciar"
+ },
+ "library/after-death/title": {
+  "en": "When someone who got benefits dies",
+  "es": "Cuando muere alguien que recibía beneficios"
+ },
+ "library/after-death/plain": {
+  "en": "Which payments must be returned, the $255 payment, survivors benefits and Medicaid estate recovery.",
+  "es": "Qué pagos hay que devolver, el pago de $255, los beneficios para sobrevivientes y la recuperación de Medicaid de la herencia."
+ },
+ "library/after-death/sections/0/heading": {
+  "en": "Social Security and SSI",
+  "es": "Seguro Social y SSI"
+ },
+ "library/after-death/sections/1/heading": {
+  "en": "Medicaid estate recovery",
+  "es": "Recuperación de Medicaid de la herencia"
+ },
+ "library/housing-rent/title": {
+  "en": "How housing rent is worked out",
+  "es": "Cómo se calcula el alquiler de la vivienda"
+ },
+ "library/housing-rent/plain": {
+  "en": "How the housing authority sets your rent, the deductions, and asking for a review when income changes.",
+  "es": "Cómo fija su alquiler la autoridad de vivienda, las deducciones, y cómo pedir una revisión cuando cambian sus ingresos."
+ },
+ "library/housing-rent/sections/0/heading": {
+  "en": "Your rent",
+  "es": "Su alquiler"
+ },
+ "library/utility-shutoff/title": {
+  "en": "If your power or gas may be shut off",
+  "es": "Si le pueden cortar la luz o el gas"
+ },
+ "library/utility-shutoff/plain": {
+  "en": "Florida's shutoff notice rules, medical needs, disputes, and help paying the bill.",
+  "es": "Las reglas de Florida sobre avisos de corte, necesidades médicas, disputas y ayuda para pagar la factura."
+ },
+ "library/utility-shutoff/sections/0/heading": {
+  "en": "Your rights and help",
+  "es": "Sus derechos y ayuda"
+ },
+ "library/va-debt/title": {
+  "en": "VA debt letters",
+  "es": "Cartas de deuda de VA"
+ },
+ "library/va-debt/plain": {
+  "en": "Waivers, deadlines to stop collection, and appeals for VA benefit debts.",
+  "es": "Renuncias (waivers), plazos para detener el cobro, y apelaciones de deudas de beneficios de VA."
+ },
+ "library/va-debt/sections/0/heading": {
+  "en": "Your options",
+  "es": "Sus opciones"
+ },
+ "library/ra-overpayment/title": {
+  "en": "Unemployment overpayments in Florida",
+  "es": "Sobrepagos de desempleo en Florida"
+ },
+ "library/ra-overpayment/plain": {
+  "en": "The 20-day appeal, how repayment is collected, and when it may not be taken from future benefits.",
+  "es": "La apelación de 20 días, cómo se cobra el pago, y cuándo no se puede descontar de beneficios futuros."
+ },
+ "library/ra-overpayment/sections/0/heading": {
+  "en": "Your options",
+  "es": "Sus opciones"
+ },
+ "library/medicaid-ending/title": {
+  "en": "When Medicaid ends",
+  "es": "Cuando termina Medicaid"
+ },
+ "library/medicaid-ending/plain": {
+  "en": "Coverage options after Medicaid: KidCare for children and HealthCare.gov for adults.",
+  "es": "Opciones de cobertura después de Medicaid: KidCare para niños y HealthCare.gov para adultos."
+ },
+ "library/medicaid-ending/sections/0/heading": {
+  "en": "Your options",
+  "es": "Sus opciones"
+ },
+ "library/offsets/title": {
+  "en": "When other debts are taken from benefits",
+  "es": "Cuando le descuentan otras deudas de los beneficios"
+ },
+ "library/offsets/plain": {
+  "en": "Which debts can be taken from Social Security, which cannot, and the notice you must get first.",
+  "es": "Qué deudas se pueden descontar del Seguro Social, cuáles no, y el aviso que tiene que recibir antes."
+ },
+ "library/offsets/sections/0/heading": {
+  "en": "What can and cannot be taken",
+  "es": "Lo que se puede y no se puede descontar"
+ },
+ "glossary/overpayment/term": {
+  "en": "Overpayment",
+  "es": "Sobrepago (overpayment)"
+ },
+ "glossary/overpayment/plain": {
+  "en": "An overpayment is when you get more money from Social Security than you should have. You are asked to pay it back, but you may appeal if you think it is wrong, or ask for a waiver.",
+  "es": "Un sobrepago ocurre cuando usted recibe del Seguro Social más dinero del que le correspondía. Se le pide que lo devuelva, pero usted puede apelar si cree que es un error, o pedir una exención de cobro (waiver)."
+ },
+ "glossary/underpayment/term": {
+  "en": "Underpayment",
+  "es": "Pago insuficiente (underpayment)"
+ },
+ "glossary/underpayment/plain": {
+  "en": "An underpayment means a benefit that was due was not paid, or was paid at less than the amount due.",
+  "es": "Un pago insuficiente (underpayment) significa que un beneficio que se le debía no se pagó, o se pagó por menos de la cantidad debida."
+ },
+ "glossary/waiver/term": {
+  "en": "Waiver (of an overpayment)",
+  "es": "Exención de cobro de un sobrepago (waiver)"
+ },
+ "glossary/waiver/plain": {
+  "en": "A waiver (Form SSA-632-BK, Request for Waiver of Overpayment Recovery) is a request that Social Security not collect an overpayment. It may be approved if you were without fault and paying it back would take income you need for ordinary and necessary living expenses, or would be unfair.",
+  "es": "Una exención de cobro (waiver; formulario SSA-632-BK, Request for Waiver of Overpayment Recovery) es una solicitud para que el Seguro Social no cobre un sobrepago. Puede aprobarse si usted no tuvo culpa y devolver el dinero le quitaría ingresos que necesita para sus gastos de vida ordinarios y necesarios, o sería injusto."
+ },
+ "glossary/without-fault/term": {
+  "en": "Without fault",
+  "es": "Sin culpa (without fault)"
+ },
+ "glossary/without-fault/plain": {
+  "en": "\"Without fault\" means you did not cause the overpayment by giving information you knew or should have known was wrong, by not giving information you knew or should have known was important, or by accepting a payment you knew or could have been expected to know was incorrect. Social Security considers your whole situation, including your age and any physical, mental, educational or language limitations.",
+  "es": "\"Sin culpa\" (without fault) significa que usted no causó el sobrepago por dar información que sabía o debía saber que era incorrecta, por no dar información que sabía o debía saber que era importante, o por aceptar un pago que sabía o se podía esperar que supiera que era incorrecto. El Seguro Social considera toda su situación, incluida su edad y cualquier limitación física, mental, educativa o de idioma."
+ },
+ "glossary/withholding/term": {
+  "en": "Withholding (to repay an overpayment)",
+  "es": "Retención para recuperar un sobrepago (withholding)"
+ },
+ "glossary/withholding/plain": {
+  "en": "Withholding means Social Security takes money out of your monthly payment to repay an overpayment. If you do not pay it back within 30 days of the date on your notice, Social Security automatically withholds 50% of your benefit or 10% of your SSI payment each month until it is repaid; Social Security says that if you ask for a waiver or appeal within 30 days, it will not collect until it decides.",
+  "es": "Retención (withholding) significa que el Seguro Social descuenta dinero de su pago mensual para recuperar un sobrepago. Si usted no lo devuelve dentro de los 30 días de la fecha de su aviso, el Seguro Social retiene automáticamente el 50% de su beneficio o el 10% de su pago de SSI cada mes hasta que se pague; el Seguro Social dice que si usted pide una exención de cobro (waiver) o apela dentro de los 30 días, no cobrará hasta que decida."
+ },
+ "glossary/reconsideration/term": {
+  "en": "Reconsideration",
+  "es": "Reconsideración (reconsideration)"
+ },
+ "glossary/reconsideration/plain": {
+  "en": "Reconsideration is the first level of appeal of a Social Security or SSI decision: a complete review of your claim by someone who did not take part in the first decision. You generally have 60 days from the date you receive the notice to ask for it.",
+  "es": "La reconsideración es el primer nivel de apelación de una decisión del Seguro Social o de SSI: una revisión completa de su caso hecha por alguien que no participó en la primera decisión. Por lo general, usted tiene 60 días desde la fecha en que recibe el aviso para pedirla."
+ },
+ "glossary/form-ssa-561/term": {
+  "en": "Form SSA-561 (Request for Reconsideration)",
+  "es": "Formulario SSA-561 (Request for Reconsideration)"
+ },
+ "glossary/form-ssa-561/plain": {
+  "en": "Form SSA-561, Request for Reconsideration, is the paper form for asking Social Security to reconsider a decision you do not agree with. You may also request an appeal online.",
+  "es": "El formulario SSA-561, Request for Reconsideration, es el formulario en papel para pedir al Seguro Social que reconsidere una decisión con la que usted no está de acuerdo. También puede pedir la apelación por internet."
+ },
+ "glossary/administrative-law-judge/term": {
+  "en": "Administrative law judge (ALJ)",
+  "es": "Juez de derecho administrativo (ALJ)"
+ },
+ "glossary/administrative-law-judge/plain": {
+  "en": "An administrative law judge (ALJ) is the judge who holds the hearing in a Social Security or SSI appeal. The hearing is the second level of appeal, after reconsideration, and the judge did not take part in the earlier decisions.",
+  "es": "Un juez de derecho administrativo (ALJ) es el juez que realiza la audiencia en una apelación del Seguro Social o de SSI. La audiencia es el segundo nivel de apelación, después de la reconsideración, y el juez no participó en las decisiones anteriores."
+ },
+ "glossary/appeals-council/term": {
+  "en": "Appeals Council",
+  "es": "Consejo de Apelaciones (Appeals Council)"
+ },
+ "glossary/appeals-council/plain": {
+  "en": "The Appeals Council is the third level of appeal at Social Security. If you disagree with your hearing decision, you may ask it to review the decision; it may deny or dismiss your request, or grant review.",
+  "es": "El Consejo de Apelaciones (Appeals Council) es el tercer nivel de apelación en el Seguro Social. Si usted no está de acuerdo con la decisión de su audiencia, puede pedirle que revise la decisión; el Consejo puede denegar o desestimar su solicitud, o aceptar revisarla."
+ },
+ "glossary/good-cause/term": {
+  "en": "Good cause (for missing a deadline)",
+  "es": "Causa justificada por no cumplir un plazo (good cause)"
+ },
+ "glossary/good-cause/plain": {
+  "en": "Good cause means a good reason for missing a deadline, such as the deadline to appeal. Social Security looks at what kept you from asking on time, whether its own action misled you, and any physical, mental, educational or language limitations; if you have a good reason, it may give you more time.",
+  "es": "Causa justificada (good cause) significa una buena razón por no cumplir un plazo, como el plazo para apelar. El Seguro Social considera qué le impidió pedirlo a tiempo, si una acción del propio Seguro Social le confundió, y cualquier limitación física, mental, educativa o de idioma; si usted tiene una buena razón, puede darle más tiempo."
+ },
+ "glossary/five-day-mail-rule/term": {
+  "en": "5-day mail rule (date you receive the notice)",
+  "es": "Regla de 5 días por correo (fecha en que recibe el aviso)"
+ },
+ "glossary/five-day-mail-rule/plain": {
+  "en": "Social Security appeal deadlines generally run from the date you receive the notice, not the date printed on it. Social Security assumes you get a notice within 5 days after the date on the letter, unless you can show you got it later.",
+  "es": "Los plazos de apelación del Seguro Social por lo general se cuentan desde la fecha en que usted recibe el aviso, no desde la fecha impresa en él. El Seguro Social supone que usted recibe un aviso dentro de los 5 días después de la fecha de la carta, a menos que usted pueda demostrar que lo recibió más tarde."
+ },
+ "glossary/notice-of-planned-action/term": {
+  "en": "Notice of Planned Action (SSI)",
+  "es": "Notice of Planned Action (aviso de acción planeada de SSI)"
+ },
+ "glossary/notice-of-planned-action/plain": {
+  "en": "A Notice of Planned Action is an SSI letter that says Social Security plans to reduce, suspend or end your future SSI payments. It must reach you at least 10 days before Social Security acts, and it explains your right to appeal and to keep your payment going through the first level of appeal.",
+  "es": "Un Notice of Planned Action es una carta de SSI que dice que el Seguro Social planea reducir, suspender o terminar sus pagos futuros de SSI. Debe llegarle al menos 10 días antes de que el Seguro Social actúe, y explica su derecho a apelar y a seguir recibiendo su pago durante el primer nivel de apelación."
+ },
+ "glossary/notice-of-case-action/term": {
+  "en": "Notice of Case Action (Florida)",
+  "es": "Notice of Case Action (aviso de acción sobre su caso, Florida)"
+ },
+ "glossary/notice-of-case-action/plain": {
+  "en": "A Notice of Case Action is a notice from Florida's Department of Children and Families (DCF) about your SNAP, cash assistance or Medicaid case. If you disagree, a fair hearing must be requested within 90 days of the Notice of Case Action.",
+  "es": "Un Notice of Case Action es un aviso del Departamento de Niños y Familias de Florida (DCF) sobre su caso de SNAP, asistencia en efectivo o Medicaid. Si usted no está de acuerdo, se debe pedir una audiencia imparcial (fair hearing) dentro de los 90 días del Notice of Case Action."
+ },
+ "glossary/fair-hearing/term": {
+  "en": "Fair hearing",
+  "es": "Audiencia imparcial (fair hearing)"
+ },
+ "glossary/fair-hearing/plain": {
+  "en": "A fair hearing is a way to challenge an agency's decision about benefits such as SNAP, cash assistance or Medicaid, in front of a neutral hearing officer. In Florida, it must be requested within 90 days of the Notice of Case Action.",
+  "es": "Una audiencia imparcial (fair hearing) es una manera de cuestionar la decisión de una agencia sobre beneficios como SNAP, asistencia en efectivo o Medicaid, ante un oficial de audiencias neutral. En Florida, se debe pedir dentro de los 90 días del Notice of Case Action."
+ },
+ "glossary/continuation-of-benefits/term": {
+  "en": "Continuation of benefits (during an appeal)",
+  "es": "Continuación de beneficios durante una apelación"
+ },
+ "glossary/continuation-of-benefits/plain": {
+  "en": "Continuation of benefits means your payment keeps coming while you appeal, if you ask in time. For SSI, if you ask for reconsideration in writing within 10 days of the date you receive the notice, the payment you are getting may continue until the reconsideration decision; if you lose the appeal, you might have to pay back incorrect payments.",
+  "es": "La continuación de beneficios significa que su pago sigue llegando mientras usted apela, si lo pide a tiempo. Para SSI, si usted pide una reconsideración por escrito dentro de los 10 días de la fecha en que recibe el aviso, el pago que recibe puede continuar hasta la decisión de reconsideración; si pierde la apelación, es posible que tenga que devolver los pagos incorrectos."
+ },
+ "glossary/representative-payee/term": {
+  "en": "Representative payee",
+  "es": "Representante de beneficiario (representative payee)"
+ },
+ "glossary/representative-payee/plain": {
+  "en": "A representative payee is a person or organization that Social Security appoints to receive your payments for you. The payee must use the money to pay for your current needs.",
+  "es": "Un representante de beneficiario (representative payee) es una persona u organización que el Seguro Social nombra para recibir sus pagos por usted. El representante debe usar el dinero para pagar sus necesidades actuales."
+ },
+ "glossary/appointed-representative/term": {
+  "en": "Representative (appointed with Form SSA-1696)",
+  "es": "Representante (nombrado con el formulario SSA-1696)"
+ },
+ "glossary/appointed-representative/plain": {
+  "en": "A representative is someone you choose, such as an attorney or other qualified person, to help you when you do business with Social Security. You appoint the person in writing with Form SSA-1696, and the representative cannot charge or collect a fee from you without written approval from Social Security.",
+  "es": "Un representante es alguien que usted elige, como un abogado u otra persona calificada, para ayudarle en sus trámites con el Seguro Social. Usted nombra a la persona por escrito con el formulario SSA-1696, y el representante no puede cobrarle ni recibir honorarios de usted sin la aprobación por escrito del Seguro Social."
+ },
+ "glossary/authorized-representative/term": {
+  "en": "Authorized representative",
+  "es": "Representante autorizado (authorized representative)"
+ },
+ "glossary/authorized-representative/plain": {
+  "en": "An authorized representative is a person or organization you choose to act for you with a benefits agency. For Medicaid, you may authorize your representative to sign your application, complete and submit your renewal form, get copies of your notices and act for you in other matters with the agency.",
+  "es": "Un representante autorizado (authorized representative) es una persona u organización que usted elige para actuar en su nombre ante una agencia de beneficios. Para Medicaid, usted puede autorizar a su representante a firmar su solicitud, completar y enviar su formulario de renovación, recibir copias de sus avisos y actuar por usted en otros asuntos con la agencia."
+ },
+ "glossary/power-of-attorney/term": {
+  "en": "Power of attorney (compared with a payee)",
+  "es": "Poder legal (power of attorney) comparado con un representante de beneficiario"
+ },
+ "glossary/power-of-attorney/plain": {
+  "en": "Having power of attorney for someone is not the same thing as being their representative payee. To be a payee, a person or organization must apply for and be appointed by Social Security.",
+  "es": "Tener un poder legal (power of attorney) de una persona no es lo mismo que ser su representante de beneficiario (representative payee). Para ser representante de beneficiario, una persona u organización debe solicitarlo y ser nombrada por el Seguro Social."
+ },
+ "glossary/form-ssa-795/term": {
+  "en": "Form SSA-795 (Statement of Claimant or Other Person)",
+  "es": "Formulario SSA-795 (Statement of Claimant or Other Person)"
+ },
+ "glossary/form-ssa-795/plain": {
+  "en": "Form SSA-795, Statement of Claimant or Other Person, is a Social Security form for giving a signed written statement. You sign it under penalty of perjury, and Social Security uses the information to determine benefits eligibility.",
+  "es": "El formulario SSA-795, Statement of Claimant or Other Person, es un formulario del Seguro Social para dar una declaración escrita y firmada. Usted lo firma bajo pena de perjurio, y el Seguro Social usa la información para determinar la elegibilidad para beneficios."
+ },
+ "glossary/benefit-verification-letter/term": {
+  "en": "Benefit verification letter",
+  "es": "Carta de verificación de beneficios (benefit verification letter)"
+ },
+ "glossary/benefit-verification-letter/plain": {
+  "en": "A benefit verification letter, sometimes called a budget letter, benefits letter, proof of income letter or proof of award letter, is proof that you get Social Security, SSI or Medicare, that you have applied for benefits, or that you have never received benefits or SSI. You can get one right away in a personal my Social Security account, or ask by phone at 1-800-772-1213.",
+  "es": "Una carta de verificación de beneficios (benefit verification letter), a veces llamada carta de presupuesto, carta de beneficios, carta de comprobante de ingresos o carta de comprobante de concesión, es prueba de que usted recibe Seguro Social, SSI o Medicare, de que ha solicitado beneficios, o de que nunca ha recibido beneficios ni SSI. Puede obtenerla de inmediato en una cuenta personal my Social Security, o pedirla por teléfono al 1-800-772-1213."
+ },
+ "glossary/ssa-1099/term": {
+  "en": "SSA-1099 (Social Security Benefit Statement)",
+  "es": "SSA-1099 (declaración de beneficios del Seguro Social)"
+ },
+ "glossary/ssa-1099/plain": {
+  "en": "An SSA-1099 is a tax form Social Security mails each January to people who receive Social Security benefits. It shows the total amount of benefits you received in the previous year; SSI payments are not taxed, and if SSI is the only payment you get, no tax form is issued.",
+  "es": "El SSA-1099 es un formulario de impuestos que el Seguro Social envía por correo cada enero a las personas que reciben beneficios de Seguro Social. Muestra la cantidad total de beneficios que usted recibió el año anterior; los pagos de SSI no pagan impuestos, y si el SSI es el único pago que usted recibe, no se emite un formulario de impuestos."
+ },
+ "glossary/cola/term": {
+  "en": "COLA (cost-of-living adjustment)",
+  "es": "COLA (ajuste por costo de vida)"
+ },
+ "glossary/cola/plain": {
+  "en": "A COLA (cost-of-living adjustment) is a change in Social Security and SSI payments meant to keep inflation from eroding their purchasing power. It is based on the percentage increase in a consumer price index called the CPI-W.",
+  "es": "Un COLA (ajuste por costo de vida) es un cambio en los pagos de Seguro Social y SSI que busca que la inflación no reduzca su poder de compra. Se basa en el aumento porcentual de un índice de precios al consumidor llamado CPI-W."
+ },
+ "glossary/full-retirement-age/term": {
+  "en": "Full retirement age",
+  "es": "Plena edad de jubilación (full retirement age)"
+ },
+ "glossary/full-retirement-age/plain": {
+  "en": "Full retirement age (also called normal retirement age) is the age when you are entitled to full Social Security retirement benefits. It is 67 for people born in 1960 or later; if you start benefits before your full retirement age, your benefit is reduced.",
+  "es": "La plena edad de jubilación (full retirement age), también llamada edad normal de jubilación, es la edad en que usted tiene derecho a los beneficios completos de jubilación del Seguro Social. Es 67 para las personas nacidas en 1960 o después; si usted empieza a recibir beneficios antes de su plena edad de jubilación, su beneficio se reduce."
+ },
+ "glossary/ssdi/term": {
+  "en": "SSDI (Social Security Disability Insurance)",
+  "es": "SSDI (Seguro por Incapacidad del Seguro Social)"
+ },
+ "glossary/ssdi/plain": {
+  "en": "SSDI (Social Security Disability Insurance) gives monthly payments to people who have a disability that stops or limits their ability to work and who have enough work history.",
+  "es": "El SSDI (Social Security Disability Insurance, Seguro por Incapacidad del Seguro Social) da pagos mensuales a las personas que tienen una incapacidad que les impide o limita trabajar y que tienen suficiente historial de trabajo."
+ },
+ "glossary/ssi/term": {
+  "en": "SSI (Supplemental Security Income)",
+  "es": "SSI (Seguridad de Ingreso Suplementario)"
+ },
+ "glossary/ssi/plain": {
+  "en": "SSI (Supplemental Security Income) pays monthly benefits to people with limited income and resources who are blind, age 65 or older, or have a qualifying disability. Unlike Social Security benefits, SSI is not based on your prior work or a family member's prior work.",
+  "es": "El SSI (Supplemental Security Income, Seguridad de Ingreso Suplementario) paga beneficios mensuales a personas con ingresos y recursos limitados que son ciegas, tienen 65 años o más, o tienen una incapacidad que califica. A diferencia de los beneficios de Seguro Social, el SSI no se basa en su trabajo anterior ni en el trabajo anterior de un familiar."
+ },
+ "glossary/resources/term": {
+  "en": "Resources (countable resources)",
+  "es": "Recursos (recursos contables)"
+ },
+ "glossary/resources/plain": {
+  "en": "Resources are things you own. For SSI, the limit for countable resources is $2,000 for an individual and $3,000 for a couple; the home you live in and one vehicle used for transportation do not count.",
+  "es": "Los recursos son las cosas que usted posee. Para SSI, el límite de recursos contables es $2,000 para una persona y $3,000 para una pareja; la casa donde usted vive y un vehículo que se usa para transporte no cuentan."
+ },
+ "glossary/in-kind-support-and-maintenance/term": {
+  "en": "In-kind support and maintenance (ISM)",
+  "es": "Sustento y manutención en especie (ISM)"
+ },
+ "glossary/in-kind-support-and-maintenance/plain": {
+  "en": "In-kind support and maintenance (ISM) is help with food or shelter that somebody else provides for you; since September 30, 2024, food is no longer included in ISM calculations. Getting this help with shelter, such as rent, mortgage or utilities, can reduce your monthly SSI payment.",
+  "es": "El sustento y manutención en especie (in-kind support and maintenance, ISM) es la ayuda con comida o alojamiento que otra persona le da; desde el 30 de septiembre de 2024, la comida ya no se incluye en los cálculos de ISM. Recibir esta ayuda con el alojamiento, como el alquiler, la hipoteca o los servicios públicos, puede reducir su pago mensual de SSI."
+ },
+ "glossary/deeming/term": {
+  "en": "Deeming",
+  "es": "Atribución de ingresos y recursos (deeming)"
+ },
+ "glossary/deeming/plain": {
+  "en": "Deeming means Social Security counts part of someone else's income and resources as yours when it figures SSI. It can apply to a spouse or parent you live with, or to your sponsor if you are a noncitizen.",
+  "es": "La atribución (deeming) significa que el Seguro Social cuenta como suyos parte de los ingresos y recursos de otra persona al calcular el SSI. Puede aplicarse a un cónyuge o a un padre o madre con quien usted vive, o a su patrocinador si usted no es ciudadano."
+ },
+ "glossary/earned-income/term": {
+  "en": "Earned income (SSI)",
+  "es": "Ingreso devengado (earned income, SSI)"
+ },
+ "glossary/earned-income/plain": {
+  "en": "For SSI, earned income is wages, net earnings from self-employment, certain royalties, honoraria and sheltered workshop payments. SSI does not count the first $65 of earnings in a month, or half of the earnings over $65.",
+  "es": "Para SSI, el ingreso devengado (earned income) son los salarios, las ganancias netas del trabajo por cuenta propia, ciertas regalías, honorarios por presentaciones (honoraria) y pagos de talleres protegidos. El SSI no cuenta los primeros $65 de ganancias en un mes, ni la mitad de las ganancias por encima de $65."
+ },
+ "glossary/unearned-income/term": {
+  "en": "Unearned income (SSI)",
+  "es": "Ingreso no devengado (unearned income, SSI)"
+ },
+ "glossary/unearned-income/plain": {
+  "en": "For SSI, unearned income is all income that is not earned, such as Social Security benefits, pensions, State disability payments, unemployment benefits, interest income, dividends and cash from friends and relatives.",
+  "es": "Para SSI, el ingreso no devengado (unearned income) es todo ingreso que no es devengado, como beneficios de Seguro Social, pensiones, pagos estatales por incapacidad, beneficios por desempleo, ingresos por intereses, dividendos y dinero en efectivo de amigos y parientes."
+ },
+ "glossary/continuing-disability-review/term": {
+  "en": "Continuing Disability Review (CDR)",
+  "es": "Revisión de Continuación de Incapacidad (CDR)"
+ },
+ "glossary/continuing-disability-review/plain": {
+  "en": "A Continuing Disability Review (CDR) is Social Security's review of your medical condition while you get disability benefits. If improvement is expected, the review is normally within 6 to 18 months; if it is possible, about every 3 years; if it is not expected, about every 7 years.",
+  "es": "Una Revisión de Continuación de Incapacidad (Continuing Disability Review, CDR) es la revisión que hace el Seguro Social de su condición médica mientras usted recibe beneficios por incapacidad. Si se espera una mejoría, la revisión normalmente ocurre dentro de 6 a 18 meses; si es posible, aproximadamente cada 3 años; si no se espera, aproximadamente cada 7 años."
+ },
+ "glossary/trial-work-period/term": {
+  "en": "Trial work period",
+  "es": "Período de trabajo probatorio (trial work period)"
+ },
+ "glossary/trial-work-period/plain": {
+  "en": "The trial work period lets you test your ability to work for at least 9 months while you get full SSDI benefits, however much you earn, as long as you report your work and still have a disabling condition. The 9 months do not have to be in a row and must take place within 60 months (5 years).",
+  "es": "El período de trabajo probatorio (trial work period) le permite probar su capacidad de trabajar por al menos 9 meses mientras recibe sus beneficios completos de SSDI, sin importar cuánto gane, siempre que informe su trabajo y siga teniendo una condición incapacitante. Los 9 meses no tienen que ser seguidos y deben ocurrir dentro de un período de 60 meses (5 años)."
+ },
+ "glossary/substantial-gainful-activity/term": {
+  "en": "Substantial gainful activity (SGA)",
+  "es": "Trabajo sustancial y lucrativo (SGA)"
+ },
+ "glossary/substantial-gainful-activity/plain": {
+  "en": "Substantial gainful activity (SGA) is the term Social Security uses to describe a level of work activity and earnings. To meet the adult definition of disability, you must not be able to do SGA; Social Security publishes a monthly earnings amount that it usually considers substantial.",
+  "es": "Trabajo sustancial y lucrativo (substantial gainful activity, SGA) es el término que usa el Seguro Social para describir un nivel de actividad de trabajo y de ganancias. Para cumplir la definición de incapacidad para adultos, usted no debe poder hacer SGA; el Seguro Social publica una cantidad mensual de ganancias que generalmente considera sustancial."
+ },
+ "glossary/gross-income/term": {
+  "en": "Gross income (SNAP)",
+  "es": "Ingreso bruto (gross income, SNAP)"
+ },
+ "glossary/gross-income/plain": {
+  "en": "For SNAP, gross income is a household's total income that is not excluded, before any deductions are made. Net income is gross income minus allowable deductions.",
+  "es": "Para SNAP, el ingreso bruto (gross income) es el ingreso total del hogar que no está excluido, antes de hacer cualquier deducción. El ingreso neto (net income) es el ingreso bruto menos las deducciones permitidas."
+ },
+ "glossary/certification-period/term": {
+  "en": "Certification period (SNAP)",
+  "es": "Período de certificación (certification period, SNAP)"
+ },
+ "glossary/certification-period/plain": {
+  "en": "Your certification period is how long you will get SNAP before you must recertify. If you are found eligible, a notice tells you how long it is.",
+  "es": "Su período de certificación (certification period) es el tiempo durante el cual usted recibirá SNAP antes de tener que recertificar. Si se determina que usted es elegible, un aviso le dice cuánto dura."
+ },
+ "glossary/recertification/term": {
+  "en": "Recertification (renewal)",
+  "es": "Recertificación o renovación (recertification, renewal)"
+ },
+ "glossary/recertification/plain": {
+  "en": "Recertification means renewing your SNAP so it can continue after your certification period ends. You get a notice that says you must recertify to keep getting benefits; Medicaid calls a similar review a renewal.",
+  "es": "La recertificación (recertification) significa renovar su SNAP para que pueda continuar después de que termine su período de certificación. Usted recibe un aviso que dice que debe recertificar para seguir recibiendo beneficios; Medicaid llama renovación (renewal) a una revisión parecida."
+ },
+ "glossary/snap-interview/term": {
+  "en": "Interview (SNAP)",
+  "es": "Entrevista de SNAP (interview)"
+ },
+ "glossary/snap-interview/plain": {
+  "en": "After you apply for SNAP, you need to complete an eligibility interview and give proof (verification) of the information you provided. The interview is typically done over the telephone or in person.",
+  "es": "Después de solicitar SNAP, usted necesita completar una entrevista de elegibilidad y dar prueba (verification) de la información que proporcionó. La entrevista normalmente se hace por teléfono o en persona."
+ },
+ "glossary/verification/term": {
+  "en": "Verification (proof)",
+  "es": "Verificación o prueba (verification)"
+ },
+ "glossary/verification/plain": {
+  "en": "Verification means proof. For SNAP, it is the use of documents, or a contact with a third party, to confirm that statements or information are accurate, and the state must give you at least 10 days to provide it.",
+  "es": "Verificación (verification) significa prueba. Para SNAP, es el uso de documentos, o un contacto con un tercero, para confirmar que las declaraciones o la información son correctas, y el estado debe darle al menos 10 días para proporcionarla."
+ },
+ "glossary/ebt/term": {
+  "en": "EBT (Electronic Benefit Transfer)",
+  "es": "EBT (Transferencia Electrónica de Beneficios)"
+ },
+ "glossary/ebt/plain": {
+  "en": "EBT (Electronic Benefit Transfer) is the electronic system that lets a SNAP participant pay for food using SNAP benefits. Benefits come on an EBT card, which works like a debit card at SNAP authorized stores.",
+  "es": "EBT (Electronic Benefit Transfer, Transferencia Electrónica de Beneficios) es el sistema electrónico que permite a un participante de SNAP pagar alimentos con sus beneficios de SNAP. Los beneficios llegan en una tarjeta EBT, que funciona como una tarjeta de débito en las tiendas autorizadas por SNAP."
+ },
+ "glossary/abawd/term": {
+  "en": "ABAWD (able-bodied adult without dependents)",
+  "es": "ABAWD (adulto sin discapacidad y sin dependientes)"
+ },
+ "glossary/abawd/plain": {
+  "en": "ABAWD stands for able-bodied adult without dependents. ABAWDs must work or take part in a work program at least 20 hours per week to get SNAP for more than 3 months in a 36-month period, unless they are exempt.",
+  "es": "ABAWD son las siglas en inglés de adulto sin discapacidad y sin dependientes (able-bodied adult without dependents). Los ABAWD deben trabajar o participar en un programa de trabajo al menos 20 horas por semana para recibir SNAP por más de 3 meses en un período de 36 meses, a menos que estén exentos."
+ },
+ "glossary/magi/term": {
+  "en": "MAGI (modified adjusted gross income)",
+  "es": "MAGI (ingreso bruto ajustado modificado)"
+ },
+ "glossary/magi/plain": {
+  "en": "MAGI (modified adjusted gross income) is the income figure used to decide eligibility for Medicaid, CHIP and savings on Marketplace health plans. It is adjusted gross income plus any untaxed foreign income, non-taxable Social Security benefits and tax-exempt interest; it does not include SSI.",
+  "es": "MAGI (modified adjusted gross income, ingreso bruto ajustado modificado) es la cifra de ingresos que se usa para decidir la elegibilidad para Medicaid, CHIP y los ahorros en los planes de salud del Mercado. Es el ingreso bruto ajustado más cualquier ingreso extranjero no gravado, beneficios de Seguro Social no gravables e intereses exentos de impuestos; no incluye el SSI."
+ },
+ "glossary/medicaid-estate-recovery/term": {
+  "en": "Medicaid estate recovery",
+  "es": "Recuperación de patrimonio de Medicaid (Medicaid estate recovery)"
+ },
+ "glossary/medicaid-estate-recovery/plain": {
+  "en": "Medicaid estate recovery is when a state seeks repayment, from the estate of a person who has died, of certain Medicaid benefits paid for that person at age 55 or older, such as nursing facility services and home and community-based services. A state may not recover when the person is survived by a spouse, a child under age 21, or a blind or disabled child of any age, and it must have a way to waive recovery for undue hardship.",
+  "es": "La recuperación de patrimonio de Medicaid (Medicaid estate recovery) ocurre cuando un estado busca que se le devuelva, del patrimonio de una persona que ha fallecido, ciertos beneficios de Medicaid pagados por esa persona a los 55 años o más, como servicios de centros de enfermería y servicios en el hogar y en la comunidad. Un estado no puede recuperar cuando a la persona le sobrevive un cónyuge, un hijo menor de 21 años, o un hijo ciego o discapacitado de cualquier edad, y debe tener un procedimiento para no cobrar en casos de dificultad excesiva."
+ },
+ "glossary/medically-needy/term": {
+  "en": "Medically Needy (Florida Medicaid)",
+  "es": "Medically Needy (programa de Medicaid de Florida)"
+ },
+ "glossary/medically-needy/plain": {
+  "en": "Medically Needy is a Florida Medicaid program for people whose income is too high to qualify for Medicaid. They have a monthly share of cost; once their allowable medical expenses for the month equal the share of cost, they may be eligible for Medicaid.",
+  "es": "Medically Needy es un programa de Medicaid de Florida para personas cuyos ingresos son demasiado altos para calificar para Medicaid. Tienen una parte del costo (share of cost) mensual; cuando sus gastos médicos permitidos del mes igualan la parte del costo, pueden ser elegibles para Medicaid."
+ },
+ "glossary/share-of-cost/term": {
+  "en": "Share of cost (Florida Medically Needy)",
+  "es": "Parte del costo (share of cost, Medically Needy de Florida)"
+ },
+ "glossary/share-of-cost/plain": {
+  "en": "Share of cost is the monthly amount of medical bills a person in Florida's Medically Needy program must have before Medicaid may cover them; it is similar to an insurance deductible. The amount depends on the size of the Medicaid household and its income, and paid or unpaid medical bills must be given to DCF to show it has been met.",
+  "es": "La parte del costo (share of cost) es la cantidad mensual de facturas médicas que una persona en el programa Medically Needy de Florida debe tener antes de que Medicaid pueda cubrirla; es parecida a un deducible de seguro. La cantidad depende del tamaño del hogar de Medicaid y de sus ingresos, y las facturas médicas, pagadas o sin pagar, se deben entregar al DCF para mostrar que se ha cumplido."
+ },
+ "glossary/chip/term": {
+  "en": "CHIP (Children's Health Insurance Program)",
+  "es": "CHIP (Programa de Seguro Médico para Niños)"
+ },
+ "glossary/chip/plain": {
+  "en": "CHIP (Children's Health Insurance Program) provides low-cost health coverage to children in families that earn too much money to qualify for Medicaid but not enough to buy private insurance. You can apply any time.",
+  "es": "CHIP (Children's Health Insurance Program, Programa de Seguro Médico para Niños) ofrece cobertura de salud de bajo costo a niños de familias que ganan demasiado para calificar para Medicaid pero no lo suficiente para comprar un seguro privado. Usted puede solicitarlo en cualquier momento."
+ },
+ "glossary/florida-kidcare/plain": {
+  "en": "Florida KidCare provides low-cost health coverage for children based on family income.",
+  "es": "Florida KidCare ofrece cobertura de salud de bajo costo para niños, según los ingresos de la familia."
+ },
+ "glossary/medicare-part-a/term": {
+  "en": "Medicare Part A (Hospital Insurance)",
+  "es": "Medicare Parte A (seguro de hospital)"
+ },
+ "glossary/medicare-part-a/plain": {
+  "en": "Medicare Part A (Hospital Insurance) helps cover inpatient care in hospitals, skilled nursing facility care, hospice care and home health care.",
+  "es": "Medicare Parte A (seguro de hospital) ayuda a cubrir la atención de pacientes internados en hospitales, la atención en centros de enfermería especializada, el cuidado de hospicio y la atención médica en el hogar."
+ },
+ "glossary/medicare-part-b/term": {
+  "en": "Medicare Part B (Medical Insurance)",
+  "es": "Medicare Parte B (seguro médico)"
+ },
+ "glossary/medicare-part-b/plain": {
+  "en": "Medicare Part B (Medical Insurance) helps cover services from doctors and other health care providers, outpatient care, home health care, durable medical equipment and many preventive services.",
+  "es": "Medicare Parte B (seguro médico) ayuda a cubrir los servicios de médicos y otros proveedores de atención médica, la atención ambulatoria, la atención médica en el hogar, el equipo médico duradero y muchos servicios preventivos."
+ },
+ "glossary/medicare-part-c/term": {
+  "en": "Medicare Part C (Medicare Advantage)",
+  "es": "Medicare Parte C (Medicare Advantage)"
+ },
+ "glossary/medicare-part-c/plain": {
+  "en": "Medicare Part C is another name for Medicare Advantage: an alternative to Original Medicare in which you get your benefits through a private health plan that Medicare approved. These plans include Part A, Part B and usually Part D.",
+  "es": "Medicare Parte C es otro nombre de Medicare Advantage: una alternativa a Medicare Original en la que usted recibe sus beneficios a través de un plan de salud privado aprobado por Medicare. Estos planes incluyen la Parte A, la Parte B y, por lo general, la Parte D."
+ },
+ "glossary/medicare-part-d/term": {
+  "en": "Medicare Part D (drug coverage)",
+  "es": "Medicare Parte D (cobertura de medicamentos)"
+ },
+ "glossary/medicare-part-d/plain": {
+  "en": "Medicare Part D helps cover the cost of prescription drugs. You get it by joining a Medicare drug plan in addition to Original Medicare, or by joining a Medicare Advantage Plan with drug coverage.",
+  "es": "Medicare Parte D ayuda a cubrir el costo de los medicamentos recetados. Usted la obtiene al inscribirse en un plan de medicamentos de Medicare además de Medicare Original, o al inscribirse en un plan Medicare Advantage con cobertura de medicamentos."
+ },
+ "glossary/irmaa/term": {
+  "en": "IRMAA (income-related monthly adjustment amount)",
+  "es": "IRMAA (monto de ajuste mensual relacionado con el ingreso)"
+ },
+ "glossary/irmaa/plain": {
+  "en": "IRMAA (income-related monthly adjustment amount) is an additional amount that people with higher income pay for Medicare Part B and Medicare prescription drug coverage. Social Security uses the most recent federal tax return the IRS provides; if your income has gone down, contact Social Security, and after a life-changing event you may use Form SSA-44 to ask for a reduction.",
+  "es": "IRMAA (income-related monthly adjustment amount, monto de ajuste mensual relacionado con el ingreso) es una cantidad adicional que las personas con ingresos más altos pagan por Medicare Parte B y por la cobertura de medicamentos recetados de Medicare. El Seguro Social usa la declaración federal de impuestos más reciente que le da el IRS; si sus ingresos han bajado, comuníquese con el Seguro Social, y después de un evento que cambia la vida usted puede usar el formulario SSA-44 para pedir una reducción."
+ },
+ "glossary/late-enrollment-penalty/term": {
+  "en": "Late enrollment penalty (Medicare)",
+  "es": "Multa por inscripción tardía de Medicare (late enrollment penalty)"
+ },
+ "glossary/late-enrollment-penalty/plain": {
+  "en": "A late enrollment penalty is an extra amount added to your Medicare premium when you sign up late. For Part B, it is an extra 10% for each year you could have signed up but didn't, and penalties are usually charged for as long as you have that type of coverage; generally there is no Part B penalty if you qualify for a Special Enrollment Period.",
+  "es": "Una multa por inscripción tardía (late enrollment penalty) es una cantidad adicional que se suma a su prima de Medicare cuando usted se inscribe tarde. Para la Parte B, es un 10% adicional por cada año en que usted pudo haberse inscrito y no lo hizo, y las multas generalmente se cobran mientras usted tenga ese tipo de cobertura; por lo general no hay multa de la Parte B si usted califica para un Período Especial de Inscripción."
+ },
+ "glossary/medicare-summary-notice/term": {
+  "en": "Medicare Summary Notice (MSN)",
+  "es": "Resumen de Medicare (Medicare Summary Notice, MSN)"
+ },
+ "glossary/medicare-summary-notice/plain": {
+  "en": "The Medicare Summary Notice (MSN) is a notice that people with Original Medicare get for their Part A and Part B-covered services. It is not a bill: it shows the services and supplies billed to Medicare, what Medicare paid, and the maximum amount you may owe the provider.",
+  "es": "El Resumen de Medicare (Medicare Summary Notice, MSN) es un aviso que las personas con Medicare Original reciben por sus servicios cubiertos por la Parte A y la Parte B. No es una factura: muestra los servicios y suministros que se facturaron a Medicare, lo que Medicare pagó y la cantidad máxima que usted puede deber al proveedor."
+ },
+ "glossary/explanation-of-benefits/term": {
+  "en": "Explanation of Benefits (EOB)",
+  "es": "Explicación de Beneficios (Explanation of Benefits, EOB)"
+ },
+ "glossary/explanation-of-benefits/plain": {
+  "en": "An Explanation of Benefits (EOB) is a notice your Medicare drug plan mails you. It gives a summary of your prescription drug claims and costs.",
+  "es": "Una Explicación de Beneficios (Explanation of Benefits, EOB) es un aviso que su plan de medicamentos de Medicare le envía por correo. Le da un resumen de sus reclamaciones y costos de medicamentos recetados."
+ },
+ "glossary/medicare-savings-programs/term": {
+  "en": "Medicare Savings Programs",
+  "es": "Programas de Ahorros de Medicare (Medicare Savings Programs)"
+ },
+ "glossary/medicare-savings-programs/plain": {
+  "en": "Medicare Savings Programs are programs run by your state that help pay your Medicare Part A and Part B premiums. If you qualify, they might also pay your Part A and Part B deductibles, coinsurance and copayments; you apply through your state.",
+  "es": "Los Programas de Ahorros de Medicare (Medicare Savings Programs) son programas administrados por su estado que ayudan a pagar sus primas de Medicare Parte A y Parte B. Si usted califica, también podrían pagar sus deducibles, coseguros y copagos de la Parte A y la Parte B; usted los solicita a través de su estado."
+ },
+ "glossary/extra-help/term": {
+  "en": "Extra Help",
+  "es": "Extra Help (Ayuda Adicional)"
+ },
+ "glossary/extra-help/plain": {
+  "en": "Extra Help is a Medicare program that helps people with limited income and resources pay Medicare drug coverage (Part D) premiums, deductibles, coinsurance and other costs. You get it automatically if you have full-benefit Medicaid, help from your state paying your Part B premiums (a Medicare Savings Program), or SSI; if not, you can apply.",
+  "es": "Extra Help (Ayuda Adicional) es un programa de Medicare que ayuda a las personas con ingresos y recursos limitados a pagar las primas, los deducibles, el coseguro y otros costos de la cobertura de medicamentos de Medicare (Parte D). Usted la recibe automáticamente si tiene Medicaid con beneficios completos, ayuda de su estado para pagar sus primas de la Parte B (un Medicare Savings Program) o SSI; si no, puede solicitarla."
+ },
+ "glossary/pha/term": {
+  "en": "PHA (public housing agency)",
+  "es": "PHA (agencia de vivienda pública)"
+ },
+ "glossary/pha/plain": {
+  "en": "A public housing agency (PHA) is a state, county, city or other public body that is authorized to develop or run low-income housing. Local PHAs across the country administer the Housing Choice Voucher program.",
+  "es": "Una agencia de vivienda pública (public housing agency, PHA) es un estado, condado, municipio u otra entidad pública autorizada para desarrollar u operar viviendas para personas de bajos ingresos. Las PHA locales de todo el país administran el programa Housing Choice Voucher."
+ },
+ "glossary/housing-choice-voucher/term": {
+  "en": "Housing Choice Voucher (Section 8)",
+  "es": "Housing Choice Voucher (vale de elección de vivienda, Sección 8)"
+ },
+ "glossary/housing-choice-voucher/plain": {
+  "en": "The Housing Choice Voucher program (also known as Section 8) helps low-income families, elderly people, veterans and people with disabilities afford housing in the private market. The public housing agency pays a housing assistance payment directly to the landlord, and your part of the rent is usually 30% of your adjusted monthly income.",
+  "es": "El programa Housing Choice Voucher (también conocido como Sección 8) ayuda a familias de bajos ingresos, personas mayores, veteranos y personas con discapacidades a pagar una vivienda en el mercado privado. La agencia de vivienda pública paga un pago de asistencia de vivienda directamente al propietario, y su parte del alquiler es generalmente el 30% de su ingreso mensual ajustado."
+ },
+ "glossary/total-tenant-payment/term": {
+  "en": "Total tenant payment (TTP)",
+  "es": "Pago total del inquilino (total tenant payment, TTP)"
+ },
+ "glossary/total-tenant-payment/plain": {
+  "en": "Total tenant payment (TTP) is a figure HUD rules use to set what a family pays toward housing. It is generally the highest of these amounts, rounded to the nearest dollar: 30 percent of the family's monthly adjusted income, 10 percent of the family's monthly income, the part of a welfare payment set aside for housing costs, or the minimum rent.",
+  "es": "El pago total del inquilino (total tenant payment, TTP) es una cifra que las reglas de HUD usan para fijar lo que una familia paga por su vivienda. Por lo general es la más alta de estas cantidades, redondeada al dólar más cercano: el 30 por ciento del ingreso mensual ajustado de la familia, el 10 por ciento del ingreso mensual de la familia, la parte de un pago de asistencia pública destinada a costos de vivienda, o el alquiler mínimo."
+ },
+ "glossary/utility-allowance/term": {
+  "en": "Utility allowance",
+  "es": "Asignación para servicios públicos (utility allowance)"
+ },
+ "glossary/utility-allowance/plain": {
+  "en": "A utility allowance is an amount equal to the housing agency's or HUD's estimate of the monthly cost of reasonable use of utilities (not telephone) for the unit, when the family pays for those utilities itself because they are not included in the rent.",
+  "es": "Una asignación para servicios públicos (utility allowance) es una cantidad igual al cálculo que hace la agencia de vivienda o HUD del costo mensual de un consumo razonable de servicios públicos (sin incluir el teléfono) para la unidad, cuando la familia paga esos servicios por su cuenta porque no están incluidos en el alquiler."
+ },
+ "glossary/liheap/term": {
+  "en": "LIHEAP (Low-Income Home Energy Assistance Program)",
+  "es": "LIHEAP (Programa de Asistencia de Energía para Hogares de Bajos Ingresos)"
+ },
+ "glossary/liheap/plain": {
+  "en": "LIHEAP (Low-Income Home Energy Assistance Program) is a federal program that gives grants to states to help low-income households meet their home energy needs. Home energy means a source of heating or cooling in a home.",
+  "es": "LIHEAP (Low-Income Home Energy Assistance Program, Programa de Asistencia de Energía para Hogares de Bajos Ingresos) es un programa federal que da subvenciones a los estados para ayudar a los hogares de bajos ingresos a cubrir sus necesidades de energía en el hogar. Energía en el hogar significa una fuente de calefacción o enfriamiento en una vivienda."
+ },
+ "glossary/lifeline/term": {
+  "en": "Lifeline",
+  "es": "Lifeline (descuento en teléfono o internet)"
+ },
+ "glossary/lifeline/plain": {
+  "en": "Lifeline is a federal program in which qualifying low-income consumers pay reduced charges for voice telephone service or broadband internet access service.",
+  "es": "Lifeline es un programa federal en el que los consumidores de bajos ingresos que califican pagan cargos reducidos por el servicio de teléfono de voz o el servicio de acceso a internet de banda ancha."
+ },
+ "glossary/reemployment-assistance/term": {
+  "en": "Reemployment Assistance (Florida unemployment benefits)",
+  "es": "Reemployment Assistance (beneficios por desempleo de Florida)"
+ },
+ "glossary/reemployment-assistance/plain": {
+  "en": "Reemployment Assistance is Florida's name for the benefits formerly known as unemployment compensation. You file a claim online in CONNECT, and after applying you need to request your benefit payment in CONNECT every two weeks.",
+  "es": "Reemployment Assistance (asistencia de reempleo) es el nombre que Florida da a los beneficios antes conocidos como compensación por desempleo. Usted presenta su reclamo por internet en CONNECT, y después de solicitar debe pedir el pago de sus beneficios en CONNECT cada dos semanas."
+ },
+ "glossary/va-disability-compensation/term": {
+  "en": "VA disability compensation",
+  "es": "Compensación por discapacidad del VA (VA disability compensation)"
+ },
+ "glossary/va-disability-compensation/plain": {
+  "en": "VA disability compensation is a monthly tax-free payment to Veterans who got sick or injured while serving in the military, and to Veterans whose service made an existing condition worse.",
+  "es": "La compensación por discapacidad del VA (VA disability compensation) es un pago mensual libre de impuestos para los Veteranos que se enfermaron o lesionaron mientras servían en las fuerzas armadas, y para los Veteranos cuyo servicio empeoró una condición que ya tenían."
+ },
+ "glossary/dd214/term": {
+  "en": "DD214",
+  "es": "DD214 (documento de separación del servicio militar)"
+ },
+ "glossary/dd214/plain": {
+  "en": "A DD214 is a military separation document that shows things such as your character of discharge. You can request a copy of your DD214 and other military service records from the National Archives.",
+  "es": "Un DD214 es un documento de separación del servicio militar que muestra, entre otras cosas, el carácter de su baja. Usted puede pedir una copia de su DD214 y de otros registros de servicio militar a los Archivos Nacionales (National Archives)."
+ },
+ "glossary/eitc/term": {
+  "en": "EITC (Earned Income Tax Credit)",
+  "es": "EITC (Crédito Tributario por Ingreso del Trabajo)"
+ },
+ "glossary/eitc/plain": {
+  "en": "The Earned Income Tax Credit (EITC) helps low- to moderate-income workers and families get a tax break. If you qualify, you can use the credit to reduce the taxes you owe, and it may increase your refund.",
+  "es": "El Crédito Tributario por Ingreso del Trabajo (Earned Income Tax Credit, EITC) ayuda a los trabajadores y familias de ingresos bajos a moderados a obtener un alivio tributario. Si usted califica, puede usar el crédito para reducir los impuestos que debe, y tal vez aumente su reembolso."
+ },
+ "glossary/vita/term": {
+  "en": "VITA (Volunteer Income Tax Assistance)",
+  "es": "VITA (Asistencia Voluntaria al Contribuyente con los Impuestos sobre los Ingresos)"
+ },
+ "glossary/vita/plain": {
+  "en": "VITA (Volunteer Income Tax Assistance) is an IRS program that offers free basic tax return preparation to qualified individuals, including persons with disabilities and limited English-speaking taxpayers. IRS-certified volunteers provide the help.",
+  "es": "VITA (Volunteer Income Tax Assistance, Asistencia Voluntaria al Contribuyente con los Impuestos sobre los Ingresos) es un programa del IRS que ofrece preparación básica y gratuita de declaraciones de impuestos a personas que califican, incluidas las personas con discapacidades y los contribuyentes con inglés limitado. Voluntarios certificados por el IRS dan la ayuda."
+ },
+ "glossary/fafsa/term": {
+  "en": "FAFSA (Free Application for Federal Student Aid)",
+  "es": "FAFSA (Solicitud Gratuita de Ayuda Federal para Estudiantes)"
+ },
+ "glossary/fafsa/plain": {
+  "en": "The FAFSA (Free Application for Federal Student Aid) is the free application used to determine a student's eligibility for federal financial aid. The U.S. Department of Education may not charge a fee for it.",
+  "es": "La FAFSA (Free Application for Federal Student Aid, Solicitud Gratuita de Ayuda Federal para Estudiantes) es la solicitud gratuita que se usa para determinar la elegibilidad de un estudiante para la ayuda financiera federal. El Departamento de Educación de los EE. UU. no puede cobrar una tarifa por ella."
  }
 }

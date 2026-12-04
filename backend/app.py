@@ -523,6 +523,21 @@ def create_app():
         """A program guide: who it is for, official places to apply, what to bring."""
         return _figures(tools.guide, "details")
 
+    @app.post("/api/article")
+    def library_article():
+        """A plain-language article built from sourced rule rows."""
+        return _figures(tools.article, "details")
+
+    @app.post("/api/glossary")
+    def glossary_terms():
+        """The glossary: plain meanings of words on benefit letters, each with its source."""
+        return _figures(tools.glossary, "details")
+
+    @app.post("/api/case-dates")
+    def case_dates():
+        """The dates for a case file, from the same code as the matching helper."""
+        return _figures(tools.casedates, "details")
+
     @app.post("/api/day-count")
     def day_count():
         """A date plus calendar days or workdays, or the days between two dates."""

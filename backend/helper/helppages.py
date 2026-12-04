@@ -19,7 +19,8 @@ SKIP = ("wic-practice",)          # a practice puzzle, not a helper for a letter
 # A few words for each group, added to page titles so a search result says what the page is about.
 SHORT = {"I have a letter from Social Security": "Social Security help", "I have a letter about Medicare": "Medicare help",
          "SNAP, Medicaid, housing and other programs": "SNAP, Medicaid and housing help", "No letter, or not sure": "Benefits help",
-         "Any letter": "Benefits letter help", "Paperwork tools": "Benefits paperwork tool"}
+         "Any letter": "Benefits letter help", "Paperwork tools": "Benefits paperwork tool",
+         "Understand: how the rules work": "Benefits rules explained"}
 # Helpers reached from a link on the home page rather than a card.
 LINKED = ({"slug": "notice-code", "title": "Look up the number on my letter",
            "card": "Type the form or notice number printed on your letter, such as SSA-632-BK or CMS-10003, to see what it is and which helper fits.",

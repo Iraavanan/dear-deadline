@@ -1,0 +1,1142 @@
+{
+ "table": "library",
+ "about": "Plain-language articles. Each section lists rule rows from the other tables, so every sentence keeps its own source.",
+ "rows": [
+  {
+   "id": "overpayment",
+   "title": "If Social Security says you were paid too much",
+   "plain": "What an overpayment notice must tell you, the deadlines that protect you, and what you can ask for.",
+   "sections": [
+    {
+     "heading": "The deadlines",
+     "refs": [
+      "deadlines/collection_protection",
+      "deadlines/appeal",
+      "deadlines/mail_presumption",
+      "deadlines/weekend"
+     ]
+    },
+    {
+     "heading": "What you can ask for",
+     "refs": [
+      "noticecodes/SSA-632",
+      "noticecheck/explain",
+      "noticecheck/explain_deadline"
+     ]
+    },
+    {
+     "heading": "What the notice must show",
+     "refs": [
+      "amount/notice_contents",
+      "amount/chart",
+      "amount/explanation",
+      "amount/audit"
+     ]
+    },
+    {
+     "heading": "How much can be taken each month",
+     "refs": [
+      "withholding/benefits_default",
+      "withholding/ssi_default"
+     ]
+    }
+   ],
+   "related": [
+    "overpayment",
+    "check-amount",
+    "withholding",
+    "notice-check"
+   ],
+   "keys": "overpayment paid too much waiver appeal repay withhold",
+   "source": "https://www.ssa.gov/manage-benefits/resolve-overpayment",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "appeal-steps",
+   "title": "How a Social Security appeal works",
+   "plain": "The time limit to appeal a decision, and the four steps an appeal can go through.",
+   "sections": [
+    {
+     "heading": "The time limit",
+     "refs": [
+      "denial/appeal",
+      "denial/mail_presumption",
+      "denial/weekend",
+      "denial/late"
+     ]
+    },
+    {
+     "heading": "The steps",
+     "refs": [
+      "denial/level_reconsideration",
+      "denial/level_hearing",
+      "denial/level_appeals_council",
+      "denial/level_federal_court"
+     ]
+    },
+    {
+     "heading": "Forms and help",
+     "refs": [
+      "denial/medical_extra",
+      "denial/representative",
+      "denial/paper"
+     ]
+    }
+   ],
+   "related": [
+    "decision-appeal",
+    "late-appeal",
+    "helper-permission"
+   ],
+   "keys": "appeal reconsideration hearing judge appeals council court denied",
+   "source": "https://www.ssa.gov/pubs/EN-05-10058.pdf",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "good-cause",
+   "title": "Missed an appeal deadline? Asking for more time",
+   "plain": "You can still ask after the deadline. Here is what Social Security looks at, and reasons it accepts.",
+   "sections": [
+    {
+     "heading": "You can still ask",
+     "refs": [
+      "latefiling/extension",
+      "latefiling/consider",
+      "latefiling/ssi"
+     ]
+    },
+    {
+     "heading": "Reasons Social Security lists",
+     "refs": [
+      "latefiling/reason_illness",
+      "latefiling/reason_family",
+      "latefiling/reason_records",
+      "latefiling/reason_searching",
+      "latefiling/reason_explained",
+      "latefiling/reason_wrong_info",
+      "latefiling/reason_no_notice",
+      "latefiling/reason_other_agency",
+      "latefiling/reason_limits",
+      "latefiling/reason_unusual"
+     ]
+    }
+   ],
+   "related": [
+    "late-appeal"
+   ],
+   "keys": "good cause late missed deadline more time extension",
+   "source": "https://www.ssa.gov/OP_Home/cfr20/404/404-0909.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "deadlines",
+   "title": "How benefit deadlines are counted",
+   "plain": "When a letter's clock starts, what happens on weekends and holidays, and how to count the days.",
+   "sections": [
+    {
+     "heading": "Social Security letters",
+     "refs": [
+      "deadlines/mail_presumption",
+      "deadlines/appeal",
+      "deadlines/weekend"
+     ]
+    },
+    {
+     "heading": "Holidays",
+     "refs": [
+      "daycount/holidays"
+     ]
+    },
+    {
+     "heading": "Other programs count differently",
+     "refs": [
+      "hearing/fl_deadline",
+      "hearing/snap_deadline",
+      "raover/appeal",
+      "planappeal/ma_deadline"
+     ]
+    }
+   ],
+   "related": [
+    "day-counter",
+    "my-benefits"
+   ],
+   "keys": "deadline count days weekend holiday mail 5 days received",
+   "source": "https://www.ssa.gov/pubs/EN-05-10098.pdf",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "disability-ended",
+   "title": "When disability benefits are stopped",
+   "plain": "How to keep payments coming while you appeal, the deadlines, and the forms.",
+   "sections": [
+    {
+     "heading": "Keep payments while you appeal",
+     "refs": [
+      "cessation/continuation_received_by",
+      "cessation/continuation_aim",
+      "cessation/election_form",
+      "cessation/late_continuation",
+      "cessation/repayment"
+     ]
+    },
+    {
+     "heading": "The appeal",
+     "refs": [
+      "cessation/appeal",
+      "cessation/mail_presumption",
+      "cessation/weekend",
+      "cessation/appeal_form",
+      "cessation/no_hearing_appearance",
+      "cessation/late_appeal",
+      "cessation/evidence"
+     ]
+    }
+   ],
+   "related": [
+    "disability-ended",
+    "disability-review"
+   ],
+   "keys": "disability ended cessation continue benefits ssa-792 ssa-789 appeal",
+   "source": "https://www.ssa.gov/forms/ssa-792.pdf",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "disability-review",
+   "title": "Disability reviews",
+   "plain": "Why Social Security reviews disability benefits, how often, and what happens if you don't answer.",
+   "sections": [
+    {
+     "heading": "The review",
+     "refs": [
+      "cdr/what",
+      "cdr/often",
+      "cdr/forms",
+      "cdr/online",
+      "cdr/also"
+     ]
+    },
+    {
+     "heading": "If you don't answer",
+     "refs": [
+      "cdr/ftc",
+      "cdr/suspend",
+      "cdr/restore"
+     ]
+    },
+    {
+     "heading": "If benefits stop",
+     "refs": [
+      "cdr/stop"
+     ]
+    }
+   ],
+   "related": [
+    "disability-review",
+    "disability-ended"
+   ],
+   "keys": "continuing disability review cdr ssa-455 ssa-454 redetermination",
+   "source": "https://www.ssa.gov/benefits/disability/work.html",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "work-disability",
+   "title": "Working while on disability benefits",
+   "plain": "The trial work period, the 36 months after it, and how to restart benefits if you have to stop working.",
+   "sections": [
+    {
+     "heading": "The earnings levels",
+     "refs": [
+      "work/disability_work"
+     ]
+    },
+    {
+     "heading": "How work affects benefits",
+     "refs": [
+      "work/disability_twp",
+      "work/disability_epe",
+      "work/disability_after_epe",
+      "work/disability_report",
+      "work/disability_hold",
+      "work/ssi_report",
+      "work/disability_help"
+     ]
+    },
+    {
+     "heading": "If you have to stop working",
+     "refs": [
+      "reinstate/who",
+      "reinstate/window",
+      "reinstate/same_month",
+      "reinstate/provisional",
+      "reinstate/not_repaid",
+      "reinstate/forms",
+      "reinstate/late"
+     ]
+    }
+   ],
+   "related": [
+    "work-check",
+    "work-restart",
+    "earn-more"
+   ],
+   "keys": "work disability trial work period sga substantial gainful activity ticket to work expedited reinstatement",
+   "source": "https://www.ssa.gov/oact/cola/sga.html",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "work-retirement",
+   "title": "Working while getting retirement benefits",
+   "plain": "The earnings test before full retirement age, and why held-back benefits are not lost.",
+   "sections": [
+    {
+     "heading": "The earnings test",
+     "refs": [
+      "work/retirement_test",
+      "work/retirement_no_limit",
+      "work/retirement_how_withheld",
+      "work/retirement_not_lost",
+      "work/retirement_first_year",
+      "work/retirement_what_counts",
+      "work/retirement_report"
+     ]
+    }
+   ],
+   "related": [
+    "work-check",
+    "earn-more"
+   ],
+   "keys": "work retirement earnings test full retirement age withheld",
+   "source": "https://www.ssa.gov/oact/cola/rtea.html",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "ssi-resources",
+   "title": "SSI's $2,000 limit on what you own",
+   "plain": "What counts toward the limit, what does not, and how to avoid an overpayment.",
+   "sections": [
+    {
+     "heading": "The limit",
+     "refs": [
+      "ssilimit/limit",
+      "ssilimit/first_moment",
+      "ssilimit/leading_cause",
+      "ssilimit/suspension"
+     ]
+    },
+    {
+     "heading": "What does not count",
+     "refs": [
+      "ssilimit/tax_refund",
+      "ssilimit/retro",
+      "ssilimit/able",
+      "ssilimit/burial",
+      "ssilimit/tolerance"
+     ]
+    },
+    {
+     "heading": "Giving things away",
+     "refs": [
+      "ssilimit/transfer"
+     ]
+    }
+   ],
+   "related": [
+    "ssi-limit",
+    "report-change"
+   ],
+   "keys": "ssi resources limit 2000 bank savings able account",
+   "source": "https://www.ssa.gov/OACT/ssir/SSI26/III_ProgramDescription.html",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "ssi-living",
+   "title": "How help with rent and bills affects SSI",
+   "plain": "Why SSI can go down when someone else pays your shelter costs, and when it does not.",
+   "sections": [
+    {
+     "heading": "The SSI amount",
+     "refs": [
+      "ssihelp/fbr",
+      "ssihelp/exclusion"
+     ]
+    },
+    {
+     "heading": "Help with shelter",
+     "refs": [
+      "ssihelp/food",
+      "ssihelp/shelter",
+      "ssihelp/share",
+      "ssihelp/vtr",
+      "ssihelp/pmv",
+      "ssihelp/pa",
+      "ssihelp/rental"
+     ]
+    },
+    {
+     "heading": "Reporting and appeals",
+     "refs": [
+      "ssihelp/report",
+      "ssihelp/statement",
+      "ssihelp/appeal"
+     ]
+    }
+   ],
+   "related": [
+    "ssi-help",
+    "report-change"
+   ],
+   "keys": "ssi in-kind support maintenance shelter rent living arrangement",
+   "source": "https://www.ssa.gov/oact/cola/SSI.html",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "reporting",
+   "title": "Changes you must report to Social Security",
+   "plain": "What to report, how fast, and what happens if you don't.",
+   "sections": [
+    {
+     "heading": "How fast",
+     "refs": [
+      "reporting/ssi_deadline",
+      "reporting/title2_timing",
+      "reporting/ssi_penalty",
+      "reporting/overpaid",
+      "reporting/false_statement"
+     ]
+    },
+    {
+     "heading": "How to report",
+     "refs": [
+      "reporting/how",
+      "reporting/online"
+     ]
+    },
+    {
+     "heading": "What to report",
+     "refs": [
+      "reporting/change_address",
+      "reporting/change_direct_deposit",
+      "reporting/change_work",
+      "reporting/change_earnings",
+      "reporting/change_income",
+      "reporting/change_resources",
+      "reporting/change_living",
+      "reporting/change_marriage",
+      "reporting/change_name",
+      "reporting/change_death",
+      "reporting/change_travel",
+      "reporting/change_child",
+      "reporting/change_other_benefit",
+      "reporting/change_pension",
+      "reporting/change_medical",
+      "reporting/change_institution",
+      "reporting/change_school",
+      "reporting/more"
+     ]
+    }
+   ],
+   "related": [
+    "report-change"
+   ],
+   "keys": "report change address work income move marriage",
+   "source": "https://www.ssa.gov/ssi/text-report-ussi.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "part-b-late",
+   "title": "Signing up late for Medicare Part B",
+   "plain": "The late penalty, when you can sign up, and the special periods that avoid the penalty.",
+   "sections": [
+    {
+     "heading": "The penalty",
+     "refs": [
+      "partb/penalty",
+      "partb/premium",
+      "partb/no_penalty"
+     ]
+    },
+    {
+     "heading": "When you can sign up",
+     "refs": [
+      "partb/general",
+      "partb/employer",
+      "partb/medicaid",
+      "partb/misinformed",
+      "partb/disaster",
+      "partb/released",
+      "partb/exceptional",
+      "partb/forms"
+     ]
+    }
+   ],
+   "related": [
+    "partb-late",
+    "medicare-costs"
+   ],
+   "keys": "medicare part b late penalty enrollment special enrollment period",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "irmaa",
+   "title": "Higher Medicare premiums because of income (IRMAA)",
+   "plain": "How income from two years ago sets your Part B premium, and how to ask for a new decision.",
+   "sections": [
+    {
+     "heading": "The premium",
+     "refs": [
+      "irmaa/standard",
+      "irmaa/based_on",
+      "irmaa/tiers_single",
+      "irmaa/tiers_joint",
+      "irmaa/tiers_separate"
+     ]
+    },
+    {
+     "heading": "Asking for a lower amount",
+     "refs": [
+      "irmaa/events",
+      "irmaa/proof",
+      "irmaa/appeal"
+     ]
+    }
+   ],
+   "related": [
+    "medicare-irmaa"
+   ],
+   "keys": "irmaa income related monthly adjustment amount premium ssa-44",
+   "source": "https://www.ssa.gov/benefits/medicare/medicare-premiums.html",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "medicare-costs",
+   "title": "Help paying Medicare costs",
+   "plain": "Medicare Savings Programs and Extra Help: what they pay and the income limits.",
+   "sections": [
+    {
+     "heading": "The programs",
+     "refs": [
+      "msp/qmb",
+      "msp/slmb",
+      "msp/qi",
+      "msp/extra_help",
+      "msp/auto",
+      "msp/higher"
+     ]
+    },
+    {
+     "heading": "How to apply",
+     "refs": [
+      "msp/apply_msp",
+      "msp/apply_eh"
+     ]
+    },
+    {
+     "heading": "If you are in QMB",
+     "refs": [
+      "bill/qmb",
+      "bill/qmb_tip"
+     ]
+    }
+   ],
+   "related": [
+    "medicare-costs",
+    "other-programs"
+   ],
+   "keys": "medicare savings program qmb slmb qi extra help premium",
+   "source": "https://www.medicare.gov/publications/12132-save-money-on-your-medicare-costs.pdf",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "medicare-bills",
+   "title": "Medicare bills, notices and plan appeals",
+   "plain": "How to read a Medicare Summary Notice, check a bill, and appeal a plan's denial.",
+   "sections": [
+    {
+     "heading": "Your Medicare Summary Notice",
+     "refs": [
+      "bill/msn_contents",
+      "bill/msn_compare",
+      "bill/msn_timing",
+      "bill/assignment",
+      "bill/appeal"
+     ]
+    },
+    {
+     "heading": "Appealing a Medicare plan",
+     "refs": [
+      "planappeal/ma_deadline",
+      "planappeal/ma_times",
+      "planappeal/ma_fast",
+      "planappeal/ma_next",
+      "planappeal/pd_deadline",
+      "planappeal/pd_times",
+      "planappeal/pd_next",
+      "planappeal/why"
+     ]
+    }
+   ],
+   "related": [
+    "medicare-bill",
+    "plan-appeal",
+    "medicare-letter"
+   ],
+   "keys": "medicare summary notice bill advantage plan denial appeal drug",
+   "source": "https://www.medicare.gov/basics/forms-publications-mailings/mailings/costs-and-coverage/medicare-summary-notice",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "fair-hearings",
+   "title": "Fair hearings for SNAP and Medicaid",
+   "plain": "How to ask for a hearing in Florida, keeping benefits while you wait, and your rights at the hearing.",
+   "sections": [
+    {
+     "heading": "Asking for a hearing",
+     "refs": [
+      "hearing/fl_deadline",
+      "hearing/fl_rule",
+      "hearing/fl_contact",
+      "hearing/fl_plan_first",
+      "hearing/snap_deadline"
+     ]
+    },
+    {
+     "heading": "Keeping benefits while you wait",
+     "refs": [
+      "hearing/snap_continue",
+      "hearing/medicaid_continue",
+      "hearing/medicaid_reinstate",
+      "hearing/snap_repay",
+      "hearing/medicaid_repay"
+     ]
+    },
+    {
+     "heading": "At the hearing and after",
+     "refs": [
+      "hearingnext/snap_file",
+      "hearingnext/snap_rights",
+      "hearingnext/medicaid_rights",
+      "hearingnext/snap_time",
+      "hearingnext/medicaid_time",
+      "hearingnext/snap_increase",
+      "hearingnext/snap_lost",
+      "hearingnext/medicaid_fix",
+      "hearing/snap_decision"
+     ]
+    }
+   ],
+   "related": [
+    "benefit-hearing",
+    "hearing-prep",
+    "hearing-decision"
+   ],
+   "keys": "fair hearing snap medicaid florida dcf appeal continue benefits",
+   "source": "https://prod.myflfamilies.com/about/office-inspector-general/appeal-hearings",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "renewals",
+   "title": "Renewals, proof requests and cases closed for paperwork",
+   "plain": "How much time you get, what the agency must do first, and how to reopen a case closed for paperwork.",
+   "sections": [
+    {
+     "heading": "Renewals",
+     "refs": [
+      "renewal/medicaid_auto",
+      "renewal/medicaid_form",
+      "renewal/snap_proof",
+      "renewal/fl_ways",
+      "renewal/why"
+     ]
+    },
+    {
+     "heading": "Requests for proof",
+     "refs": [
+      "askedagain/ten_days",
+      "askedagain/notice",
+      "askedagain/help",
+      "askedagain/unchanged",
+      "askedagain/receipt",
+      "askedagain/fl_employer"
+     ]
+    },
+    {
+     "heading": "Closed for paperwork",
+     "refs": [
+      "procedural/medicaid_magi",
+      "procedural/medicaid_abd",
+      "procedural/snap_late_proof",
+      "procedural/snap_late_app",
+      "procedural/hearing",
+      "renewal/medicaid_reconsider"
+     ]
+    }
+   ],
+   "related": [
+    "renewal",
+    "asked-again",
+    "paperwork",
+    "missed-interview"
+   ],
+   "keys": "renewal recertification proof verification closed paperwork reopen",
+   "source": "https://www.law.cornell.edu/cfr/text/42/435.916",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "snap-overpayment",
+   "title": "When the state says you got too much SNAP",
+   "plain": "The three kinds of SNAP claims, how much can be taken each month, and your right to a hearing.",
+   "sections": [
+    {
+     "heading": "The claim letter",
+     "refs": [
+      "snapclaim/types",
+      "snapclaim/inspect",
+      "snapclaim/lookback",
+      "snapclaim/due"
+     ]
+    },
+    {
+     "heading": "Your options",
+     "refs": [
+      "snapclaim/hearing",
+      "snapclaim/file",
+      "snapclaim/decision",
+      "snapclaim/agreement",
+      "snapclaim/compromise"
+     ]
+    },
+    {
+     "heading": "Repayment",
+     "refs": [
+      "snapclaim/reduce_mistake",
+      "snapclaim/reduce_ipv",
+      "snapclaim/delinquent",
+      "snapclaim/offset"
+     ]
+    }
+   ],
+   "related": [
+    "snap-overpayment",
+    "benefit-hearing"
+   ],
+   "keys": "snap overpayment claim repay ipv household error agency error",
+   "source": "https://www.law.cornell.edu/cfr/text/7/273.18",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "snap-work-rules",
+   "title": "SNAP and Medicaid work rules",
+   "plain": "The work requirement, the 3-month time limit, who is exempt, and how months are counted.",
+   "sections": [
+    {
+     "heading": "The rules",
+     "refs": [
+      "workrules/snap_limit",
+      "workrules/snap_work",
+      "workrules/snap_countable",
+      "workrules/snap_regain",
+      "workrules/snap_removed",
+      "workrules/snap_exemptions",
+      "workrules/snap_florida_waiver",
+      "workrules/snap_florida",
+      "workrules/medicaid_rule",
+      "workrules/medicaid_lookback",
+      "workrules/medicaid_notice",
+      "workrules/medicaid_exemptions",
+      "workrules/medicaid_hardship",
+      "workrules/medicaid_florida",
+      "workrules/interview_missed",
+      "workrules/interview_denial",
+      "workrules/verification",
+      "workrules/fl_hearing"
+     ]
+    }
+   ],
+   "related": [
+    "work-rules"
+   ],
+   "keys": "snap work requirement abawd 80 hours time limit exempt medicaid work",
+   "source": "https://www.usda.gov/sites/default/files/guidance-documents/fna.snap-obbbABAWDexceptionsImplementation-revised.pdf",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "stolen-snap",
+   "title": "If your SNAP benefits were stolen",
+   "plain": "What to do right away, and how to protect your EBT card.",
+   "sections": [
+    {
+     "heading": "What to do",
+     "refs": [
+      "stolen/ended",
+      "stolen/fl_steps",
+      "stolen/fl_lock",
+      "stolen/other",
+      "stolen/phishing",
+      "stolen/pin"
+     ]
+    }
+   ],
+   "related": [
+    "stolen-snap"
+   ],
+   "keys": "stolen snap ebt skimming card lock pin",
+   "source": "https://www.myflfamilies.com/reportstolensnap",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "payee",
+   "title": "Representative payees",
+   "plain": "When someone else manages a person's benefits: rights, appeals, duties and reports.",
+   "sections": [
+    {
+     "heading": "If you have a payee",
+     "refs": [
+      "payee/notice",
+      "payee/ten_days",
+      "payee/disagree",
+      "payee/investigate",
+      "payee/choose",
+      "payee/own",
+      "payee/own_review",
+      "payee/money",
+      "payee/misuse",
+      "payee/advance"
+     ]
+    },
+    {
+     "heading": "If you are a payee",
+     "refs": [
+      "payee/duties_bene",
+      "payee/use",
+      "payee/records",
+      "payee/report_who",
+      "payee/events",
+      "payee/no_fee",
+      "payee/out_of_pocket",
+      "payee/cannot",
+      "payee/stop",
+      "payee/died_saved"
+     ]
+    }
+   ],
+   "related": [
+    "payee",
+    "payee-log",
+    "proof-of-benefits"
+   ],
+   "keys": "representative payee manage benefits misuse",
+   "source": "https://www.ecfr.gov/current/title-20/section-404.2030",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "permission",
+   "title": "Letting someone help you with an agency",
+   "plain": "Which form lets a family member or helper talk to Social Security, Medicare or Florida DCF for you.",
+   "sections": [
+    {
+     "heading": "The forms",
+     "refs": [
+      "permission/ssa_rep",
+      "permission/ssa_release",
+      "permission/ssa_sign",
+      "permission/medicare",
+      "permission/fl_rep",
+      "permission/fl_disclose",
+      "permission/prepare"
+     ]
+    }
+   ],
+   "related": [
+    "helper-permission"
+   ],
+   "keys": "authorized representative ssa-1696 ssa-3288 cms-10106 permission help",
+   "source": "https://secure.ssa.gov/poms.nsf/lnx/0203316125",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "scams",
+   "title": "How to spot a benefits scam",
+   "plain": "What agencies never do, how to check a message, and where to report it.",
+   "sections": [
+    {
+     "heading": "What agencies never do",
+     "refs": [
+      "scam/pay_method",
+      "scam/pressure",
+      "scam/personal_info",
+      "scam/protect_money",
+      "scam/meet_in_person",
+      "scam/secrecy",
+      "scam/badge",
+      "scam/mc_sell",
+      "scam/mc_number",
+      "scam/snap_pin",
+      "scam/md_pay",
+      "scam/h_fee",
+      "scam/h_contact"
+     ]
+    },
+    {
+     "heading": "What to do",
+     "refs": [
+      "scam/what_to_do",
+      "scam/link",
+      "scam/verify",
+      "scam/verify_medicare",
+      "scam/verify_snap",
+      "scam/verify_medicaid",
+      "scam/verify_housing",
+      "scam/verify_other"
+     ]
+    },
+    {
+     "heading": "Where to report",
+     "refs": [
+      "scam/report",
+      "scam/report_medicare",
+      "scam/report_snap",
+      "scam/report_medicaid",
+      "scam/report_housing",
+      "scam/report_other"
+     ]
+    }
+   ],
+   "related": [
+    "is-it-real"
+   ],
+   "keys": "scam fraud fake call text phishing",
+   "source": "https://www.ssa.gov/scam/",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "after-death",
+   "title": "When someone who got benefits dies",
+   "plain": "Which payments must be returned, the $255 payment, survivors benefits and Medicaid estate recovery.",
+   "sections": [
+    {
+     "heading": "Social Security and SSI",
+     "refs": [
+      "death/report",
+      "death/return_ss",
+      "death/arrears",
+      "death/return_ssi",
+      "death/bank",
+      "death/lump",
+      "death/lump_order",
+      "death/survivors"
+     ]
+    },
+    {
+     "heading": "Medicaid estate recovery",
+     "refs": [
+      "estate/who",
+      "estate/survivors",
+      "estate/hardship",
+      "estate/fl_debt",
+      "estate/fl_survivors",
+      "estate/fl_exempt",
+      "estate/fl_claim",
+      "estate/fl_hardship",
+      "estate/fl_factors"
+     ]
+    }
+   ],
+   "related": [
+    "after-death",
+    "estate-recovery"
+   ],
+   "keys": "death died survivors 255 return payment estate recovery",
+   "source": "https://www.usa.gov/social-security-report-a-death",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "housing-rent",
+   "title": "How housing rent is worked out",
+   "plain": "How the housing authority sets your rent, the deductions, and asking for a review when income changes.",
+   "sections": [
+    {
+     "heading": "Your rent",
+     "refs": [
+      "rent/ttp",
+      "rent/deductions",
+      "rent/amounts",
+      "rent/medical_phase",
+      "rent/minimum_rent",
+      "rent/voucher",
+      "rent/public_housing",
+      "rent/interim"
+     ]
+    }
+   ],
+   "related": [
+    "rent-check",
+    "voucher-ending",
+    "monthly-income"
+   ],
+   "keys": "rent 30 percent income housing voucher public housing deductions",
+   "source": "https://www.law.cornell.edu/cfr/text/24/5.628",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "utility-shutoff",
+   "title": "If your power or gas may be shut off",
+   "plain": "Florida's shutoff notice rules, medical needs, disputes, and help paying the bill.",
+   "sections": [
+    {
+     "heading": "Your rights and help",
+     "refs": [
+      "utility/notice",
+      "utility/who",
+      "utility/medical",
+      "utility/dispute",
+      "utility/liheap",
+      "utility/liheap_bring",
+      "utility/elder"
+     ]
+    }
+   ],
+   "related": [
+    "utility-shutoff"
+   ],
+   "keys": "utility shutoff electric gas disconnect liheap medical",
+   "source": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-25-6-105",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "va-debt",
+   "title": "VA debt letters",
+   "plain": "Waivers, deadlines to stop collection, and appeals for VA benefit debts.",
+   "sections": [
+    {
+     "heading": "Your options",
+     "refs": [
+      "vadebt/dispute",
+      "vadebt/waiver",
+      "vadebt/waiver_stop",
+      "vadebt/waiver_limit",
+      "vadebt/plan",
+      "vadebt/compromise",
+      "vadebt/withhold",
+      "vadebt/treasury",
+      "vadebt/appeal",
+      "vadebt/underlying",
+      "vadebt/contact",
+      "vadebt/helper"
+     ]
+    }
+   ],
+   "related": [
+    "va-debt"
+   ],
+   "keys": "va debt waiver veterans overpayment 5655",
+   "source": "https://www.va.gov/resources/options-to-request-help-with-va-debt/",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "ra-overpayment",
+   "title": "Unemployment overpayments in Florida",
+   "plain": "The 20-day appeal, how repayment is collected, and when it may not be taken from future benefits.",
+   "sections": [
+    {
+     "heading": "Your options",
+     "refs": [
+      "raover/appeal",
+      "raover/nonfraud",
+      "raover/fraud",
+      "raover/employer",
+      "raover/no_fault",
+      "raover/interest",
+      "raover/limit"
+     ]
+    }
+   ],
+   "related": [
+    "ra-overpayment"
+   ],
+   "keys": "unemployment reemployment assistance overpayment appeal florida",
+   "source": "https://www.flsenate.gov/Laws/Statutes/2025/443.151",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "medicaid-ending",
+   "title": "When Medicaid ends",
+   "plain": "Coverage options after Medicaid: KidCare for children and HealthCare.gov for adults.",
+   "sections": [
+    {
+     "heading": "Your options",
+     "refs": [
+      "medicaidend/kids",
+      "medicaidend/marketplace",
+      "medicaidend/gap",
+      "medicaidend/fl_not_expanded",
+      "medicaidend/fpl"
+     ]
+    }
+   ],
+   "related": [
+    "medicaid-ending",
+    "renewal"
+   ],
+   "keys": "medicaid ending lost coverage kidcare healthcare.gov marketplace",
+   "source": "https://discover.pbcgov.org/communityservices/PDF/2024/Medicaid_Healthcare_Coverage_Flyer.pdf",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  },
+  {
+   "id": "offsets",
+   "title": "When other debts are taken from benefits",
+   "plain": "Which debts can be taken from Social Security, which cannot, and the notice you must get first.",
+   "sections": [
+    {
+     "heading": "What can and cannot be taken",
+     "refs": [
+      "offset/protected",
+      "offset/exceptions",
+      "offset/top",
+      "offset/ssi",
+      "offset/student_status",
+      "offset/notice",
+      "offset/bank"
+     ]
+    }
+   ],
+   "related": [
+    "benefit-offset"
+   ],
+   "keys": "garnish offset student loan debt treasury levy",
+   "source": "https://www.ssa.gov/OP_Home/ssact/title02/0207.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-04"
+  }
+ ]
+}

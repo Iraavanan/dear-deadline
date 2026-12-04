@@ -1,0 +1,810 @@
+{
+ "table": "glossary",
+ "about": "Plain meanings of words on benefit letters. Each meaning is checked against the official page in its source.",
+ "rows": [
+  {
+   "id": "overpayment",
+   "term": "Overpayment",
+   "plain": "An overpayment is when you get more money from Social Security than you should have. You are asked to pay it back, but you may appeal if you think it is wrong, or ask for a waiver.",
+   "source": "https://www.ssa.gov/manage-benefits/resolve-overpayment",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "waiver",
+    "without-fault",
+    "withholding",
+    "reconsideration"
+   ]
+  },
+  {
+   "id": "underpayment",
+   "term": "Underpayment",
+   "plain": "An underpayment means a benefit that was due was not paid, or was paid at less than the amount due.",
+   "source": "https://www.law.cornell.edu/cfr/text/20/416.536",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "overpayment"
+   ]
+  },
+  {
+   "id": "waiver",
+   "term": "Waiver (of an overpayment)",
+   "plain": "A waiver (Form SSA-632-BK, Request for Waiver of Overpayment Recovery) is a request that Social Security not collect an overpayment. It may be approved if you were without fault and paying it back would take income you need for ordinary and necessary living expenses, or would be unfair.",
+   "source": "https://www.law.cornell.edu/cfr/text/20/404.506",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "overpayment",
+    "without-fault"
+   ]
+  },
+  {
+   "id": "without-fault",
+   "term": "Without fault",
+   "plain": "\"Without fault\" means you did not cause the overpayment by giving information you knew or should have known was wrong, by not giving information you knew or should have known was important, or by accepting a payment you knew or could have been expected to know was incorrect. Social Security considers your whole situation, including your age and any physical, mental, educational or language limitations.",
+   "source": "https://www.law.cornell.edu/cfr/text/20/404.507",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "waiver",
+    "overpayment"
+   ]
+  },
+  {
+   "id": "withholding",
+   "term": "Withholding (to repay an overpayment)",
+   "plain": "Withholding means Social Security takes money out of your monthly payment to repay an overpayment. If you do not pay it back within 30 days of the date on your notice, Social Security automatically withholds 50% of your benefit or 10% of your SSI payment each month until it is repaid; Social Security says that if you ask for a waiver or appeal within 30 days, it will not collect until it decides.",
+   "source": "https://www.ssa.gov/manage-benefits/resolve-overpayment",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "overpayment",
+    "waiver"
+   ]
+  },
+  {
+   "id": "reconsideration",
+   "term": "Reconsideration",
+   "plain": "Reconsideration is the first level of appeal of a Social Security or SSI decision: a complete review of your claim by someone who did not take part in the first decision. You generally have 60 days from the date you receive the notice to ask for it.",
+   "source": "https://www.ssa.gov/pubs/EN-05-10058.pdf",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "form-ssa-561",
+    "administrative-law-judge",
+    "five-day-mail-rule",
+    "good-cause"
+   ]
+  },
+  {
+   "id": "form-ssa-561",
+   "term": "Form SSA-561 (Request for Reconsideration)",
+   "plain": "Form SSA-561, Request for Reconsideration, is the paper form for asking Social Security to reconsider a decision you do not agree with. You may also request an appeal online.",
+   "source": "https://www.ssa.gov/forms/ssa-561.html",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "reconsideration"
+   ]
+  },
+  {
+   "id": "administrative-law-judge",
+   "term": "Administrative law judge (ALJ)",
+   "plain": "An administrative law judge (ALJ) is the judge who holds the hearing in a Social Security or SSI appeal. The hearing is the second level of appeal, after reconsideration, and the judge did not take part in the earlier decisions.",
+   "source": "https://www.ssa.gov/pubs/EN-05-10058.pdf",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "reconsideration",
+    "appeals-council"
+   ]
+  },
+  {
+   "id": "appeals-council",
+   "term": "Appeals Council",
+   "plain": "The Appeals Council is the third level of appeal at Social Security. If you disagree with your hearing decision, you may ask it to review the decision; it may deny or dismiss your request, or grant review.",
+   "source": "https://www.ssa.gov/pubs/EN-05-10058.pdf",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "administrative-law-judge"
+   ]
+  },
+  {
+   "id": "good-cause",
+   "term": "Good cause (for missing a deadline)",
+   "plain": "Good cause means a good reason for missing a deadline, such as the deadline to appeal. Social Security looks at what kept you from asking on time, whether its own action misled you, and any physical, mental, educational or language limitations; if you have a good reason, it may give you more time.",
+   "source": "https://www.ssa.gov/OP_Home/cfr20/404/404-0911.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "reconsideration",
+    "five-day-mail-rule"
+   ]
+  },
+  {
+   "id": "five-day-mail-rule",
+   "term": "5-day mail rule (date you receive the notice)",
+   "plain": "Social Security appeal deadlines generally run from the date you receive the notice, not the date printed on it. Social Security assumes you get a notice within 5 days after the date on the letter, unless you can show you got it later.",
+   "source": "https://www.ssa.gov/pubs/EN-05-10058.pdf",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "reconsideration",
+    "good-cause"
+   ]
+  },
+  {
+   "id": "notice-of-planned-action",
+   "term": "Notice of Planned Action (SSI)",
+   "plain": "A Notice of Planned Action is an SSI letter that says Social Security plans to reduce, suspend or end your future SSI payments. It must reach you at least 10 days before Social Security acts, and it explains your right to appeal and to keep your payment going through the first level of appeal.",
+   "source": "https://secure.ssa.gov/poms.nsf/lnx/0900803015",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "continuation-of-benefits",
+    "reconsideration"
+   ]
+  },
+  {
+   "id": "notice-of-case-action",
+   "term": "Notice of Case Action (Florida)",
+   "plain": "A Notice of Case Action is a notice from Florida's Department of Children and Families (DCF) about your SNAP, cash assistance or Medicaid case. If you disagree, a fair hearing must be requested within 90 days of the Notice of Case Action.",
+   "source": "https://www.myflfamilies.com/about/office-inspector-general/appeal-hearings",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "fair-hearing"
+   ]
+  },
+  {
+   "id": "fair-hearing",
+   "term": "Fair hearing",
+   "plain": "A fair hearing is a way to challenge an agency's decision about benefits such as SNAP, cash assistance or Medicaid, in front of a neutral hearing officer. In Florida, it must be requested within 90 days of the Notice of Case Action.",
+   "source": "https://www.myflfamilies.com/about/office-inspector-general/appeal-hearings",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "notice-of-case-action",
+    "continuation-of-benefits"
+   ]
+  },
+  {
+   "id": "continuation-of-benefits",
+   "term": "Continuation of benefits (during an appeal)",
+   "plain": "Continuation of benefits means your payment keeps coming while you appeal, if you ask in time. For SSI, if you ask for reconsideration in writing within 10 days of the date you receive the notice, the payment you are getting may continue until the reconsideration decision; if you lose the appeal, you might have to pay back incorrect payments.",
+   "source": "https://www.ssa.gov/ssi/text-appeals-ussi.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "notice-of-planned-action",
+    "reconsideration",
+    "fair-hearing",
+    "overpayment"
+   ]
+  },
+  {
+   "id": "representative-payee",
+   "term": "Representative payee",
+   "plain": "A representative payee is a person or organization that Social Security appoints to receive your payments for you. The payee must use the money to pay for your current needs.",
+   "source": "https://www.ssa.gov/payee/faqbene.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "power-of-attorney",
+    "authorized-representative"
+   ]
+  },
+  {
+   "id": "appointed-representative",
+   "term": "Representative (appointed with Form SSA-1696)",
+   "plain": "A representative is someone you choose, such as an attorney or other qualified person, to help you when you do business with Social Security. You appoint the person in writing with Form SSA-1696, and the representative cannot charge or collect a fee from you without written approval from Social Security.",
+   "source": "https://www.ssa.gov/pubs/EN-05-10075.pdf",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "authorized-representative",
+    "representative-payee"
+   ]
+  },
+  {
+   "id": "authorized-representative",
+   "term": "Authorized representative",
+   "plain": "An authorized representative is a person or organization you choose to act for you with a benefits agency. For Medicaid, you may authorize your representative to sign your application, complete and submit your renewal form, get copies of your notices and act for you in other matters with the agency.",
+   "source": "https://www.law.cornell.edu/cfr/text/42/435.923",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "appointed-representative",
+    "representative-payee",
+    "power-of-attorney"
+   ]
+  },
+  {
+   "id": "power-of-attorney",
+   "term": "Power of attorney (compared with a payee)",
+   "plain": "Having power of attorney for someone is not the same thing as being their representative payee. To be a payee, a person or organization must apply for and be appointed by Social Security.",
+   "source": "https://www.ssa.gov/payee/faqbene.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "representative-payee",
+    "authorized-representative"
+   ]
+  },
+  {
+   "id": "form-ssa-795",
+   "term": "Form SSA-795 (Statement of Claimant or Other Person)",
+   "plain": "Form SSA-795, Statement of Claimant or Other Person, is a Social Security form for giving a signed written statement. You sign it under penalty of perjury, and Social Security uses the information to determine benefits eligibility.",
+   "source": "https://www.ssa.gov/forms/ssa-795.pdf",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": []
+  },
+  {
+   "id": "benefit-verification-letter",
+   "term": "Benefit verification letter",
+   "plain": "A benefit verification letter, sometimes called a budget letter, benefits letter, proof of income letter or proof of award letter, is proof that you get Social Security, SSI or Medicare, that you have applied for benefits, or that you have never received benefits or SSI. You can get one right away in a personal my Social Security account, or ask by phone at 1-800-772-1213.",
+   "source": "https://www.ssa.gov/faqs/en/questions/KA-01717.html",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "ssa-1099"
+   ]
+  },
+  {
+   "id": "ssa-1099",
+   "term": "SSA-1099 (Social Security Benefit Statement)",
+   "plain": "An SSA-1099 is a tax form Social Security mails each January to people who receive Social Security benefits. It shows the total amount of benefits you received in the previous year; SSI payments are not taxed, and if SSI is the only payment you get, no tax form is issued.",
+   "source": "https://www.ssa.gov/faqs/en/questions/KA-01723.html",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "benefit-verification-letter"
+   ]
+  },
+  {
+   "id": "cola",
+   "term": "COLA (cost-of-living adjustment)",
+   "plain": "A COLA (cost-of-living adjustment) is a change in Social Security and SSI payments meant to keep inflation from eroding their purchasing power. It is based on the percentage increase in a consumer price index called the CPI-W.",
+   "source": "https://www.ssa.gov/cola/",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": []
+  },
+  {
+   "id": "full-retirement-age",
+   "term": "Full retirement age",
+   "plain": "Full retirement age (also called normal retirement age) is the age when you are entitled to full Social Security retirement benefits. It is 67 for people born in 1960 or later; if you start benefits before your full retirement age, your benefit is reduced.",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": []
+  },
+  {
+   "id": "ssdi",
+   "term": "SSDI (Social Security Disability Insurance)",
+   "plain": "SSDI (Social Security Disability Insurance) gives monthly payments to people who have a disability that stops or limits their ability to work and who have enough work history.",
+   "source": "https://www.ssa.gov/disability",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "ssi",
+    "trial-work-period",
+    "substantial-gainful-activity",
+    "continuing-disability-review"
+   ]
+  },
+  {
+   "id": "ssi",
+   "term": "SSI (Supplemental Security Income)",
+   "plain": "SSI (Supplemental Security Income) pays monthly benefits to people with limited income and resources who are blind, age 65 or older, or have a qualifying disability. Unlike Social Security benefits, SSI is not based on your prior work or a family member's prior work.",
+   "source": "https://www.ssa.gov/ssi/text-over-ussi.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "ssdi",
+    "resources",
+    "earned-income",
+    "unearned-income",
+    "deeming"
+   ]
+  },
+  {
+   "id": "resources",
+   "term": "Resources (countable resources)",
+   "plain": "Resources are things you own. For SSI, the limit for countable resources is $2,000 for an individual and $3,000 for a couple; the home you live in and one vehicle used for transportation do not count.",
+   "source": "https://www.ssa.gov/ssi/text-resources-ussi.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "ssi",
+    "deeming"
+   ]
+  },
+  {
+   "id": "in-kind-support-and-maintenance",
+   "term": "In-kind support and maintenance (ISM)",
+   "plain": "In-kind support and maintenance (ISM) is help with food or shelter that somebody else provides for you; since September 30, 2024, food is no longer included in ISM calculations. Getting this help with shelter, such as rent, mortgage or utilities, can reduce your monthly SSI payment.",
+   "source": "https://www.ssa.gov/ssi/text-living-ussi.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "ssi",
+    "unearned-income"
+   ]
+  },
+  {
+   "id": "deeming",
+   "term": "Deeming",
+   "plain": "Deeming means Social Security counts part of someone else's income and resources as yours when it figures SSI. It can apply to a spouse or parent you live with, or to your sponsor if you are a noncitizen.",
+   "source": "https://www.ssa.gov/ssi/text-income-ussi.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "ssi",
+    "resources"
+   ]
+  },
+  {
+   "id": "earned-income",
+   "term": "Earned income (SSI)",
+   "plain": "For SSI, earned income is wages, net earnings from self-employment, certain royalties, honoraria and sheltered workshop payments. SSI does not count the first $65 of earnings in a month, or half of the earnings over $65.",
+   "source": "https://www.ssa.gov/ssi/text-income-ussi.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "unearned-income",
+    "ssi"
+   ]
+  },
+  {
+   "id": "unearned-income",
+   "term": "Unearned income (SSI)",
+   "plain": "For SSI, unearned income is all income that is not earned, such as Social Security benefits, pensions, State disability payments, unemployment benefits, interest income, dividends and cash from friends and relatives.",
+   "source": "https://www.ssa.gov/ssi/text-income-ussi.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "earned-income",
+    "in-kind-support-and-maintenance",
+    "ssi"
+   ]
+  },
+  {
+   "id": "continuing-disability-review",
+   "term": "Continuing Disability Review (CDR)",
+   "plain": "A Continuing Disability Review (CDR) is Social Security's review of your medical condition while you get disability benefits. If improvement is expected, the review is normally within 6 to 18 months; if it is possible, about every 3 years; if it is not expected, about every 7 years.",
+   "source": "https://www.ssa.gov/benefits/disability/work.html",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "ssdi",
+    "ssi"
+   ]
+  },
+  {
+   "id": "trial-work-period",
+   "term": "Trial work period",
+   "plain": "The trial work period lets you test your ability to work for at least 9 months while you get full SSDI benefits, however much you earn, as long as you report your work and still have a disabling condition. The 9 months do not have to be in a row and must take place within 60 months (5 years).",
+   "source": "https://www.ssa.gov/redbook/eng/ssdi-only-employment-supports.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "ssdi",
+    "substantial-gainful-activity"
+   ]
+  },
+  {
+   "id": "substantial-gainful-activity",
+   "term": "Substantial gainful activity (SGA)",
+   "plain": "Substantial gainful activity (SGA) is the term Social Security uses to describe a level of work activity and earnings. To meet the adult definition of disability, you must not be able to do SGA; Social Security publishes a monthly earnings amount that it usually considers substantial.",
+   "source": "https://www.ssa.gov/redbook/eng/definedisability.htm",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "ssdi",
+    "trial-work-period"
+   ]
+  },
+  {
+   "id": "gross-income",
+   "term": "Gross income (SNAP)",
+   "plain": "For SNAP, gross income is a household's total income that is not excluded, before any deductions are made. Net income is gross income minus allowable deductions.",
+   "source": "https://www.fna.usda.gov/snap/recipient/eligibility",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "certification-period"
+   ]
+  },
+  {
+   "id": "certification-period",
+   "term": "Certification period (SNAP)",
+   "plain": "Your certification period is how long you will get SNAP before you must recertify. If you are found eligible, a notice tells you how long it is.",
+   "source": "https://www.fna.usda.gov/snap/recipient/eligibility",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "recertification"
+   ]
+  },
+  {
+   "id": "recertification",
+   "term": "Recertification (renewal)",
+   "plain": "Recertification means renewing your SNAP so it can continue after your certification period ends. You get a notice that says you must recertify to keep getting benefits; Medicaid calls a similar review a renewal.",
+   "source": "https://www.fna.usda.gov/snap/recipient/eligibility",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "certification-period",
+    "snap-interview",
+    "verification"
+   ]
+  },
+  {
+   "id": "snap-interview",
+   "term": "Interview (SNAP)",
+   "plain": "After you apply for SNAP, you need to complete an eligibility interview and give proof (verification) of the information you provided. The interview is typically done over the telephone or in person.",
+   "source": "https://www.fna.usda.gov/snap/recipient/eligibility",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "verification",
+    "recertification"
+   ]
+  },
+  {
+   "id": "verification",
+   "term": "Verification (proof)",
+   "plain": "Verification means proof. For SNAP, it is the use of documents, or a contact with a third party, to confirm that statements or information are accurate, and the state must give you at least 10 days to provide it.",
+   "source": "https://www.law.cornell.edu/cfr/text/7/273.2",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "snap-interview"
+   ]
+  },
+  {
+   "id": "ebt",
+   "term": "EBT (Electronic Benefit Transfer)",
+   "plain": "EBT (Electronic Benefit Transfer) is the electronic system that lets a SNAP participant pay for food using SNAP benefits. Benefits come on an EBT card, which works like a debit card at SNAP authorized stores.",
+   "source": "https://www.fna.usda.gov/snap/ebt",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": []
+  },
+  {
+   "id": "abawd",
+   "term": "ABAWD (able-bodied adult without dependents)",
+   "plain": "ABAWD stands for able-bodied adult without dependents. ABAWDs must work or take part in a work program at least 20 hours per week to get SNAP for more than 3 months in a 36-month period, unless they are exempt.",
+   "source": "https://www.fna.usda.gov/snap/recipient/eligibility",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": []
+  },
+  {
+   "id": "magi",
+   "term": "MAGI (modified adjusted gross income)",
+   "plain": "MAGI (modified adjusted gross income) is the income figure used to decide eligibility for Medicaid, CHIP and savings on Marketplace health plans. It is adjusted gross income plus any untaxed foreign income, non-taxable Social Security benefits and tax-exempt interest; it does not include SSI.",
+   "source": "https://www.healthcare.gov/glossary/modified-adjusted-gross-income-magi/",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "chip"
+   ]
+  },
+  {
+   "id": "medicaid-estate-recovery",
+   "term": "Medicaid estate recovery",
+   "plain": "Medicaid estate recovery is when a state seeks repayment, from the estate of a person who has died, of certain Medicaid benefits paid for that person at age 55 or older, such as nursing facility services and home and community-based services. A state may not recover when the person is survived by a spouse, a child under age 21, or a blind or disabled child of any age, and it must have a way to waive recovery for undue hardship.",
+   "source": "https://www.medicaid.gov/medicaid/eligibility/estate-recovery/index.html",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": []
+  },
+  {
+   "id": "medically-needy",
+   "term": "Medically Needy (Florida Medicaid)",
+   "plain": "Medically Needy is a Florida Medicaid program for people whose income is too high to qualify for Medicaid. They have a monthly share of cost; once their allowable medical expenses for the month equal the share of cost, they may be eligible for Medicaid.",
+   "source": "https://www.myflfamilies.com/documents/Family-Related%20Medicaid%20Program%20Fact%20Sheet%20(October%202025).pdf",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "share-of-cost"
+   ]
+  },
+  {
+   "id": "share-of-cost",
+   "term": "Share of cost (Florida Medically Needy)",
+   "plain": "Share of cost is the monthly amount of medical bills a person in Florida's Medically Needy program must have before Medicaid may cover them; it is similar to an insurance deductible. The amount depends on the size of the Medicaid household and its income, and paid or unpaid medical bills must be given to DCF to show it has been met.",
+   "source": "https://www.myflfamilies.com/documents/Family-Related%20Medicaid%20Program%20Fact%20Sheet%20(October%202025).pdf",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "medically-needy"
+   ]
+  },
+  {
+   "id": "chip",
+   "term": "CHIP (Children's Health Insurance Program)",
+   "plain": "CHIP (Children's Health Insurance Program) provides low-cost health coverage to children in families that earn too much money to qualify for Medicaid but not enough to buy private insurance. You can apply any time.",
+   "source": "https://www.healthcare.gov/glossary/childrens-health-insurance-program-chip/",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "florida-kidcare",
+    "magi"
+   ]
+  },
+  {
+   "id": "florida-kidcare",
+   "term": "Florida KidCare",
+   "plain": "Florida KidCare provides low-cost health coverage for children based on family income.",
+   "source": "https://www.myflfamilies.com/medicaid",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "chip"
+   ]
+  },
+  {
+   "id": "medicare-part-a",
+   "term": "Medicare Part A (Hospital Insurance)",
+   "plain": "Medicare Part A (Hospital Insurance) helps cover inpatient care in hospitals, skilled nursing facility care, hospice care and home health care.",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "medicare-part-b",
+    "medicare-part-c",
+    "medicare-part-d"
+   ]
+  },
+  {
+   "id": "medicare-part-b",
+   "term": "Medicare Part B (Medical Insurance)",
+   "plain": "Medicare Part B (Medical Insurance) helps cover services from doctors and other health care providers, outpatient care, home health care, durable medical equipment and many preventive services.",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "medicare-part-a",
+    "irmaa",
+    "late-enrollment-penalty"
+   ]
+  },
+  {
+   "id": "medicare-part-c",
+   "term": "Medicare Part C (Medicare Advantage)",
+   "plain": "Medicare Part C is another name for Medicare Advantage: an alternative to Original Medicare in which you get your benefits through a private health plan that Medicare approved. These plans include Part A, Part B and usually Part D.",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "medicare-part-a",
+    "medicare-part-b",
+    "medicare-part-d"
+   ]
+  },
+  {
+   "id": "medicare-part-d",
+   "term": "Medicare Part D (drug coverage)",
+   "plain": "Medicare Part D helps cover the cost of prescription drugs. You get it by joining a Medicare drug plan in addition to Original Medicare, or by joining a Medicare Advantage Plan with drug coverage.",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "extra-help",
+    "late-enrollment-penalty",
+    "explanation-of-benefits"
+   ]
+  },
+  {
+   "id": "irmaa",
+   "term": "IRMAA (income-related monthly adjustment amount)",
+   "plain": "IRMAA (income-related monthly adjustment amount) is an additional amount that people with higher income pay for Medicare Part B and Medicare prescription drug coverage. Social Security uses the most recent federal tax return the IRS provides; if your income has gone down, contact Social Security, and after a life-changing event you may use Form SSA-44 to ask for a reduction.",
+   "source": "https://www.ssa.gov/benefits/medicare/medicare-premiums.html",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "medicare-part-b",
+    "medicare-part-d"
+   ]
+  },
+  {
+   "id": "late-enrollment-penalty",
+   "term": "Late enrollment penalty (Medicare)",
+   "plain": "A late enrollment penalty is an extra amount added to your Medicare premium when you sign up late. For Part B, it is an extra 10% for each year you could have signed up but didn't, and penalties are usually charged for as long as you have that type of coverage; generally there is no Part B penalty if you qualify for a Special Enrollment Period.",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "medicare-part-b",
+    "medicare-part-d"
+   ]
+  },
+  {
+   "id": "medicare-summary-notice",
+   "term": "Medicare Summary Notice (MSN)",
+   "plain": "The Medicare Summary Notice (MSN) is a notice that people with Original Medicare get for their Part A and Part B-covered services. It is not a bill: it shows the services and supplies billed to Medicare, what Medicare paid, and the maximum amount you may owe the provider.",
+   "source": "https://www.medicare.gov/basics/forms-publications-mailings/mailings/costs-and-coverage/medicare-summary-notice",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "explanation-of-benefits",
+    "medicare-part-a",
+    "medicare-part-b"
+   ]
+  },
+  {
+   "id": "explanation-of-benefits",
+   "term": "Explanation of Benefits (EOB)",
+   "plain": "An Explanation of Benefits (EOB) is a notice your Medicare drug plan mails you. It gives a summary of your prescription drug claims and costs.",
+   "source": "https://www.medicare.gov/basics/forms-publications-mailings/mailings/costs-and-coverage/explanation-of-benefits",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "medicare-summary-notice",
+    "medicare-part-d"
+   ]
+  },
+  {
+   "id": "medicare-savings-programs",
+   "term": "Medicare Savings Programs",
+   "plain": "Medicare Savings Programs are programs run by your state that help pay your Medicare Part A and Part B premiums. If you qualify, they might also pay your Part A and Part B deductibles, coinsurance and copayments; you apply through your state.",
+   "source": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "extra-help",
+    "medicare-part-a",
+    "medicare-part-b"
+   ]
+  },
+  {
+   "id": "extra-help",
+   "term": "Extra Help",
+   "plain": "Extra Help is a Medicare program that helps people with limited income and resources pay Medicare drug coverage (Part D) premiums, deductibles, coinsurance and other costs. You get it automatically if you have full-benefit Medicaid, help from your state paying your Part B premiums (a Medicare Savings Program), or SSI; if not, you can apply.",
+   "source": "https://www.medicare.gov/basics/costs/help/drug-costs",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "medicare-part-d",
+    "medicare-savings-programs"
+   ]
+  },
+  {
+   "id": "pha",
+   "term": "PHA (public housing agency)",
+   "plain": "A public housing agency (PHA) is a state, county, city or other public body that is authorized to develop or run low-income housing. Local PHAs across the country administer the Housing Choice Voucher program.",
+   "source": "https://www.hud.gov/helping-americans/housing-choice-vouchers-tenants",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "housing-choice-voucher",
+    "total-tenant-payment",
+    "utility-allowance"
+   ]
+  },
+  {
+   "id": "housing-choice-voucher",
+   "term": "Housing Choice Voucher (Section 8)",
+   "plain": "The Housing Choice Voucher program (also known as Section 8) helps low-income families, elderly people, veterans and people with disabilities afford housing in the private market. The public housing agency pays a housing assistance payment directly to the landlord, and your part of the rent is usually 30% of your adjusted monthly income.",
+   "source": "https://www.hud.gov/helping-americans/housing-choice-vouchers-tenants",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "pha",
+    "total-tenant-payment",
+    "utility-allowance"
+   ]
+  },
+  {
+   "id": "total-tenant-payment",
+   "term": "Total tenant payment (TTP)",
+   "plain": "Total tenant payment (TTP) is a figure HUD rules use to set what a family pays toward housing. It is generally the highest of these amounts, rounded to the nearest dollar: 30 percent of the family's monthly adjusted income, 10 percent of the family's monthly income, the part of a welfare payment set aside for housing costs, or the minimum rent.",
+   "source": "https://www.law.cornell.edu/cfr/text/24/5.628",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "housing-choice-voucher",
+    "utility-allowance",
+    "pha"
+   ]
+  },
+  {
+   "id": "utility-allowance",
+   "term": "Utility allowance",
+   "plain": "A utility allowance is an amount equal to the housing agency's or HUD's estimate of the monthly cost of reasonable use of utilities (not telephone) for the unit, when the family pays for those utilities itself because they are not included in the rent.",
+   "source": "https://www.law.cornell.edu/cfr/text/24/5.603",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "total-tenant-payment",
+    "housing-choice-voucher"
+   ]
+  },
+  {
+   "id": "liheap",
+   "term": "LIHEAP (Low-Income Home Energy Assistance Program)",
+   "plain": "LIHEAP (Low-Income Home Energy Assistance Program) is a federal program that gives grants to states to help low-income households meet their home energy needs. Home energy means a source of heating or cooling in a home.",
+   "source": "https://www.law.cornell.edu/uscode/text/42/8621",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": []
+  },
+  {
+   "id": "lifeline",
+   "term": "Lifeline",
+   "plain": "Lifeline is a federal program in which qualifying low-income consumers pay reduced charges for voice telephone service or broadband internet access service.",
+   "source": "https://www.law.cornell.edu/cfr/text/47/54.401",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": []
+  },
+  {
+   "id": "reemployment-assistance",
+   "term": "Reemployment Assistance (Florida unemployment benefits)",
+   "plain": "Reemployment Assistance is Florida's name for the benefits formerly known as unemployment compensation. You file a claim online in CONNECT, and after applying you need to request your benefit payment in CONNECT every two weeks.",
+   "source": "https://www.floridajobs.org/Reemployment-Assistance-Service-Center/reemployment-assistance/claimants",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": []
+  },
+  {
+   "id": "va-disability-compensation",
+   "term": "VA disability compensation",
+   "plain": "VA disability compensation is a monthly tax-free payment to Veterans who got sick or injured while serving in the military, and to Veterans whose service made an existing condition worse.",
+   "source": "https://www.va.gov/disability/",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "dd214"
+   ]
+  },
+  {
+   "id": "dd214",
+   "term": "DD214",
+   "plain": "A DD214 is a military separation document that shows things such as your character of discharge. You can request a copy of your DD214 and other military service records from the National Archives.",
+   "source": "https://www.va.gov/records/get-military-service-records/",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "va-disability-compensation"
+   ]
+  },
+  {
+   "id": "eitc",
+   "term": "EITC (Earned Income Tax Credit)",
+   "plain": "The Earned Income Tax Credit (EITC) helps low- to moderate-income workers and families get a tax break. If you qualify, you can use the credit to reduce the taxes you owe, and it may increase your refund.",
+   "source": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "vita"
+   ]
+  },
+  {
+   "id": "vita",
+   "term": "VITA (Volunteer Income Tax Assistance)",
+   "plain": "VITA (Volunteer Income Tax Assistance) is an IRS program that offers free basic tax return preparation to qualified individuals, including persons with disabilities and limited English-speaking taxpayers. IRS-certified volunteers provide the help.",
+   "source": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": [
+    "eitc"
+   ]
+  },
+  {
+   "id": "fafsa",
+   "term": "FAFSA (Free Application for Federal Student Aid)",
+   "plain": "The FAFSA (Free Application for Federal Student Aid) is the free application used to determine a student's eligibility for federal financial aid. The U.S. Department of Education may not charge a fee for it.",
+   "source": "https://www.law.cornell.edu/uscode/text/20/1090",
+   "effective_from": null,
+   "checked_on": "2026-12-04",
+   "see": []
+  }
+ ]
+}

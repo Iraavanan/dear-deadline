@@ -84,7 +84,7 @@
     "proof-of-benefits": "Obtener prueba de mis beneficios", "payee": "Ayuda con un representante de beneficiario",
     "black-out": "Tapar datos privados", "photos-to-pdf": "Hacer un solo PDF con mis fotos", "shrink-file": "Achicar un archivo al límite para subirlo",
     "monthly-income": "Ingreso mensual de mi pago", "payee-log": "Registro de gastos del representante de beneficiario", "cover-sheet": "Hoja de presentación para fax o correo", "day-counter": "Contador de días",
-    "my-benefits": "Mis beneficios", "rent-check": "Revisar cómo calcularon mi renta de vivienda", "utility-shutoff": "Me pueden cortar la luz o el gas",
+    "my-benefits": "Mis beneficios", "my-case": "Mi caso", "learn": "Entender su situación", "glossary": "Glosario", "rent-check": "Revisar cómo calcularon mi renta de vivienda", "utility-shutoff": "Me pueden cortar la luz o el gas",
     "wic-practice": "Practicar una primera compra con WIC"
   };
   /* Program guides: who each program is for and where to apply. The facts and links come from rules/programs.json. */
@@ -107,6 +107,42 @@
     { id: "veterans", name: "Beneficios para veteranos", line: "VA health care, disability compensation and pension: where to apply.", keys: "va veterans benefits disability compensation pension health care" }
   ];
   GUIDES.forEach(function (g) { NAMES["program/" + g.id] = g.name; });
+  /* The library: plain-language articles. Each sentence comes from a sourced rule row (rules/library.json). */
+  var ARTICLES = [
+    { id: "overpayment", name: "Si el Seguro Social dice que le pagaron de más", line: "Lo que un aviso de sobrepago tiene que decirle, los plazos que le protegen y lo que puede pedir.", keys: "overpayment paid too much waiver appeal repay withhold" },
+    { id: "appeal-steps", name: "Cómo funciona una apelación al Seguro Social", line: "El plazo para apelar una decisión, y los cuatro pasos por los que puede pasar una apelación.", keys: "appeal reconsideration hearing judge appeals council court denied" },
+    { id: "good-cause", name: "¿Se le pasó el plazo para apelar? Cómo pedir más tiempo", line: "Todavía puede pedirlo después del plazo. Esto es lo que mira el Seguro Social y las razones que acepta.", keys: "good cause late missed deadline more time extension" },
+    { id: "deadlines", name: "Cómo se cuentan los plazos de los beneficios", line: "Cuándo empieza a correr el plazo de una carta, qué pasa con los fines de semana y feriados, y cómo contar los días.", keys: "deadline count days weekend holiday mail 5 days received" },
+    { id: "disability-ended", name: "Cuando suspenden los beneficios por incapacidad", line: "Cómo seguir recibiendo los pagos mientras apela, los plazos y los formularios.", keys: "disability ended cessation continue benefits ssa-792 ssa-789 appeal" },
+    { id: "disability-review", name: "Revisiones de la incapacidad", line: "Por qué el Seguro Social revisa los beneficios por incapacidad, cada cuánto, y qué pasa si no contesta.", keys: "continuing disability review cdr ssa-455 ssa-454 redetermination" },
+    { id: "work-disability", name: "Trabajar mientras recibe beneficios por incapacidad", line: "El período de trabajo de prueba, los 36 meses que siguen, y cómo reanudar los beneficios si tiene que dejar de trabajar.", keys: "work disability trial work period sga substantial gainful activity ticket to work expedited reinstatement" },
+    { id: "work-retirement", name: "Trabajar mientras recibe beneficios de jubilación", line: "La prueba de ganancias antes de la plena edad de jubilación, y por qué los beneficios retenidos no se pierden.", keys: "work retirement earnings test full retirement age withheld" },
+    { id: "ssi-resources", name: "El límite de $2,000 del SSI en lo que tiene", line: "Qué cuenta para el límite, qué no cuenta, y cómo evitar un sobrepago.", keys: "ssi resources limit 2000 bank savings able account" },
+    { id: "ssi-living", name: "Cómo afecta al SSI la ayuda con el alquiler y las cuentas", line: "Por qué el SSI puede bajar cuando otra persona paga sus gastos de vivienda, y cuándo no baja.", keys: "ssi in-kind support maintenance shelter rent living arrangement" },
+    { id: "reporting", name: "Cambios que tiene que informar al Seguro Social", line: "Qué informar, con qué rapidez, y qué pasa si no lo hace.", keys: "report change address work income move marriage" },
+    { id: "part-b-late", name: "Inscribirse tarde en la Parte B de Medicare", line: "La multa por inscripción tardía, cuándo puede inscribirse, y los períodos especiales que evitan la multa.", keys: "medicare part b late penalty enrollment special enrollment period" },
+    { id: "irmaa", name: "Primas de Medicare más altas por sus ingresos (IRMAA)", line: "Cómo los ingresos de hace dos años fijan su prima de la Parte B, y cómo pedir una nueva decisión.", keys: "irmaa income related monthly adjustment amount premium ssa-44" },
+    { id: "medicare-costs", name: "Ayuda para pagar los costos de Medicare", line: "Los Programas de Ahorros de Medicare y la Ayuda Adicional: qué pagan y los límites de ingresos.", keys: "medicare savings program qmb slmb qi extra help premium" },
+    { id: "medicare-bills", name: "Facturas, avisos y apelaciones de planes de Medicare", line: "Cómo leer un Resumen de Medicare (Medicare Summary Notice), revisar una factura y apelar la negación de un plan.", keys: "medicare summary notice bill advantage plan denial appeal drug" },
+    { id: "fair-hearings", name: "Audiencias imparciales del SNAP y Medicaid", line: "Cómo pedir una audiencia en Florida, seguir recibiendo beneficios mientras espera, y sus derechos en la audiencia.", keys: "fair hearing snap medicaid florida dcf appeal continue benefits" },
+    { id: "renewals", name: "Renovaciones, pedidos de pruebas y casos cerrados por papeles", line: "Cuánto tiempo le dan, qué tiene que hacer primero la agencia, y cómo reabrir un caso cerrado por papeles.", keys: "renewal recertification proof verification closed paperwork reopen" },
+    { id: "snap-overpayment", name: "Cuando el estado dice que recibió SNAP de más", line: "Los tres tipos de reclamos del SNAP, cuánto pueden descontar cada mes, y su derecho a una audiencia.", keys: "snap overpayment claim repay ipv household error agency error" },
+    { id: "snap-work-rules", name: "Las reglas de trabajo del SNAP y Medicaid", line: "El requisito de trabajo, el límite de 3 meses, quién está exento, y cómo se cuentan los meses.", keys: "snap work requirement abawd 80 hours time limit exempt medicaid work" },
+    { id: "stolen-snap", name: "Si le robaron sus beneficios del SNAP", line: "Qué hacer en seguida, y cómo proteger su tarjeta EBT.", keys: "stolen snap ebt skimming card lock pin" },
+    { id: "payee", name: "Representantes de beneficiario", line: "Cuando otra persona maneja los beneficios de alguien: derechos, apelaciones, deberes e informes.", keys: "representative payee manage benefits misuse" },
+    { id: "permission", name: "Dejar que alguien le ayude con una agencia", line: "Qué formulario permite que un familiar o alguien que le ayuda hable por usted con el Seguro Social, Medicare o el DCF de Florida.", keys: "authorized representative ssa-1696 ssa-3288 cms-10106 permission help" },
+    { id: "scams", name: "Cómo reconocer una estafa con beneficios", line: "Lo que las agencias nunca hacen, cómo revisar un mensaje, y dónde denunciarlo.", keys: "scam fraud fake call text phishing" },
+    { id: "after-death", name: "Cuando muere alguien que recibía beneficios", line: "Qué pagos hay que devolver, el pago de $255, los beneficios para sobrevivientes y la recuperación de Medicaid de la herencia.", keys: "death died survivors 255 return payment estate recovery" },
+    { id: "housing-rent", name: "Cómo se calcula el alquiler de la vivienda", line: "Cómo fija su alquiler la autoridad de vivienda, las deducciones, y cómo pedir una revisión cuando cambian sus ingresos.", keys: "rent 30 percent income housing voucher public housing deductions" },
+    { id: "utility-shutoff", name: "Si le pueden cortar la luz o el gas", line: "Las reglas de Florida sobre avisos de corte, necesidades médicas, disputas y ayuda para pagar la factura.", keys: "utility shutoff electric gas disconnect liheap medical" },
+    { id: "va-debt", name: "Cartas de deuda de VA", line: "Renuncias (waivers), plazos para detener el cobro, y apelaciones de deudas de beneficios de VA.", keys: "va debt waiver veterans overpayment 5655" },
+    { id: "ra-overpayment", name: "Sobrepagos de desempleo en Florida", line: "La apelación de 20 días, cómo se cobra el pago, y cuándo no se puede descontar de beneficios futuros.", keys: "unemployment reemployment assistance overpayment appeal florida" },
+    { id: "medicaid-ending", name: "Cuando termina Medicaid", line: "Opciones de cobertura después de Medicaid: KidCare para niños y HealthCare.gov para adultos.", keys: "medicaid ending lost coverage kidcare healthcare.gov marketplace" },
+    { id: "offsets", name: "Cuando le descuentan otras deudas de los beneficios", line: "Qué deudas se pueden descontar del Seguro Social, cuáles no, y el aviso que tiene que recibir antes.", keys: "garnish offset student loan debt treasury levy" }
+  ];
+  ARTICLES.forEach(function (a) { NAMES["learn/" + a.id] = a.name; });
+  function articleWay(a) { var f = function () { location.hash = "learn/" + a.id; }; f.where = "learn/" + a.id; return way(a.name, a.line, f, null, null, a.keys); }
+
   function guideWay(g) { var f = function () { location.hash = "program/" + g.id; }; f.where = "program/" + g.id; return way(g.name, g.line, f, null, null, g.keys); }
   var RELATED = {
     "overpayment": ["withholding", "check-amount", "notice-check"], "check-amount": ["overpayment", "notice-check"], "notice-check": ["overpayment", "check-amount"],
@@ -376,7 +412,12 @@
    ["tax", "proof-of-benefits program/tax-credits"],
    ["school", "program/student-aid"],
    ["va", "va-debt program/veterans"],
-   ["paperwork", "black-out photos-to-pdf shrink-file monthly-income payee-log cover-sheet day-counter helper-board filed no-answer proof-of-benefits my-benefits"]
+   ["paperwork", "black-out photos-to-pdf shrink-file monthly-income payee-log cover-sheet day-counter helper-board filed no-answer proof-of-benefits my-benefits my-case"],
+   ["ssa", "my-case learn/overpayment learn/appeal-steps learn/good-cause learn/deadlines learn/disability-ended learn/disability-review learn/work-disability learn/work-retirement learn/ssi-resources learn/ssi-living learn/reporting learn/payee learn/permission learn/scams learn/after-death learn/offsets"],
+   ["medicare", "learn/part-b-late learn/irmaa learn/medicare-costs learn/medicare-bills"],
+   ["medicaid", "my-case learn/fair-hearings learn/renewals learn/snap-work-rules learn/medicaid-ending learn/permission"],
+   ["snap", "my-case learn/fair-hearings learn/renewals learn/snap-overpayment learn/snap-work-rules learn/stolen-snap"],
+   ["housing", "learn/housing-rent"], ["energy", "learn/utility-shutoff"], ["work", "learn/ra-overpayment learn/work-disability learn/work-retirement learn/snap-work-rules"], ["va", "learn/va-debt"]
   ].forEach(function (g) { g[1].split(" ").forEach(function (w) { (TAGS[w] = TAGS[w] || []).push(g[0]); }); });
 
   function kept(key) { try { var v = JSON.parse(localStorage.getItem(key) || "[]"); return Array.isArray(v) ? v.filter(function (w) { return typeof w === "string" && NAMES[w]; }) : []; } catch (e) { return []; } }
@@ -461,6 +502,10 @@
       h("section", { class: "help", "aria-labelledby": "help-with" },
         h("h2", { id: "help-with", tabindex: "-1", text: "What do you need help with?" }),
         h("p", { class: "help-lead", text: "Search with a word from your letter, or pick the card that matches your situation. Where a letter gives you a set time to act, the time is marked on its card." }),
+        h("ul", { class: "doors" },
+          h("li", {}, h("a", { href: "#help-with", on: { click: function (ev) { ev.preventDefault(); var f = document.getElementById("finder"); if (f) f.focus(); } } }, h("b", { text: "Find" }), h("span", { text: "Search every helper, tool, guide and article." }))),
+          h("li", {}, h("a", { href: "#learn" }, h("b", { text: "Understand" }), h("span", { text: "Plain explanations of the rules, each with its source." }))),
+          h("li", {}, h("a", { href: "#my-case" }, h("b", { text: "Build my case" }), h("span", { text: "Dates, timeline, evidence and one packet, kept on this device." })))),
         finder(),
         h("p", { class: "code-find" }, "Have a form or notice number, like SSA-632 or CMS-10003? ", h("a", { href: "#notice-code", text: "Buscar el número de mi carta" })),
         programChips(),
@@ -516,7 +561,7 @@
               way("Keep SNAP or Medicaid under the 80-hour rules", "See which ways out may apply, which months count, and get a proof packet.", go("work-rules"), "80 hours a month", null, "work requirement abawd 80 hours exemption")
             ], [
               way("Falté a mi entrevista de SNAP", "See the date to reschedule by and the words to use on the call.", go("missed-interview"), "30 days", null, "interview missed reschedule"),
-              way("Prepararme para mi audiencia", "Put what the agency says beside your evidence and one question, in a one-page outline.", go("hearing-prep"), null, null, "hearing evidence case file outline witness prepare"),
+              way("Build my case for a hearing or appeal", "Your dates, a timeline, your evidence and why you disagree, made into one packet to send or bring.", go("my-case"), null, null, "hearing appeal evidence case file packet exhibits timeline prepare statement disagree outline witness"),
               way("Gané mi audiencia, pero nada cambió", "The date it should have happened by, and a letter asking for the decision to be carried out.", go("hearing-decision"), null, null, "hearing decision won compliance not carried out restore"),
               way("Me robaron mis beneficios de SNAP", "Stop more theft today, lock the card, and a statement for the police report.", go("stolen-snap"), null, null, "ebt card stolen skimming theft fraud lock"),
               way("Revisar cómo calcularon mi renta de vivienda", "Voucher or public housing: redo the rent formula, find missing deductions, or see why your rent changed.", go("rent-check"), null, null, "rent housing section 8 voucher hud public housing"),
@@ -530,7 +575,7 @@
             ]),
           band("none", "No letter, or not sure", [
               way("Trabajo mientras recibo beneficios", "Check whether your pay could lead to an overpayment, before a letter comes.", go("work-check"), null, null, "work earnings job ssdi ssi income pay stubs paycheck"),
-              way("I already sent something and I'm waiting", "Keep a record of what you sent, and get questions for your next call.", go("filed"), null, null, "record log sent waiting proof"),
+              way("I already sent something and I'm waiting", "Add what you sent and the proof to your case timeline, so it is ready if you need it.", go("my-case"), null, null, "record log sent waiting proof timeline case"),
               way("I'm not sure a letter, call or message is real", "Social Security, Medicare, SNAP, Medicaid or housing: check it against the agencies' own warning signs.", go("is-it-real"), null, null, "scam fraud text call real fake"),
               way("Si gano más, ¿qué pasa con mis beneficios?", "A raise or more hours: the estimated change to SSI, SSDI, SNAP and rent, and the limits to watch.", go("earn-more"), null, null, "raise job work hours earn more cliff lose benefits ssi ssdi snap rent sga 1619b"),
               way("Envié algo y nadie me contestó", "When an answer was due, a follow-up letter, and who can step in, such as your member of Congress.", go("no-answer"), null, null, "no answer no response waiting late follow up status congress ombudsman"),
@@ -553,7 +598,9 @@
               way("Hoja de presentación para fax o correo", "A first page for papers you fax, mail or hand in, so they reach your file.", go("cover-sheet"), null, null, "fax cover sheet mail send papers documents"),
               way("Registro de gastos del representante de beneficiario", "For a representative payee: what was received, spent and saved, with totals for the yearly report.", go("payee-log"), null, null, "payee log spending ledger accounting report expenses saved")
             ]),
-          band("programs", "Programs: who they are for and how to apply", GUIDES.slice(0, 6).map(guideWay), GUIDES.slice(6).map(guideWay))),
+          band("programs", "Programs: who they are for and how to apply", GUIDES.slice(0, 6).map(guideWay), GUIDES.slice(6).map(guideWay)),
+          band("learn", "Understand: how the rules work", ARTICLES.slice(0, 6).map(articleWay), ARTICLES.slice(6).map(articleWay).concat([
+              way("Glosario", "What the words on your letter mean, each with its official source.", go("glossary"), null, null, "glossary words terms meaning define definition")]))),
         h("p", { class: "help-community community-link" }, "Want to hear from people in the same situation? ", h("a", { href: "#community", text: "Talk with others" })),
         h("div", { class: "resume" },
           h("label", { for: "progressfile" }, "Open work you saved earlier", h("span", { class: "hint", text: "A progress file or a record you saved from this site. It is opened on this device." })),
@@ -670,6 +717,10 @@
     remember(where);
     if ((where === "community" || where.indexOf("community/") === 0) && window.Modules && window.Modules.community) window.Modules.community.start(where.split("/")[1]);
     else if (where === "my-benefits" && window.Modules && window.Modules.mine) window.Modules.mine.start();
+    else if (where === "learn" && window.Modules && window.Modules.learn) window.Modules.learn.index();
+    else if (where.indexOf("learn/") === 0 && window.Modules && window.Modules.learn) window.Modules.learn.article(where.slice(6));
+    else if ((where === "glossary" || where.indexOf("glossary/") === 0) && window.Modules && window.Modules.learn) window.Modules.learn.glossary();
+    else if (where === "my-case" && window.Modules && window.Modules.mycase) window.Modules.mycase.start();
     else if (where.indexOf("program/") === 0 && window.Modules && window.Modules.mine) window.Modules.mine.guide(where.slice(8));
     else if (where === "overpayment") start();
     else if (where === "disability-ended" && window.Modules && window.Modules.cessation) window.Modules.cessation.start();
@@ -1292,6 +1343,6 @@
     trying: trying, sentButton: sentButton, timelineButton: timelineButton, saveProgress: saveProgress, takeResume: takeResume, choice: choice, picked: picked, ticks: ticks, ticked: ticked, draftBox: draftBox, sources: sources, firstProblem: firstProblem, money: money,
     h: h, fill: fill, show: show, api: api, niceDate: niceDate, daysText: daysText, link: link, lawLinks: lawLinks, lawText: lawText, go: go, quiet: quiet, row: row,
     progress: progress, failed: failed, download: download, timeline: timeline, field: field, way: way, count: count, isLate: isLate, otherLetter: otherLetter, setDatebar: setDatebar,
-    home: home, meta: function () { return state.meta; }, names: function () { return NAMES; }, guides: function () { return GUIDES; }
+    home: home, meta: function () { return state.meta; }, names: function () { return NAMES; }, guides: function () { return GUIDES; }, articles: function () { return ARTICLES; }
   };
 })();
